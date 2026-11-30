@@ -193,6 +193,14 @@
    "level": 5.0,
    "symbol": "URBANCO",
    "value": 5.36
+  },
+  {
+   "at": "13:00",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SANSERA",
+   "value": 5.25
   }
  ],
  "latched": {
@@ -200,7 +208,7 @@
   "ICIL|daily|up|5": 5.03,
   "IGIL|daily|up|5": 6.13,
   "PARAS|daily|up|5": 5.05,
-  "PGIL|daily|up|5": 5.09,
+  "SANSERA|daily|up|5": 5.25,
   "SOBHA|daily|up|5": 5.78,
   "SPAL|daily|up|5": 7.37,
   "URBANCO|daily|up|5": 5.36
@@ -222,7 +230,8 @@
   "FIRSTCRY",
   "MEESHO",
   "SOBHA",
-  "URBANCO"
+  "URBANCO",
+  "SANSERA"
  ],
  "warned_blind": false
 }
