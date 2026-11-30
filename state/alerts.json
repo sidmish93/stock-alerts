@@ -145,13 +145,30 @@
    "level": 5.0,
    "symbol": "PGIL",
    "value": 5.03
+  },
+  {
+   "at": "12:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "FIRSTCRY",
+   "value": 5.19
+  },
+  {
+   "at": "12:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MEESHO",
+   "value": 5.15
   }
  ],
  "latched": {
+  "FIRSTCRY|daily|up|5": 5.19,
   "ICIL|daily|up|5": 5.03,
   "IGIL|daily|up|5": 6.13,
+  "MEESHO|daily|up|5": 5.15,
   "PARAS|daily|up|5": 5.05,
-  "PGIL|daily|up|5": 5.03,
   "SPAL|daily|up|5": 7.37,
   "ZETWERK|daily|up|5": 5.3
  },
@@ -168,7 +185,9 @@
   "PARAS",
   "PGIL",
   "SPAL",
-  "ANGELONE"
+  "ANGELONE",
+  "FIRSTCRY",
+  "MEESHO"
  ],
  "warned_blind": false
 }
