@@ -233,6 +233,14 @@
    "level": 5.0,
    "symbol": "JLHL",
    "value": -5.05
+  },
+  {
+   "at": "15:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "JSWCEMENT",
+   "value": 5.65
   }
  ],
  "latched": {
@@ -241,6 +249,7 @@
   "ICIL|daily|up|5": 5.03,
   "IGIL|daily|up|5": 6.13,
   "JLHL|daily|down|5": 5.05,
+  "JSWCEMENT|daily|up|5": 5.65,
   "PARAS|daily|up|5": 5.05,
   "PGIL|daily|up|5": 5.14,
   "SOBHA|daily|up|5": 5.78,
@@ -266,7 +275,8 @@
   "URBANCO",
   "SANSERA",
   "LUPIN",
-  "JLHL"
+  "JLHL",
+  "JSWCEMENT"
  ],
  "warned_blind": false
 }
