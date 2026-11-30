@@ -81,12 +81,30 @@
    "level": 5.0,
    "symbol": "PARAS",
    "value": 5.05
+  },
+  {
+   "at": "10:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PGIL",
+   "value": 5.48
+  },
+  {
+   "at": "10:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SPAL",
+   "value": 7.37
   }
  ],
  "latched": {
   "ICIL|daily|up|5": 5.03,
   "IGIL|daily|up|5": 6.13,
   "PARAS|daily|up|5": 5.05,
+  "PGIL|daily|up|5": 5.48,
+  "SPAL|daily|up|5": 7.37,
   "ZETWERK|daily|up|5": 9.9
  },
  "shared": [
@@ -99,7 +117,9 @@
   "IGIL",
   "AVALON",
   "TCI",
-  "PARAS"
+  "PARAS",
+  "PGIL",
+  "SPAL"
  ],
  "warned_blind": false
 }
