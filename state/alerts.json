@@ -225,6 +225,14 @@
    "level": 5.0,
    "symbol": "LUPIN",
    "value": 5.23
+  },
+  {
+   "at": "15:01",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "JLHL",
+   "value": -5.05
   }
  ],
  "latched": {
@@ -232,7 +240,7 @@
   "FIRSTCRY|daily|up|5": 5.01,
   "ICIL|daily|up|5": 5.03,
   "IGIL|daily|up|5": 6.13,
-  "LUPIN|daily|up|5": 5.23,
+  "JLHL|daily|down|5": 5.05,
   "PARAS|daily|up|5": 5.05,
   "PGIL|daily|up|5": 5.14,
   "SOBHA|daily|up|5": 5.78,
@@ -257,7 +265,8 @@
   "SOBHA",
   "URBANCO",
   "SANSERA",
-  "LUPIN"
+  "LUPIN",
+  "JLHL"
  ],
  "warned_blind": false
 }
