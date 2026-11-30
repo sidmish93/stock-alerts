@@ -97,13 +97,31 @@
    "level": 5.0,
    "symbol": "SPAL",
    "value": 7.37
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PGIL",
+   "value": 5.03
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ZETWERK",
+   "value": 5.3
   }
  ],
  "latched": {
   "ICIL|daily|up|5": 5.03,
   "IGIL|daily|up|5": 6.13,
   "PARAS|daily|up|5": 5.05,
-  "SPAL|daily|up|5": 7.37
+  "PGIL|daily|up|5": 5.03,
+  "SPAL|daily|up|5": 7.37,
+  "ZETWERK|daily|up|5": 5.3
  },
  "shared": [
   "KEC",
