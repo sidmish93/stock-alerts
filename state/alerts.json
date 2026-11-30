@@ -129,10 +129,18 @@
    "level": 5.0,
    "symbol": "PGIL",
    "value": 5.14
+  },
+  {
+   "at": "11:30",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AVALON",
+   "value": 5.05
   }
  ],
  "latched": {
-  "ANGELONE|daily|up|5": 5.33,
+  "AVALON|daily|up|5": 5.05,
   "ICIL|daily|up|5": 5.03,
   "IGIL|daily|up|5": 6.13,
   "PARAS|daily|up|5": 5.05,
