@@ -121,12 +121,21 @@
    "level": 5.0,
    "symbol": "TVSMOTOR",
    "value": -5.13
+  },
+  {
+   "at": "14:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "JSWENERGY",
+   "value": 5.01
   }
  ],
  "latched": {
   "AGARWALEYE|daily|down|5": 5.98,
   "ESCORTS|daily|up|5": 5.94,
   "EUREKAFORB|daily|up|5": 5.43,
+  "JSWENERGY|daily|up|5": 5.01,
   "LEAPIND|daily|up|5": 5.27,
   "MTARTECH|daily|up|5": 19.1,
   "SWIGGY|daily|up|5": 5.07,
@@ -144,7 +153,8 @@
   "ESCORTS",
   "LEAPIND",
   "TVSMOTOR",
-  "EUREKAFORB"
+  "EUREKAFORB",
+  "JSWENERGY"
  ],
  "warned_blind": false
 }
