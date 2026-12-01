@@ -129,15 +129,33 @@
    "level": 5.0,
    "symbol": "JSWENERGY",
    "value": 5.01
+  },
+  {
+   "at": "15:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SCHAEFFLER",
+   "value": 5.42
+  },
+  {
+   "at": "15:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AZAD",
+   "value": 5.25
   }
  ],
  "latched": {
   "AGARWALEYE|daily|down|5": 5.98,
+  "AZAD|daily|up|5": 5.25,
   "ESCORTS|daily|up|5": 5.94,
   "EUREKAFORB|daily|up|5": 5.43,
   "JSWENERGY|daily|up|5": 5.01,
   "LEAPIND|daily|up|5": 5.27,
   "MTARTECH|daily|up|5": 19.1,
+  "SCHAEFFLER|daily|up|5": 5.42,
   "SWIGGY|daily|up|5": 5.07,
   "TVSMOTOR|daily|down|5": 5.13,
   "VRLLOG|daily|up|5": 5.53
@@ -154,7 +172,9 @@
   "LEAPIND",
   "TVSMOTOR",
   "EUREKAFORB",
-  "JSWENERGY"
+  "JSWENERGY",
+  "SCHAEFFLER",
+  "AZAD"
  ],
  "warned_blind": false
 }
