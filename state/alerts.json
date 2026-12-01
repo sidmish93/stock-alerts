@@ -97,11 +97,20 @@
    "level": 5.0,
    "symbol": "TVSMOTOR",
    "value": -5.18
+  },
+  {
+   "at": "14:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "EUREKAFORB",
+   "value": 5.43
   }
  ],
  "latched": {
   "AGARWALEYE|daily|down|5": 5.98,
   "ESCORTS|daily|up|5": 5.94,
+  "EUREKAFORB|daily|up|5": 5.43,
   "MTARTECH|daily|up|5": 19.1,
   "SWIGGY|daily|up|5": 5.07,
   "VRLLOG|daily|up|5": 5.53
@@ -116,7 +125,8 @@
   "IGL",
   "ESCORTS",
   "LEAPIND",
-  "TVSMOTOR"
+  "TVSMOTOR",
+  "EUREKAFORB"
  ],
  "warned_blind": false
 }
