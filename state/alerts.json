@@ -68,8 +68,7 @@
   }
  ],
  "latched": {
-  "AEQUS|daily|up|5": 5.14,
-  "IGIL|daily|up|5": 5.22
+  "AEQUS|daily|up|5": 5.14
  },
  "shared": [
   "LEAPIND",
