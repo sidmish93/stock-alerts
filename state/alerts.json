@@ -75,10 +75,7 @@
    "value": 5.04
   }
  ],
- "latched": {
-  "AEQUS|daily|up|5": 5.14,
-  "IGIL|daily|up|5": 5.04
- },
+ "latched": {},
  "shared": [
   "LEAPIND",
   "JSWCEMENT",
