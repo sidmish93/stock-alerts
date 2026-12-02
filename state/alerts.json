@@ -11,9 +11,7 @@
    "value": 5.78
   }
  ],
- "latched": {
-  "LEAPIND|daily|up|5": 5.78
- },
+ "latched": {},
  "shared": [
   "LEAPIND"
  ],
