@@ -25,15 +25,25 @@
    "level": 5.0,
    "symbol": "MTARTECH",
    "value": 5.26
+  },
+  {
+   "at": "12:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AEQUS",
+   "value": 5.76
   }
  ],
  "latched": {
+  "AEQUS|daily|up|5": 5.76,
   "JSWCEMENT|daily|up|5": 6.3
  },
  "shared": [
   "LEAPIND",
   "JSWCEMENT",
-  "MTARTECH"
+  "MTARTECH",
+  "AEQUS"
  ],
  "warned_blind": false
 }
