@@ -17,14 +17,24 @@
    "level": 5.0,
    "symbol": "JSWCEMENT",
    "value": 6.3
+  },
+  {
+   "at": "11:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MTARTECH",
+   "value": 5.26
   }
  ],
  "latched": {
-  "JSWCEMENT|daily|up|5": 6.3
+  "JSWCEMENT|daily|up|5": 6.3,
+  "MTARTECH|daily|up|5": 5.26
  },
  "shared": [
   "LEAPIND",
-  "JSWCEMENT"
+  "JSWCEMENT",
+  "MTARTECH"
  ],
  "warned_blind": false
 }
