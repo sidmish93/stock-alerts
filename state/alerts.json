@@ -81,15 +81,23 @@
    "level": 5.0,
    "symbol": "URBANCO",
    "value": 5.65
+  },
+  {
+   "at": "11:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ZETWERK",
+   "value": 6.01
   }
  ],
  "latched": {
   "COHANCE|daily|up|5": 6.85,
   "CROMPTON|daily|down|5": 5.16,
   "CYIENT|daily|up|5": 5.73,
-  "MEESHO|daily|up|5": 5.14,
   "THERMAX|daily|up|5": 5.42,
-  "URBANCO|daily|up|5": 5.65
+  "URBANCO|daily|up|5": 5.65,
+  "ZETWERK|daily|up|5": 6.01
  },
  "shared": [
   "THERMAX",
@@ -99,7 +107,8 @@
   "KAYNES",
   "CROMPTON",
   "MEESHO",
-  "URBANCO"
+  "URBANCO",
+  "ZETWERK"
  ],
  "warned_blind": false
 }
