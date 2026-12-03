@@ -33,16 +33,45 @@
    "level": 5.0,
    "symbol": "COHANCE",
    "value": 5.53
+  },
+  {
+   "at": "10:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KAYNES",
+   "value": 5.44
+  },
+  {
+   "at": "10:01",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "CROMPTON",
+   "value": -5.16
+  },
+  {
+   "at": "10:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "COHANCE",
+   "value": 6.85
   }
  ],
  "latched": {
+  "COHANCE|daily|up|5": 6.85,
+  "CROMPTON|daily|down|5": 5.16,
+  "KAYNES|daily|up|5": 5.44,
   "THERMAX|daily|up|5": 5.42
  },
  "shared": [
   "THERMAX",
   "TRITURBINE",
   "CYIENT",
-  "COHANCE"
+  "COHANCE",
+  "KAYNES",
+  "CROMPTON"
  ],
  "warned_blind": false
 }
