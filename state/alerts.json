@@ -65,12 +65,21 @@
    "level": 5.0,
    "symbol": "CYIENT",
    "value": 5.73
+  },
+  {
+   "at": "11:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MEESHO",
+   "value": 5.14
   }
  ],
  "latched": {
   "COHANCE|daily|up|5": 6.85,
   "CROMPTON|daily|down|5": 5.16,
   "CYIENT|daily|up|5": 5.73,
+  "MEESHO|daily|up|5": 5.14,
   "THERMAX|daily|up|5": 5.42
  },
  "shared": [
@@ -79,7 +88,8 @@
   "CYIENT",
   "COHANCE",
   "KAYNES",
-  "CROMPTON"
+  "CROMPTON",
+  "MEESHO"
  ],
  "warned_blind": false
 }
