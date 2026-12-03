@@ -153,6 +153,14 @@
    "level": 5.0,
    "symbol": "CUB",
    "value": -5.06
+  },
+  {
+   "at": "14:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KARURVYSYA",
+   "value": -6.55
   }
  ],
  "latched": {
@@ -162,11 +170,11 @@
   "CYIENT|daily|up|5": 5.73,
   "FIRSTCRY|daily|up|5": 6.57,
   "FSL|daily|up|5": 5.14,
+  "KARURVYSYA|daily|down|5": 6.55,
   "KAYNES|daily|up|5": 5.28,
   "SHIPROCKET|daily|up|5": 5.74,
   "SWIGGY|daily|down|5": 5.04,
   "THERMAX|daily|up|5": 5.42,
-  "URBANCO|daily|up|5": 5.65,
   "ZETWERK|daily|up|5": 6.01
  },
  "shared": [
