@@ -1,97 +1,41 @@
 {
- "day": "2026-12-02",
- "digested": true,
+ "day": "2026-12-03",
+ "digested": false,
  "fired": [
   {
    "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "LEAPIND",
-   "value": 5.78
+   "symbol": "THERMAX",
+   "value": 5.42
   },
   {
-   "at": "10:10",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "JSWCEMENT",
-   "value": 6.3
+   "symbol": "TRITURBINE",
+   "value": 6.51
   },
   {
-   "at": "11:10",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "MTARTECH",
-   "value": 5.26
-  },
-  {
-   "at": "12:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AEQUS",
-   "value": 5.76
-  },
-  {
-   "at": "13:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AEQUS",
-   "value": 5.13
-  },
-  {
-   "at": "14:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AEQUS",
-   "value": 5.14
-  },
-  {
-   "at": "14:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "IGIL",
-   "value": 5.41
-  },
-  {
-   "at": "14:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "IGIL",
-   "value": 5.22
-  },
-  {
-   "at": "15:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "IGIL",
-   "value": 5.04
-  },
-  {
-   "at": "15:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AEQUS",
-   "value": 5.08
+   "symbol": "CYIENT",
+   "value": 5.21
   }
  ],
  "latched": {
-  "AEQUS|daily|up|5": 5.08
+  "CYIENT|daily|up|5": 5.21,
+  "THERMAX|daily|up|5": 5.42,
+  "TRITURBINE|daily|up|5": 6.51
  },
  "shared": [
-  "LEAPIND",
-  "JSWCEMENT",
-  "MTARTECH",
-  "AEQUS",
-  "IGIL"
+  "THERMAX",
+  "TRITURBINE",
+  "CYIENT"
  ],
  "warned_blind": false
 }
