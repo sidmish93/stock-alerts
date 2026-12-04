@@ -9,13 +9,33 @@
    "level": 5.0,
    "symbol": "PARAS",
    "value": 5.8
+  },
+  {
+   "at": "10:01",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KAYNES",
+   "value": -5.03
+  },
+  {
+   "at": "10:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "CANHLIFE",
+   "value": 6.14
   }
  ],
  "latched": {
+  "CANHLIFE|daily|up|5": 6.14,
+  "KAYNES|daily|down|5": 5.03,
   "PARAS|daily|up|5": 5.8
  },
  "shared": [
-  "PARAS"
+  "PARAS",
+  "KAYNES",
+  "CANHLIFE"
  ],
  "warned_blind": false
 }
