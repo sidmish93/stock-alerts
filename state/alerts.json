@@ -1,8 +1,21 @@
 {
  "day": "2026-12-04",
  "digested": false,
- "fired": [],
- "latched": {},
- "shared": [],
+ "fired": [
+  {
+   "at": "09:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PARAS",
+   "value": 5.8
+  }
+ ],
+ "latched": {
+  "PARAS|daily|up|5": 5.8
+ },
+ "shared": [
+  "PARAS"
+ ],
  "warned_blind": false
 }
