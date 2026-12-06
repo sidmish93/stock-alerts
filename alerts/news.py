@@ -66,13 +66,13 @@ _COLLISION = {
         frozenset({"on", "infra", "infrastructure", "anil"}),
     ),
     "supreme": (
-        frozenset({"jindal", "fwd"}),
+        frozenset({"jindal", "fwd", "marty", "dear"}),
         frozenset({
             "court", "courts", "movie", "leader", "leaders", "housing", "housings",
             "military", "universal", "lite", "state",
         }),
     ),
-    "prestige": (frozenset(), frozenset({"cooker", "cookers"})),
+    "prestige": (frozenset({"dear"}), frozenset({"cooker", "cookers"})),
     "trent": (frozenset(), frozenset({"boult"})),
     "arvind": (
         frozenset(),
@@ -82,7 +82,7 @@ _COLLISION = {
         }),
     ),
     "lic": (frozenset(), frozenset({"housing", "hfl"})),
-    "titan": (frozenset({"moon"}), frozenset({"capital"})),
+    "titan": (frozenset({"moon"}), frozenset({"capital", "tencent", "tencents"})),
     "abb": (frozenset(), frozenset({"robotics"})),
 }
 # Same check for a phrase of more than one word.
@@ -146,7 +146,11 @@ _WRAP = re.compile(
     r"last day to buy|dividend record date|quote of the day|proverb of the day|"
     r"market trading guide|most valued firms|the week that was|coffee craze|"
     r"\d+ videos show|transmission comparison|"
-    r"among (?:over )?\d+ (?:companies|firms|new stocks)|among companies to|"
+    r"among (?:over )?(?:\d+|five|six|seven|eight|nine|ten) (?:other )?(?:companies|firms|new stocks)|"
+    r"among (?:companies|firms) to|among others to declare|"
+    r"bought and sold by mutual funds|share price history|lottery result|"
+    r"other \w+ stocks|winners losers|"
+    r"highest fd interest|and other lenders|and others revise rates|other recurring deposits|"
     r"preferred bets|global top list|and other brands|"
     r"\d+ key updates|sensex falls|"
     r"\d+ other stocks"
@@ -391,6 +395,12 @@ def _blocked(phrase: str, before: str, after: str, tokens: list[str]) -> bool:
     if phrase == "titan" and before in {"tech", "kong"}:
         return True
     if phrase == "titan" and after == "biotech":
+        return True
+    if phrase == "titan" and "huateng" in tokens:
+        return True
+    if phrase == "itc" and after in {"hotel", "hotels"}:
+        return True
+    if phrase == "sobha" and after == "singh":
         return True
     if phrase == "emami" and after == "paper":
         return True
