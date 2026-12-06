@@ -132,6 +132,10 @@ SHAREHOLDING_MAX_PER_DAY = int(_number("SHAREHOLDING_MAX_PER_DAY", 0))
 # are applied in share counts to restate each holder's position.
 POST_SHP_ADJUSTMENT = _flag("POST_SHP_ADJUSTMENT", True)
 
+# Distinct headlines attached to one 5% name in a day. A reprint of a story
+# already sent does not count, and no message is sent when nothing matches.
+NEWS_STORY_CAP = int(_number("NEWS_STORY_CAP", 2))
+
 # Beyond this, a move is more likely bad data or an unadjusted corporate action
 # than a real price change. It is still sent, but flagged for a second look.
 IMPLAUSIBLE_MOVE_PCT = _number("IMPLAUSIBLE_MOVE_PCT", 25.0)

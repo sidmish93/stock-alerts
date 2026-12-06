@@ -19,6 +19,7 @@ import json
 from datetime import date
 
 from .config import (
+    NEWS_STORY_CAP,
     REARM_MARGIN_PCT,
     STATE_FILE,
     VOLUME_REARM_MARGIN,
@@ -45,6 +46,11 @@ class AlertLog:
         # Symbols whose shareholding has already been sent today. The pattern is
         # quarterly data, so once is enough however many levels fire.
         self.shared: list[str] = []
+        # Headline follow-up for a 5% move. wait maps a symbol to the first
+        # cross. sent remembers each story so a reprint on another paper is not
+        # a new message.
+        self.news_wait: dict[str, str] = {}
+        self.news_sent: list[dict] = []
         self._load()
 
     def _load(self) -> None:
@@ -64,6 +70,11 @@ class AlertLog:
         self.warned_blind = bool(payload.get("warned_blind"))
         shared = payload.get("shared")
         self.shared = [str(item) for item in shared] if isinstance(shared, list) else []
+        waiting = payload.get("news_wait")
+        if isinstance(waiting, dict):
+            self.news_wait = {str(key): str(value) for key, value in waiting.items()}
+        sent = payload.get("news_sent")
+        self.news_sent = sent if isinstance(sent, list) else []
 
     def save(self) -> None:
         payload = {
@@ -73,6 +84,8 @@ class AlertLog:
             "digested": self.digested,
             "warned_blind": self.warned_blind,
             "shared": self.shared,
+            "news_wait": self.news_wait,
+            "news_sent": self.news_sent,
         }
         try:
             self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -93,8 +106,27 @@ class AlertLog:
         self.digested = False
         self.warned_blind = False
         self.shared = []
+        self.news_wait = {}
+        self.news_sent = []
         self.save()
         return True
+
+    def note_news(self, symbol: str, when) -> None:
+        """Remember a 5% name that still needs a headline. Does not send one."""
+        if self.news_count(symbol) >= NEWS_STORY_CAP:
+            return
+        stamp = when.isoformat() if hasattr(when, "isoformat") else str(when)
+        self.news_wait.setdefault(symbol, stamp)
+
+    def news_count(self, symbol: str) -> int:
+        return sum(1 for item in self.news_sent if item.get("symbol") == symbol)
+
+    def symbols_awaiting_news(self) -> list[str]:
+        return [
+            symbol
+            for symbol in self.news_wait
+            if self.news_count(symbol) < NEWS_STORY_CAP
+        ]
 
     @staticmethod
     def _key(symbol: str, candidate) -> str:

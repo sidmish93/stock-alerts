@@ -19,7 +19,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
-from . import market_hours, notify, shareholding, universe
+from . import market_hours, news, notify, shareholding, universe
 from .config import (
     BLIND_WARNING_SHARE,
     POLL_SECONDS,
@@ -157,12 +157,20 @@ def poll(watched_list, alert_log: AlertLog, today: date, dry_run: bool = False) 
             sent += 1
             if wants_shareholding(trigger):
                 _send_shareholding(watched, alert_log, dry_run)
+                alert_log.note_news(watched.symbol, quote.quote_at or now)
         changed = True
 
     if lagging:
         # One line for the whole universe: a lagging feed is usually lagging for
         # everything at once, and 300 identical lines bury the real output.
         log(f"Feed behind for {len(lagging)} names, worst {max(lagging)} min.")
+
+    # Headlines are looked up only after every price alert and shareholder note
+    # for this poll has already been sent. A slow paper cannot delay either.
+    try:
+        _dispatch_news(alert_log, {item.symbol: item for item in watched_list}, now, dry_run)
+    except Exception as exc:
+        log(f"News lookup failed: {exc}")
 
     # A re-armed latch is a state change worth persisting even with nothing sent.
     if changed or sent:
@@ -183,6 +191,32 @@ def poll(watched_list, alert_log: AlertLog, today: date, dry_run: bool = False) 
                 except Exception as exc:
                     log(f"Blind warning failed: {exc}")
     return sent
+
+
+def _dispatch_news(alert_log, by_symbol, now, dry_run: bool) -> None:
+    """The headline follow-up. No-op when no 5% name is waiting."""
+    waiting = alert_log.symbols_awaiting_news()
+    if not waiting:
+        return
+    headlines = news.fetch_headlines(now)
+    since = news.previous_close(now)
+    for symbol in waiting:
+        watched = by_symbol.get(symbol)
+        if watched is None:
+            continue
+        already = [item for item in alert_log.news_sent if item.get("symbol") == symbol]
+        actions = news.plan(
+            headlines,
+            watched.symbol,
+            watched.name or "",
+            since,
+            already,
+        )
+        for action in actions:
+            if not action.record or not _deliver(action.text, symbol, dry_run):
+                continue
+            alert_log.news_sent.append(action.record)
+            log(f"News for {symbol}.")
 
 
 def _universe_or_exit():
