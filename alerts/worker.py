@@ -200,6 +200,9 @@ def _dispatch_news(alert_log, by_symbol, now, dry_run: bool) -> None:
         return
     headlines = news.fetch_headlines(now)
     since = news.previous_close(now)
+    roster = tuple(
+        news.match_phrases(item.symbol, item.name or "") for item in by_symbol.values()
+    )
     for symbol in waiting:
         watched = by_symbol.get(symbol)
         if watched is None:
@@ -211,6 +214,7 @@ def _dispatch_news(alert_log, by_symbol, now, dry_run: bool) -> None:
             watched.name or "",
             since,
             already,
+            roster=roster,
         )
         for action in actions:
             if not action.record or not _deliver(action.text, symbol, dry_run):
