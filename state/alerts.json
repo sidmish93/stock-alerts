@@ -121,6 +121,14 @@
    "level": 5.0,
    "symbol": "REDINGTON",
    "value": 5.08
+  },
+  {
+   "at": "12:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MASTEK",
+   "value": 5.27
   }
  ],
  "latched": {
@@ -129,6 +137,7 @@
   "INTELLECT|daily|up|5": 5.77,
   "KPITTECH|daily|up|5": 5.46,
   "LTM|daily|up|5": 5.56,
+  "MASTEK|daily|up|5": 5.27,
   "REDINGTON|daily|up|5": 5.08,
   "TATAELXSI|daily|up|5": 6.17
  },
@@ -172,6 +181,7 @@
   "KOLTEPATIL": "2026-12-07T09:40:52+05:30",
   "KPITTECH": "2026-12-07T09:40:46+05:30",
   "LTM": "2026-12-07T09:40:46+05:30",
+  "MASTEK": "2026-12-07T12:31:12+05:30",
   "REDINGTON": "2026-12-07T09:31:14+05:30",
   "TATAELXSI": "2026-12-07T09:40:46+05:30",
   "TECHM": "2026-12-07T12:01:06+05:30"
@@ -187,7 +197,8 @@
   "INTELLECT",
   "TECHM",
   "COHANCE",
-  "COFORGE"
+  "COFORGE",
+  "MASTEK"
  ],
  "warned_blind": false
 }
