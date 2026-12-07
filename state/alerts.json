@@ -201,6 +201,22 @@
    "level": 5.0,
    "symbol": "DIXON",
    "value": 5.01
+  },
+  {
+   "at": "14:40",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "NEWGEN",
+   "value": 5.25
+  },
+  {
+   "at": "14:40",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "NEOGEN",
+   "value": 5.29
   }
  ],
  "latched": {
@@ -211,6 +227,8 @@
   "KARURVYSYA|daily|up|5": 5.01,
   "KPITTECH|daily|up|5": 5.46,
   "LAURUSLABS|daily|up|5": 5.47,
+  "NEOGEN|daily|up|5": 5.29,
+  "NEWGEN|daily|up|5": 5.25,
   "REDINGTON|daily|up|5": 5.08,
   "TATAELXSI|daily|up|5": 6.17
  },
@@ -293,6 +311,24 @@
     "https://cio.economictimes.indiatimes.com/news/investments/hcltech-exploring-500-million-fund-to-expand-ai-deeptech-investments/136516061"
    ],
    "words": "exclusive plans set million fund ai deeptech startups sources"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "TECHM",
+   "title": "Tech Mahindra launches Forward Deployed Engineering unit to scale enterprise AI adoption",
+   "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/tech-mahindra-launches-forward-deployed-engineering-unit-to-scale-enterprise-ai-adoption/136521450",
+   "urls": [],
+   "words": "launches forward deployed engineering unit scale enterprise ai adoption"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "NEWGEN",
+   "title": "IT Stocks Gain: Hexaware, Newgen Lead, Happiest Minds Defies Sectoral Rally",
+   "url": "https://www.ndtvprofit.com/markets/it-stocks-gains-hexaware-newgen-lead-happiest-minds-defies-sectoral-rally-12427394",
+   "urls": [],
+   "words": "hexaware lead happiest minds defies sectoral"
   }
  ],
  "news_wait": {
@@ -311,6 +347,8 @@
   "LTM": "2026-12-07T09:40:46+05:30",
   "MASTEK": "2026-12-07T12:31:12+05:30",
   "MPHASIS": "2026-12-07T12:50:44+05:30",
+  "NEOGEN": "2026-12-07T14:40:44+05:30",
+  "NEWGEN": "2026-12-07T14:40:43+05:30",
   "REDINGTON": "2026-12-07T09:31:14+05:30",
   "TATAELXSI": "2026-12-07T09:40:46+05:30",
   "TECHM": "2026-12-07T12:01:06+05:30"
@@ -333,7 +371,9 @@
   "LEAPIND",
   "DIXON",
   "HCLTECH",
-  "KARURVYSYA"
+  "KARURVYSYA",
+  "NEWGEN",
+  "NEOGEN"
  ],
  "warned_blind": false
 }
