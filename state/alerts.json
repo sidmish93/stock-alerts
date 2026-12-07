@@ -113,6 +113,14 @@
    "level": 5.0,
    "symbol": "COFORGE",
    "value": 5.2
+  },
+  {
+   "at": "12:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "REDINGTON",
+   "value": 5.08
   }
  ],
  "latched": {
@@ -121,8 +129,8 @@
   "INTELLECT|daily|up|5": 5.77,
   "KPITTECH|daily|up|5": 5.46,
   "LTM|daily|up|5": 5.56,
-  "TATAELXSI|daily|up|5": 6.17,
-  "TECHM|daily|up|5": 5.14
+  "REDINGTON|daily|up|5": 5.08,
+  "TATAELXSI|daily|up|5": 6.17
  },
  "news_sent": [
   {
