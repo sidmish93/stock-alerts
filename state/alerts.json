@@ -1,93 +1,10 @@
 {
- "day": "2026-12-04",
- "digested": true,
- "fired": [
-  {
-   "at": "09:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARAS",
-   "value": 5.8
-  },
-  {
-   "at": "10:01",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KAYNES",
-   "value": -5.03
-  },
-  {
-   "at": "10:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CANHLIFE",
-   "value": 6.14
-  },
-  {
-   "at": "10:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KAYNES",
-   "value": -5.03
-  },
-  {
-   "at": "11:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KAYNES",
-   "value": -5.06
-  },
-  {
-   "at": "12:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CUB",
-   "value": -5.42
-  },
-  {
-   "at": "14:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RBLBANK",
-   "value": 5.24
-  },
-  {
-   "at": "14:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GROWW",
-   "value": 5.11
-  },
-  {
-   "at": "15:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GROWW",
-   "value": 5.28
-  }
- ],
- "latched": {
-  "CUB|daily|down|5": 5.42,
-  "GROWW|daily|up|5": 5.28,
-  "KAYNES|daily|down|5": 5.06,
-  "PARAS|daily|up|5": 5.8
- },
- "shared": [
-  "PARAS",
-  "KAYNES",
-  "CANHLIFE",
-  "CUB",
-  "RBLBANK",
-  "GROWW"
- ],
+ "day": "2026-12-07",
+ "digested": false,
+ "fired": [],
+ "latched": {},
+ "news_sent": [],
+ "news_wait": {},
+ "shared": [],
  "warned_blind": false
 }
