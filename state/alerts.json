@@ -137,6 +137,30 @@
    "level": 5.0,
    "symbol": "TECHM",
    "value": 5.11
+  },
+  {
+   "at": "12:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MPHASIS",
+   "value": 5.28
+  },
+  {
+   "at": "12:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "LAURUSLABS",
+   "value": 5.47
+  },
+  {
+   "at": "12:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "LEAPIND",
+   "value": 5.17
   }
  ],
  "latched": {
@@ -144,8 +168,10 @@
   "COHANCE|daily|up|5": 5.34,
   "INTELLECT|daily|up|5": 5.77,
   "KPITTECH|daily|up|5": 5.46,
+  "LAURUSLABS|daily|up|5": 5.47,
+  "LEAPIND|daily|up|5": 5.17,
   "LTM|daily|up|5": 5.56,
-  "MASTEK|daily|up|5": 5.27,
+  "MPHASIS|daily|up|5": 5.28,
   "REDINGTON|daily|up|5": 5.08,
   "TATAELXSI|daily|up|5": 6.17,
   "TECHM|daily|up|5": 5.11
@@ -200,8 +226,11 @@
   "INTELLECT": "2026-12-07T11:01:00+05:30",
   "KOLTEPATIL": "2026-12-07T09:40:52+05:30",
   "KPITTECH": "2026-12-07T09:40:46+05:30",
+  "LAURUSLABS": "2026-12-07T12:50:48+05:30",
+  "LEAPIND": "2026-12-07T12:50:48+05:30",
   "LTM": "2026-12-07T09:40:46+05:30",
   "MASTEK": "2026-12-07T12:31:12+05:30",
+  "MPHASIS": "2026-12-07T12:50:44+05:30",
   "REDINGTON": "2026-12-07T09:31:14+05:30",
   "TATAELXSI": "2026-12-07T09:40:46+05:30",
   "TECHM": "2026-12-07T12:01:06+05:30"
@@ -218,7 +247,10 @@
   "TECHM",
   "COHANCE",
   "COFORGE",
-  "MASTEK"
+  "MASTEK",
+  "MPHASIS",
+  "LAURUSLABS",
+  "LEAPIND"
  ],
  "warned_blind": false
 }
