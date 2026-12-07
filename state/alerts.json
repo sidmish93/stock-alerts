@@ -217,19 +217,44 @@
    "level": 5.0,
    "symbol": "NEOGEN",
    "value": 5.29
+  },
+  {
+   "at": "14:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "HCLTECH",
+   "value": 5.18
+  },
+  {
+   "at": "14:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "LTM",
+   "value": 5.02
+  },
+  {
+   "at": "14:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "RSYSTEMS",
+   "value": 5.21
   }
  ],
  "latched": {
   "COFORGE|daily|up|5": 5.2,
   "COHANCE|daily|up|5": 5.34,
   "DIXON|daily|up|5": 5.01,
+  "HCLTECH|daily|up|5": 5.18,
   "INTELLECT|daily|up|5": 5.77,
   "KARURVYSYA|daily|up|5": 5.01,
   "KPITTECH|daily|up|5": 5.46,
   "LAURUSLABS|daily|up|5": 5.47,
-  "NEOGEN|daily|up|5": 5.29,
+  "LTM|daily|up|5": 5.02,
   "NEWGEN|daily|up|5": 5.25,
-  "REDINGTON|daily|up|5": 5.08,
+  "RSYSTEMS|daily|up|5": 5.21,
   "TATAELXSI|daily|up|5": 6.17
  },
  "news_sent": [
@@ -350,6 +375,7 @@
   "NEOGEN": "2026-12-07T14:40:44+05:30",
   "NEWGEN": "2026-12-07T14:40:43+05:30",
   "REDINGTON": "2026-12-07T09:31:14+05:30",
+  "RSYSTEMS": "2026-12-07T14:50:47+05:30",
   "TATAELXSI": "2026-12-07T09:40:46+05:30",
   "TECHM": "2026-12-07T12:01:06+05:30"
  },
@@ -373,7 +399,8 @@
   "HCLTECH",
   "KARURVYSYA",
   "NEWGEN",
-  "NEOGEN"
+  "NEOGEN",
+  "RSYSTEMS"
  ],
  "warned_blind": false
 }
