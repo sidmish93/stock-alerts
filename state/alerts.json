@@ -41,9 +41,18 @@
    "level": 5.0,
    "symbol": "KOLTEPATIL",
    "value": 7.47
+  },
+  {
+   "at": "09:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "FLUOROCHEM",
+   "value": 5.25
   }
  ],
  "latched": {
+  "FLUOROCHEM|daily|up|5": 5.25,
   "KOLTEPATIL|daily|up|5": 7.47,
   "KPITTECH|daily|up|5": 6.4,
   "LTM|daily|up|5": 6.24,
@@ -52,6 +61,7 @@
  },
  "news_sent": [],
  "news_wait": {
+  "FLUOROCHEM": "2026-12-07T09:50:51+05:30",
   "KOLTEPATIL": "2026-12-07T09:40:52+05:30",
   "KPITTECH": "2026-12-07T09:40:46+05:30",
   "LTM": "2026-12-07T09:40:46+05:30",
@@ -63,7 +73,8 @@
   "KPITTECH",
   "LTM",
   "TATAELXSI",
-  "KOLTEPATIL"
+  "KOLTEPATIL",
+  "FLUOROCHEM"
  ],
  "warned_blind": false
 }
