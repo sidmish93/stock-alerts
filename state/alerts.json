@@ -1,10 +1,25 @@
 {
  "day": "2026-12-07",
  "digested": false,
- "fired": [],
- "latched": {},
+ "fired": [
+  {
+   "at": "09:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "REDINGTON",
+   "value": 5.83
+  }
+ ],
+ "latched": {
+  "REDINGTON|daily|up|5": 5.83
+ },
  "news_sent": [],
- "news_wait": {},
- "shared": [],
+ "news_wait": {
+  "REDINGTON": "2026-12-07T09:31:14+05:30"
+ },
+ "shared": [
+  "REDINGTON"
+ ],
  "warned_blind": false
 }
