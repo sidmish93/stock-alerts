@@ -193,16 +193,24 @@
    "level": 5.0,
    "symbol": "KARURVYSYA",
    "value": 5.01
+  },
+  {
+   "at": "14:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "DIXON",
+   "value": 5.01
   }
  ],
  "latched": {
   "COFORGE|daily|up|5": 5.2,
   "COHANCE|daily|up|5": 5.34,
+  "DIXON|daily|up|5": 5.01,
   "INTELLECT|daily|up|5": 5.77,
   "KARURVYSYA|daily|up|5": 5.01,
   "KPITTECH|daily|up|5": 5.46,
   "LAURUSLABS|daily|up|5": 5.47,
-  "LTM|daily|up|5": 5.56,
   "REDINGTON|daily|up|5": 5.08,
   "TATAELXSI|daily|up|5": 6.17
  },
