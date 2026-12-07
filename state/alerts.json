@@ -57,9 +57,27 @@
    "level": 5.0,
    "symbol": "GALAXYSURF",
    "value": 5.19
+  },
+  {
+   "at": "11:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "INTELLECT",
+   "value": 5.77
+  },
+  {
+   "at": "11:00",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KPITTECH",
+   "value": 5.46
   }
  ],
  "latched": {
+  "INTELLECT|daily|up|5": 5.77,
+  "KPITTECH|daily|up|5": 5.46,
   "TATAELXSI|daily|up|5": 6.17
  },
  "news_sent": [
@@ -76,6 +94,7 @@
  "news_wait": {
   "FLUOROCHEM": "2026-12-07T09:50:51+05:30",
   "GALAXYSURF": "2026-12-07T10:01:00+05:30",
+  "INTELLECT": "2026-12-07T11:01:00+05:30",
   "KOLTEPATIL": "2026-12-07T09:40:52+05:30",
   "KPITTECH": "2026-12-07T09:40:46+05:30",
   "LTM": "2026-12-07T09:40:46+05:30",
@@ -89,7 +108,8 @@
   "TATAELXSI",
   "KOLTEPATIL",
   "FLUOROCHEM",
-  "GALAXYSURF"
+  "GALAXYSURF",
+  "INTELLECT"
  ],
  "warned_blind": false
 }
