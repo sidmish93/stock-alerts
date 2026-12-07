@@ -265,6 +265,22 @@
    "level": 5.0,
    "symbol": "REDINGTON",
    "value": 5.05
+  },
+  {
+   "at": "15:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "TECHM",
+   "value": 5.16
+  },
+  {
+   "at": "15:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "RSYSTEMS",
+   "value": 5.13
   }
  ],
  "latched": {
@@ -277,11 +293,12 @@
   "KPITTECH|daily|up|5": 5.46,
   "LAURUSLABS|daily|up|5": 5.47,
   "LTM|daily|up|5": 5.02,
-  "MASTEK|daily|up|5": 5.07,
   "NEWGEN|daily|up|5": 5.25,
   "REDINGTON|daily|up|5": 5.05,
+  "RSYSTEMS|daily|up|5": 5.13,
   "SONATSOFTW|daily|up|5": 5.15,
-  "TATAELXSI|daily|up|5": 6.17
+  "TATAELXSI|daily|up|5": 6.17,
+  "TECHM|daily|up|5": 5.16
  },
  "news_sent": [
   {
