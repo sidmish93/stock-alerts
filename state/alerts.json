@@ -62,7 +62,17 @@
  "latched": {
   "TATAELXSI|daily|up|5": 6.17
  },
- "news_sent": [],
+ "news_sent": [
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "LTM",
+   "title": "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains",
+   "url": "https://www.moneycontrol.com/news/business/markets/nifty-it-surges-3-amid-concerns-over-nvidia-s-role-in-ai-financing-ltm-coforge-lead-gains-14097527.html",
+   "urls": [],
+   "words": "amid concerns nvidia role ai financing coforge lead"
+  }
+ ],
  "news_wait": {
   "FLUOROCHEM": "2026-12-07T09:50:51+05:30",
   "GALAXYSURF": "2026-12-07T10:01:00+05:30",
