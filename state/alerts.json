@@ -81,11 +81,20 @@
    "level": 5.0,
    "symbol": "REDINGTON",
    "value": 5.03
+  },
+  {
+   "at": "11:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "LTM",
+   "value": 5.56
   }
  ],
  "latched": {
   "INTELLECT|daily|up|5": 5.77,
   "KPITTECH|daily|up|5": 5.46,
+  "LTM|daily|up|5": 5.56,
   "REDINGTON|daily|up|5": 5.03,
   "TATAELXSI|daily|up|5": 6.17
  },
