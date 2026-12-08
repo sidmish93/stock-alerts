@@ -1,450 +1,98 @@
 {
- "day": "2026-12-07",
- "digested": true,
+ "day": "2026-12-08",
+ "digested": false,
  "fired": [
   {
-   "at": "09:31",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "REDINGTON",
-   "value": 5.83
-  },
-  {
-   "at": "09:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KPITTECH",
-   "value": 6.4
-  },
-  {
-   "at": "09:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "LTM",
-   "value": 6.24
-  },
-  {
-   "at": "09:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TATAELXSI",
-   "value": 6.17
-  },
-  {
-   "at": "09:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KOLTEPATIL",
-   "value": 7.47
-  },
-  {
-   "at": "09:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "FLUOROCHEM",
-   "value": 5.25
-  },
-  {
-   "at": "10:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GALAXYSURF",
-   "value": 5.19
-  },
-  {
-   "at": "11:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "INTELLECT",
-   "value": 5.77
-  },
-  {
-   "at": "11:00",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KPITTECH",
-   "value": 5.46
-  },
-  {
-   "at": "11:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "REDINGTON",
-   "value": 5.03
-  },
-  {
-   "at": "11:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "LTM",
-   "value": 5.56
-  },
-  {
-   "at": "12:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TECHM",
-   "value": 5.14
-  },
-  {
-   "at": "12:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "COHANCE",
-   "value": 5.34
-  },
-  {
-   "at": "12:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "COFORGE",
-   "value": 5.2
-  },
-  {
-   "at": "12:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "REDINGTON",
-   "value": 5.08
-  },
-  {
-   "at": "12:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MASTEK",
-   "value": 5.27
-  },
-  {
-   "at": "12:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TECHM",
-   "value": 5.11
-  },
-  {
-   "at": "12:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MPHASIS",
-   "value": 5.28
-  },
-  {
-   "at": "12:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "LAURUSLABS",
-   "value": 5.47
-  },
-  {
-   "at": "12:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "LEAPIND",
-   "value": 5.17
-  },
-  {
-   "at": "13:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "DIXON",
-   "value": 5.22
-  },
-  {
-   "at": "13:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "HCLTECH",
-   "value": 5.13
-  },
-  {
-   "at": "14:00",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MASTEK",
-   "value": 5.49
-  },
-  {
-   "at": "14:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KARURVYSYA",
-   "value": 5.01
-  },
-  {
-   "at": "14:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "DIXON",
-   "value": 5.01
-  },
-  {
-   "at": "14:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "NEWGEN",
-   "value": 5.25
-  },
-  {
-   "at": "14:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "NEOGEN",
-   "value": 5.29
-  },
-  {
-   "at": "14:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "HCLTECH",
-   "value": 5.18
-  },
-  {
-   "at": "14:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "LTM",
-   "value": 5.02
-  },
-  {
-   "at": "14:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RSYSTEMS",
-   "value": 5.21
-  },
-  {
-   "at": "15:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MASTEK",
-   "value": 5.07
-  },
-  {
-   "at": "15:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SONATSOFTW",
-   "value": 5.15
-  },
-  {
-   "at": "15:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "REDINGTON",
-   "value": 5.05
-  },
-  {
-   "at": "15:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TECHM",
-   "value": 5.16
-  },
-  {
-   "at": "15:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RSYSTEMS",
-   "value": 5.13
+   "symbol": "BHARATFORG",
+   "value": 5.64
   }
  ],
  "latched": {
-  "COFORGE|daily|up|5": 5.2,
-  "COHANCE|daily|up|5": 5.34,
-  "DIXON|daily|up|5": 5.01,
-  "HCLTECH|daily|up|5": 5.18,
-  "INTELLECT|daily|up|5": 5.77,
-  "KARURVYSYA|daily|up|5": 5.01,
-  "KPITTECH|daily|up|5": 5.46,
-  "LAURUSLABS|daily|up|5": 5.47,
-  "LTM|daily|up|5": 5.02,
-  "NEWGEN|daily|up|5": 5.25,
-  "RSYSTEMS|daily|up|5": 5.13,
-  "SONATSOFTW|daily|up|5": 5.15,
-  "TATAELXSI|daily|up|5": 6.17,
-  "TECHM|daily|up|5": 5.16
+  "BHARATFORG|daily|up|5": 5.64
  },
  "news_sent": [
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "LTM",
-   "title": "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains",
-   "url": "https://www.moneycontrol.com/news/business/markets/nifty-it-surges-3-amid-concerns-over-nvidia-s-role-in-ai-financing-ltm-coforge-lead-gains-14097527.html",
-   "urls": [],
-   "words": "amid concerns nvidia role ai financing coforge lead"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "7"
-   ],
-   "symbol": "COHANCE",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?",
-   "url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "urls": [],
-   "words": "trade spotlight how should you trade bharat dynamics zensar tech cipla godrej consumer products others december"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "COFORGE",
-   "title": "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains",
-   "url": "https://www.moneycontrol.com/news/business/markets/nifty-it-surges-3-amid-concerns-over-nvidia-s-role-in-ai-financing-ltm-coforge-lead-gains-14097527.html",
-   "urls": [],
-   "words": "amid concerns nvidia role ai financing ltm lead"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "57"
-   ],
-   "symbol": "KPITTECH",
-   "title": "KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price",
-   "url": "https://www.livemint.com/market/stock-market-news/kpit-technologies-shares-jump-7-despite-57-fall-in-a-year-buy-or-sell-brokerages-views-target-price-11796624214073.html",
-   "urls": [],
-   "words": "despite year buy or sell brokerages views target"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "16400"
-   ],
-   "symbol": "DIXON",
-   "title": "Buy Dixon Technologies; target of Rs 16,400: Emkay Global Financial",
-   "url": "https://www.moneycontrol.com/news/business/stocks/buy-dixon-technologies-target-of-rs-16-400-emkay-global-financial-2-14097497.html",
-   "urls": [],
-   "words": "buy target emkay global financial"
-  },
   {
    "copies": [
     {
      "numbers": [
-      "500",
-      "660"
+      "15000"
      ],
-     "words": "plans million ai fund sauce raises"
+     "words": "beml data patterns consortium wins amca project"
+    },
+    {
+     "numbers": [],
+     "words": "beml data patterns win race build indias first stealth fighter jet report"
     },
     {
      "numbers": [
-      "500"
+      "15000"
      ],
-     "words": "exploring million fund expand ai deeptech investments"
+     "words": "beml data patterns consortium wins amca fighter project"
+    },
+    {
+     "numbers": [
+      "15000"
+     ],
+     "words": "led consortium beats tata combine amca prototype project"
+    },
+    {
+     "numbers": [],
+     "words": "next gen fighters consortium emerges winner"
+    },
+    {
+     "numbers": [],
+     "words": "led consortium wins bid develop fifth gen fighter jets boost iaf amca programme details"
+    },
+    {
+     "numbers": [],
+     "words": "amca fighter jet project what brokerages expect data patterns amca order win"
+    },
+    {
+     "numbers": [],
+     "words": "led group wins race develop india fifth gen stealth fighter jet"
+    },
+    {
+     "numbers": [
+      "7",
+      "15000"
+     ],
+     "words": "beml data patterns amca project win"
+    },
+    {
+     "numbers": [
+      "5"
+     ],
+     "words": "consortium wins bid build indigenous 5th gen fighter jet"
     }
    ],
-   "numbers": [
-    "500"
-   ],
-   "symbol": "HCLTECH",
-   "title": "Exclusive: HCLTech plans to set up $500 million fund for AI, deeptech startups: sources",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/exclusive-hcltech-plans-to-set-up-500-million-fund-for-ai-deeptech-startups-sources/articleshow/136504075.cms",
+   "numbers": [],
+   "symbol": "BHARATFORG",
+   "title": "Bharat Forge-led consortium wins project to develop India's indigenous fifth-generation fighter jet AMCA: Report",
+   "url": "https://www.moneycontrol.com/news/business/companies/bharat-forge-led-consortium-wins-project-to-develop-india-s-indigenous-fifth-generation-fighter-jet-amca-report-14098196.html",
    "urls": [
-    "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms",
-    "https://cio.economictimes.indiatimes.com/news/investments/hcltech-exploring-500-million-fund-to-expand-ai-deeptech-investments/136516061"
+    "https://economictimes.indiatimes.com/news/defence/bharat-forge-beml-data-patterns-consortium-wins-rs-15000-crore-amca-project/articleshow/136532728.cms",
+    "https://www.ndtvprofit.com/business/bharat-forge-beml-data-patterns-win-race-to-build-indias-first-stealth-fighter-jet-report-12430443",
+    "https://www.cnbctv18.com/india/bharat-forge-led-consortium-wins-rs-15000-crore-project-to-develop-indias-indigenous-fifth-generation-fighter-jet-20049938.htm",
+    "https://www.cnbctv18.com/india/bharat-forge-led-consortium-beats-tata-lt-combine-for-rs15000-crore-amca-prototype-project-20050091.htm",
+    "https://economictimes.indiatimes.com/news/defence/bharat-forge-wins-contract-to-develop-indias-first-next-gen-stealth-fighter-jet/articleshow/136540415.cms",
+    "https://www.livemint.com/companies/news/bharat-forge-led-consortium-wins-bid-to-develop-fifth-gen-fighter-jets-to-boost-iaf-s-amca-programme-details-11796692678291.html",
+    "https://www.ndtvprofit.com/markets/amca-fighter-jet-project-what-brokerages-expect-from-bharat-forge-data-patterns-after-amca-order-win-12432005",
+    "https://infra.economictimes.indiatimes.com/news/aviation/bharat-forge-led-group-wins-race-to-develop-indias-fifth-gen-stealth-fighter-jet/136546639",
+    "https://www.cnbctv18.com/market/bharat-forge-beml-data-patterns-share-price-15000-crore-acma-project-win-outbids-peers-scope-parts-timeline-impact-20050218.htm",
+    "https://www.business-standard.com/companies/news/bharat-forge-led-consortium-wins-race-to-build-indigenous-fighter-jet-126120701434_1.html"
    ],
-   "words": "exclusive plans set million fund ai deeptech startups sources"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "TECHM",
-   "title": "Tech Mahindra launches Forward Deployed Engineering unit to scale enterprise AI adoption",
-   "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/tech-mahindra-launches-forward-deployed-engineering-unit-to-scale-enterprise-ai-adoption/136521450",
-   "urls": [],
-   "words": "launches forward deployed engineering unit scale enterprise ai adoption"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "NEWGEN",
-   "title": "IT Stocks Gain: Hexaware, Newgen Lead, Happiest Minds Defies Sectoral Rally",
-   "url": "https://www.ndtvprofit.com/markets/it-stocks-gains-hexaware-newgen-lead-happiest-minds-defies-sectoral-rally-12427394",
-   "urls": [],
-   "words": "hexaware lead happiest minds defies sectoral"
+   "words": "led consortium wins project develop india indigenous fifth generation fighter jet amca report"
   }
  ],
  "news_wait": {
-  "COFORGE": "2026-12-07T12:10:48+05:30",
-  "COHANCE": "2026-12-07T12:01:06+05:30",
-  "DIXON": "2026-12-07T13:31:19+05:30",
-  "FLUOROCHEM": "2026-12-07T09:50:51+05:30",
-  "GALAXYSURF": "2026-12-07T10:01:00+05:30",
-  "HCLTECH": "2026-12-07T13:31:21+05:30",
-  "INTELLECT": "2026-12-07T11:01:00+05:30",
-  "KARURVYSYA": "2026-12-07T14:10:42+05:30",
-  "KOLTEPATIL": "2026-12-07T09:40:52+05:30",
-  "KPITTECH": "2026-12-07T09:40:46+05:30",
-  "LAURUSLABS": "2026-12-07T12:50:48+05:30",
-  "LEAPIND": "2026-12-07T12:50:48+05:30",
-  "LTM": "2026-12-07T09:40:46+05:30",
-  "MASTEK": "2026-12-07T12:31:12+05:30",
-  "MPHASIS": "2026-12-07T12:50:44+05:30",
-  "NEOGEN": "2026-12-07T14:40:44+05:30",
-  "NEWGEN": "2026-12-07T14:40:43+05:30",
-  "REDINGTON": "2026-12-07T09:31:14+05:30",
-  "RSYSTEMS": "2026-12-07T14:50:47+05:30",
-  "SONATSOFTW": "2026-12-07T15:01:02+05:30",
-  "TATAELXSI": "2026-12-07T09:40:46+05:30",
-  "TECHM": "2026-12-07T12:01:06+05:30"
+  "BHARATFORG": "2026-12-08T09:20:45+05:30"
  },
  "shared": [
-  "REDINGTON",
-  "KPITTECH",
-  "LTM",
-  "TATAELXSI",
-  "KOLTEPATIL",
-  "FLUOROCHEM",
-  "GALAXYSURF",
-  "INTELLECT",
-  "TECHM",
-  "COHANCE",
-  "COFORGE",
-  "MASTEK",
-  "MPHASIS",
-  "LAURUSLABS",
-  "LEAPIND",
-  "DIXON",
-  "HCLTECH",
-  "KARURVYSYA",
-  "NEWGEN",
-  "NEOGEN",
-  "RSYSTEMS",
-  "SONATSOFTW"
+  "BHARATFORG"
  ],
  "warned_blind": false
 }
