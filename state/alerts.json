@@ -41,11 +41,20 @@
    "level": 5.0,
    "symbol": "AVALON",
    "value": 5.3
+  },
+  {
+   "at": "13:40",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PNCINFRA",
+   "value": 5.92
   }
  ],
  "latched": {
   "AVALON|daily|up|5": 5.3,
   "BHARATFORG|daily|up|5": 5.64,
+  "PNCINFRA|daily|up|5": 5.92,
   "RATEGAIN|daily|up|5": 6.57
  },
  "news_sent": [
@@ -136,6 +145,7 @@
  "news_wait": {
   "AVALON": "2026-12-08T11:10:43+05:30",
   "BHARATFORG": "2026-12-08T09:20:45+05:30",
+  "PNCINFRA": "2026-12-08T13:40:48+05:30",
   "RATEGAIN": "2026-12-08T10:50:47+05:30",
   "SRF": "2026-12-08T11:01:04+05:30"
  },
@@ -143,7 +153,8 @@
   "BHARATFORG",
   "RATEGAIN",
   "SRF",
-  "AVALON"
+  "AVALON",
+  "PNCINFRA"
  ],
  "warned_blind": false
 }
