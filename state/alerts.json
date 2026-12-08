@@ -25,9 +25,18 @@
    "level": 5.0,
    "symbol": "SRF",
    "value": 5.18
+  },
+  {
+   "at": "11:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AVALON",
+   "value": 6.25
   }
  ],
  "latched": {
+  "AVALON|daily|up|5": 6.25,
   "BHARATFORG|daily|up|5": 5.64,
   "RATEGAIN|daily|up|5": 6.57,
   "SRF|daily|up|5": 5.18
@@ -107,6 +116,7 @@
   }
  ],
  "news_wait": {
+  "AVALON": "2026-12-08T11:10:43+05:30",
   "BHARATFORG": "2026-12-08T09:20:45+05:30",
   "RATEGAIN": "2026-12-08T10:50:47+05:30",
   "SRF": "2026-12-08T11:01:04+05:30"
@@ -114,7 +124,8 @@
  "shared": [
   "BHARATFORG",
   "RATEGAIN",
-  "SRF"
+  "SRF",
+  "AVALON"
  ],
  "warned_blind": false
 }
