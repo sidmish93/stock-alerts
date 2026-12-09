@@ -33,9 +33,18 @@
    "level": 5.0,
    "symbol": "GOKEX",
    "value": 5.21
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AZAD",
+   "value": 5.36
   }
  ],
  "latched": {
+  "AZAD|daily|up|5": 5.36,
   "ETERNAL|daily|up|5": 5.31,
   "SWIGGY|daily|up|5": 5.72
  },
@@ -129,9 +138,21 @@
    "url": "https://www.cnbctv18.com/market/eternal-share-price-surges-kotak-sets-450-target-on-easing-quick-commerce-competition-20051117.htm",
    "urls": [],
    "words": "swiggy announces instamart scale back kotak sets target"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "1000"
+   ],
+   "symbol": "GOKEX",
+   "title": "Buy Gokaldas Exports; target of Rs 1000: Prabhudas Lilladher",
+   "url": "https://www.moneycontrol.com/news/business/stocks/buy-gokaldas-exports-target-of-rs-1000-prabhudas-lilladher-14099513.html",
+   "urls": [],
+   "words": "buy target prabhudas lilladher"
   }
  ],
  "news_wait": {
+  "AZAD": "2026-12-09T10:50:50+05:30",
   "ETERNAL": "2026-12-09T10:10:44+05:30",
   "GOKEX": "2026-12-09T10:10:46+05:30",
   "SWIGGY": "2026-12-09T09:50:50+05:30",
@@ -141,7 +162,8 @@
   "TCIEXP",
   "SWIGGY",
   "ETERNAL",
-  "GOKEX"
+  "GOKEX",
+  "AZAD"
  ],
  "warned_blind": false
 }
