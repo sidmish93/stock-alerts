@@ -41,11 +41,20 @@
    "level": 5.0,
    "symbol": "AZAD",
    "value": 5.36
+  },
+  {
+   "at": "11:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PARAS",
+   "value": 5.65
   }
  ],
  "latched": {
   "AZAD|daily|up|5": 5.36,
   "ETERNAL|daily|up|5": 5.31,
+  "PARAS|daily|up|5": 5.65,
   "SWIGGY|daily|up|5": 5.72
  },
  "news_sent": [
@@ -155,6 +164,7 @@
   "AZAD": "2026-12-09T10:50:50+05:30",
   "ETERNAL": "2026-12-09T10:10:44+05:30",
   "GOKEX": "2026-12-09T10:10:46+05:30",
+  "PARAS": "2026-12-09T11:01:09+05:30",
   "SWIGGY": "2026-12-09T09:50:50+05:30",
   "TCIEXP": "2026-12-09T09:40:41+05:30"
  },
@@ -163,7 +173,8 @@
   "SWIGGY",
   "ETERNAL",
   "GOKEX",
-  "AZAD"
+  "AZAD",
+  "PARAS"
  ],
  "warned_blind": false
 }
