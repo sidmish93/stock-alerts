@@ -9,17 +9,98 @@
    "level": 5.0,
    "symbol": "TCIEXP",
    "value": 5.03
+  },
+  {
+   "at": "09:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SWIGGY",
+   "value": 5.72
   }
  ],
  "latched": {
-  "TCIEXP|daily|up|5": 5.03
+  "SWIGGY|daily|up|5": 5.72
  },
- "news_sent": [],
+ "news_sent": [
+  {
+   "copies": [
+    {
+     "numbers": [
+      "10",
+      "340"
+     ],
+     "words": "instamart exit around cities days cutting jobs"
+    },
+    {
+     "numbers": [
+      "10"
+     ],
+     "words": "instamart prepares shut operations about smaller cities"
+    },
+    {
+     "numbers": [
+      "5",
+      "10"
+     ],
+     "words": "recover lows instamart plans exit tier ii iii cities"
+    },
+    {
+     "numbers": [
+      "10"
+     ],
+     "words": "instamart exits cities why reworking store network what comes next"
+    },
+    {
+     "numbers": [
+      "9",
+      "10"
+     ],
+     "words": "swing day low instamart looks exit smaller cities amid cost cutting push"
+    },
+    {
+     "numbers": [
+      "2",
+      "10"
+     ],
+     "words": "instamart prepares exit cities amid cost cutting push"
+    }
+   ],
+   "numbers": [
+    "10"
+   ],
+   "symbol": "SWIGGY",
+   "title": "Swiggy's Instamart to shut operations in 10 tier-II, III cities days after trimming workforce",
+   "url": "https://www.moneycontrol.com/news/business/startup/swiggy-s-instamart-to-shut-operations-in-10-tier-ii-iii-cities-days-after-trimming-workforce-14099076.html",
+   "urls": [
+    "https://www.cnbctv18.com/business/companies/swiggy-instamart-to-exit-around-10-cities-days-after-cutting-340-jobs-20050877.htm",
+    "https://www.business-standard.com/companies/news/swiggy-s-instamart-prepares-to-shut-operations-in-about-10-smaller-cities-126120801642_1.html",
+    "https://www.cnbctv18.com/market/swiggy-share-price-instamart-plan-to-exit-10-tier-ii-and-iii-cities-biz-viability-losses-20051028.htm",
+    "https://www.ndtvprofit.com/markets/swiggy-instamart-exits-10-cities-why-it-is-reworking-its-store-network-and-what-it-is-doing-instead-12437424",
+    "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-in-focus-as-instamart-looks-to-exit-10-smaller-cities-amid-cost-cutting-push/articleshow/136579151.cms",
+    "https://www.moneycontrol.com/news/business/markets/swiggy-shares-rise-over-2-as-instamart-prepares-to-exit-10-cities-amid-cost-cutting-push-14099332.html"
+   ],
+   "words": "instamart shut operations tier ii iii cities days trimming workforce"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "450"
+   ],
+   "symbol": "SWIGGY",
+   "title": "Eternal shares gain 4% as Swiggy announces InstaMart scale back; Kotak sets \u20b9450 target",
+   "url": "https://www.cnbctv18.com/market/eternal-share-price-surges-kotak-sets-450-target-on-easing-quick-commerce-competition-20051117.htm",
+   "urls": [],
+   "words": "eternal announces instamart scale back kotak sets target"
+  }
+ ],
  "news_wait": {
+  "SWIGGY": "2026-12-09T09:50:50+05:30",
   "TCIEXP": "2026-12-09T09:40:41+05:30"
  },
  "shared": [
-  "TCIEXP"
+  "TCIEXP",
+  "SWIGGY"
  ],
  "warned_blind": false
 }
