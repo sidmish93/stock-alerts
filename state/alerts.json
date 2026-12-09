@@ -17,9 +17,27 @@
    "level": 5.0,
    "symbol": "SWIGGY",
    "value": 5.72
+  },
+  {
+   "at": "10:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ETERNAL",
+   "value": 5.31
+  },
+  {
+   "at": "10:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "GOKEX",
+   "value": 5.21
   }
  ],
  "latched": {
+  "ETERNAL|daily|up|5": 5.31,
+  "GOKEX|daily|up|5": 5.21,
   "SWIGGY|daily|up|5": 5.72
  },
  "news_sent": [
@@ -92,15 +110,39 @@
    "url": "https://www.cnbctv18.com/market/eternal-share-price-surges-kotak-sets-450-target-on-easing-quick-commerce-competition-20051117.htm",
    "urls": [],
    "words": "eternal announces instamart scale back kotak sets target"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "ETERNAL",
+   "title": "Blinkit Price War Eases? Kotak Raises Eternal Target Price, Sees Margin Upside",
+   "url": "https://www.ndtvprofit.com/markets/blinkit-price-war-eases-kotak-raises-eternal-target-price-sees-margin-upside-12437311",
+   "urls": [],
+   "words": "blinkit war eases kotak raises target sees margin upside"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "450"
+   ],
+   "symbol": "ETERNAL",
+   "title": "Eternal shares gain 4% as Swiggy announces InstaMart scale back; Kotak sets \u20b9450 target",
+   "url": "https://www.cnbctv18.com/market/eternal-share-price-surges-kotak-sets-450-target-on-easing-quick-commerce-competition-20051117.htm",
+   "urls": [],
+   "words": "swiggy announces instamart scale back kotak sets target"
   }
  ],
  "news_wait": {
+  "ETERNAL": "2026-12-09T10:10:44+05:30",
+  "GOKEX": "2026-12-09T10:10:46+05:30",
   "SWIGGY": "2026-12-09T09:50:50+05:30",
   "TCIEXP": "2026-12-09T09:40:41+05:30"
  },
  "shared": [
   "TCIEXP",
-  "SWIGGY"
+  "SWIGGY",
+  "ETERNAL",
+  "GOKEX"
  ],
  "warned_blind": false
 }
