@@ -57,9 +57,27 @@
    "level": 5.0,
    "symbol": "KEC",
    "value": 6.73
+  },
+  {
+   "at": "13:11",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "JSWINFRA",
+   "value": -5.31
+  },
+  {
+   "at": "13:11",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AAVAS",
+   "value": 5.05
   }
  ],
  "latched": {
+  "AAVAS|daily|up|5": 5.05,
+  "JSWINFRA|daily|down|5": 5.31,
   "KEC|daily|up|5": 6.73,
   "KOLTEPATIL|daily|up|5": 9.85,
   "MEDPLUS|daily|up|5": 5.49,
@@ -120,9 +138,33 @@
    "url": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/swiggy-rallies-on-small-city-exit-lifting-rival-eternal-past-40-billion-in-market-cap/136608048",
    "urls": [],
    "words": "small city exit lifting rival eternal past billion market cap"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "247"
+   ],
+   "symbol": "JSWINFRA",
+   "title": "JSW Infrastructure, Boskalis join hands to buy \u20b9247 crore dredger, set up India JV",
+   "url": "https://www.cnbctv18.com/business/companies/jsw-infrastructure-boskalis-join-hands-to-buy-rs247-crore-dredger-set-up-india-jv-20051616.htm",
+   "urls": [],
+   "words": "boskalis join hands buy dredger set india jv"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "1200"
+   ],
+   "symbol": "AAVAS",
+   "title": "Neutral AAVAS Financiers; target of Rs 1200: Motilal Oswal",
+   "url": "https://www.moneycontrol.com/news/business/earnings/neutral-aavas-financiers-target-of-rs-1200-motilal-oswal-14100619.html",
+   "urls": [],
+   "words": "neutral target motilal oswal"
   }
  ],
  "news_wait": {
+  "AAVAS": "2026-12-10T13:11:13+05:30",
+  "JSWINFRA": "2026-12-10T13:11:10+05:30",
   "KEC": "2026-12-10T12:31:16+05:30",
   "KOLTEPATIL": "2026-12-10T09:20:55+05:30",
   "MEDPLUS": "2026-12-10T11:01:01+05:30",
@@ -138,7 +180,9 @@
   "ZETWERK",
   "MEDPLUS",
   "SWIGGY",
-  "KEC"
+  "KEC",
+  "JSWINFRA",
+  "AAVAS"
  ],
  "warned_blind": false
 }
