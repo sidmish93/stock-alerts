@@ -97,15 +97,23 @@
    "level": 5.0,
    "symbol": "IGIL",
    "value": -5.47
+  },
+  {
+   "at": "15:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SUNDARMFIN",
+   "value": 5.38
   }
  ],
  "latched": {
   "AAVAS|daily|up|5": 5.05,
-  "IGIL|daily|down|5": 5.47,
   "JSWINFRA|daily|down|5": 5.31,
   "KEC|daily|up|5": 6.73,
   "MEDPLUS|daily|up|5": 5.49,
   "SPAL|daily|down|5": 79.19,
+  "SUNDARMFIN|daily|up|5": 5.38,
   "SWIGGY|daily|up|5": 5.08
  },
  "news_sent": [
@@ -195,6 +203,7 @@
   "MEDPLUS": "2026-12-10T11:01:01+05:30",
   "SAIL": "2026-12-10T09:31:17+05:30",
   "SPAL": "2026-12-10T09:20:47+05:30",
+  "SUNDARMFIN": "2026-12-10T15:20:53+05:30",
   "SWIGGY": "2026-12-10T12:10:44+05:30",
   "ZETWERK": "2026-12-10T09:31:21+05:30"
  },
@@ -208,7 +217,8 @@
   "KEC",
   "JSWINFRA",
   "AAVAS",
-  "IGIL"
+  "IGIL",
+  "SUNDARMFIN"
  ],
  "warned_blind": false
 }
