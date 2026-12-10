@@ -33,10 +33,19 @@
    "level": 5.0,
    "symbol": "ZETWERK",
    "value": 5.2
+  },
+  {
+   "at": "11:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MEDPLUS",
+   "value": 5.49
   }
  ],
  "latched": {
   "KOLTEPATIL|daily|up|5": 9.85,
+  "MEDPLUS|daily|up|5": 5.49,
   "SPAL|daily|down|5": 79.19,
   "ZETWERK|daily|up|5": 5.2
  },
@@ -61,10 +70,22 @@
    "url": "https://www.cnbctv18.com/market/stocks/sepc-share-price-loses-two-sail-contracts-for-iisco-steel-plant-expansion-project-20051569.htm",
    "urls": [],
    "words": "sepc loses two contracts iisco steel plant expansion project"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "1"
+   ],
+   "symbol": "KOLTEPATIL",
+   "title": "Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy",
+   "url": "https://www.livemint.com/market/stock-market-news/koltepatil-shares-jump-11-today-on-high-volumes-gain-17-in-1-week-should-you-buy-expert-suggests-this-strategy-11796878752450.html",
+   "urls": [],
+   "words": "kolte patil high volumes week should you buy expert suggests strategy"
   }
  ],
  "news_wait": {
   "KOLTEPATIL": "2026-12-10T09:20:55+05:30",
+  "MEDPLUS": "2026-12-10T11:01:01+05:30",
   "SAIL": "2026-12-10T09:31:17+05:30",
   "SPAL": "2026-12-10T09:20:47+05:30",
   "ZETWERK": "2026-12-10T09:31:21+05:30"
@@ -73,7 +94,8 @@
   "SPAL",
   "KOLTEPATIL",
   "SAIL",
-  "ZETWERK"
+  "ZETWERK",
+  "MEDPLUS"
  ],
  "warned_blind": false
 }
