@@ -17,20 +17,64 @@
    "level": 5.0,
    "symbol": "KOLTEPATIL",
    "value": 9.85
+  },
+  {
+   "at": "09:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SAIL",
+   "value": -5.15
+  },
+  {
+   "at": "09:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ZETWERK",
+   "value": 5.2
   }
  ],
  "latched": {
   "KOLTEPATIL|daily|up|5": 9.85,
-  "SPAL|daily|down|5": 79.19
+  "SAIL|daily|down|5": 5.15,
+  "SPAL|daily|down|5": 79.19,
+  "ZETWERK|daily|up|5": 5.2
  },
- "news_sent": [],
+ "news_sent": [
+  {
+   "copies": [],
+   "numbers": [
+    "148",
+    "4279"
+   ],
+   "symbol": "SAIL",
+   "title": "SAIL OFS launched at \u20b9148 per share; government eyes up to \u20b94,279 crore",
+   "url": "https://www.cnbctv18.com/market/sail-ofs-launched-at-rs-148-per-share-government-eyes-up-to-rs-4279-crore-20051537.htm",
+   "urls": [],
+   "words": "ofs launched per government eyes"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "SAIL",
+   "title": "SEPC loses two SAIL contracts for IISCO Steel plant expansion project",
+   "url": "https://www.cnbctv18.com/market/stocks/sepc-share-price-loses-two-sail-contracts-for-iisco-steel-plant-expansion-project-20051569.htm",
+   "urls": [],
+   "words": "sepc loses two contracts iisco steel plant expansion project"
+  }
+ ],
  "news_wait": {
   "KOLTEPATIL": "2026-12-10T09:20:55+05:30",
-  "SPAL": "2026-12-10T09:20:47+05:30"
+  "SAIL": "2026-12-10T09:31:17+05:30",
+  "SPAL": "2026-12-10T09:20:47+05:30",
+  "ZETWERK": "2026-12-10T09:31:21+05:30"
  },
  "shared": [
   "SPAL",
-  "KOLTEPATIL"
+  "KOLTEPATIL",
+  "SAIL",
+  "ZETWERK"
  ],
  "warned_blind": false
 }
