@@ -1,314 +1,36 @@
 {
- "day": "2026-12-09",
- "digested": true,
+ "day": "2026-12-10",
+ "digested": false,
  "fired": [
   {
-   "at": "09:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TCIEXP",
-   "value": 5.03
-  },
-  {
-   "at": "09:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": 5.72
-  },
-  {
-   "at": "10:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ETERNAL",
-   "value": 5.31
-  },
-  {
-   "at": "10:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GOKEX",
-   "value": 5.21
-  },
-  {
-   "at": "10:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AZAD",
-   "value": 5.36
-  },
-  {
-   "at": "11:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARAS",
-   "value": 5.65
-  },
-  {
-   "at": "11:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GOKEX",
-   "value": 6.15
-  },
-  {
-   "at": "11:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARAS",
-   "value": 5.13
-  },
-  {
-   "at": "12:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RSYSTEMS",
-   "value": 5.02
-  },
-  {
-   "at": "12:31",
+   "at": "09:20",
    "direction": "down",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "DIXON",
-   "value": -5.36
+   "symbol": "SPAL",
+   "value": -79.19
   },
   {
-   "at": "12:31",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "TATAELXSI",
-   "value": 5.24
-  },
-  {
-   "at": "12:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KPITTECH",
-   "value": 5.46
-  },
-  {
-   "at": "12:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "NAUKRI",
-   "value": 5.05
-  },
-  {
-   "at": "13:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MASTEK",
-   "value": 5.21
-  },
-  {
-   "at": "13:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "NAUKRI",
-   "value": 5.07
-  },
-  {
-   "at": "14:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "HEXT",
-   "value": 5.05
-  },
-  {
-   "at": "14:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AZAD",
-   "value": 5.1
-  },
-  {
-   "at": "15:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SONATSOFTW",
-   "value": 5.16
+   "symbol": "KOLTEPATIL",
+   "value": 9.85
   }
  ],
  "latched": {
-  "DIXON|daily|down|5": 5.36,
-  "ETERNAL|daily|up|5": 5.31,
-  "GOKEX|daily|up|5": 6.15,
-  "KPITTECH|daily|up|5": 5.46,
-  "MASTEK|daily|up|5": 5.21,
-  "NAUKRI|daily|up|5": 5.07,
-  "RSYSTEMS|daily|up|5": 5.02,
-  "TATAELXSI|daily|up|5": 5.24
+  "KOLTEPATIL|daily|up|5": 9.85,
+  "SPAL|daily|down|5": 79.19
  },
- "news_sent": [
-  {
-   "copies": [
-    {
-     "numbers": [
-      "10",
-      "340"
-     ],
-     "words": "instamart exit around cities days cutting jobs"
-    },
-    {
-     "numbers": [
-      "10"
-     ],
-     "words": "instamart prepares shut operations about smaller cities"
-    },
-    {
-     "numbers": [
-      "5",
-      "10"
-     ],
-     "words": "recover lows instamart plans exit tier ii iii cities"
-    },
-    {
-     "numbers": [
-      "10"
-     ],
-     "words": "instamart exits cities why reworking store network what comes next"
-    },
-    {
-     "numbers": [
-      "9",
-      "10"
-     ],
-     "words": "swing day low instamart looks exit smaller cities amid cost cutting push"
-    },
-    {
-     "numbers": [
-      "2",
-      "10"
-     ],
-     "words": "instamart prepares exit cities amid cost cutting push"
-    }
-   ],
-   "numbers": [
-    "10"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Swiggy's Instamart to shut operations in 10 tier-II, III cities days after trimming workforce",
-   "url": "https://www.moneycontrol.com/news/business/startup/swiggy-s-instamart-to-shut-operations-in-10-tier-ii-iii-cities-days-after-trimming-workforce-14099076.html",
-   "urls": [
-    "https://www.cnbctv18.com/business/companies/swiggy-instamart-to-exit-around-10-cities-days-after-cutting-340-jobs-20050877.htm",
-    "https://www.business-standard.com/companies/news/swiggy-s-instamart-prepares-to-shut-operations-in-about-10-smaller-cities-126120801642_1.html",
-    "https://www.cnbctv18.com/market/swiggy-share-price-instamart-plan-to-exit-10-tier-ii-and-iii-cities-biz-viability-losses-20051028.htm",
-    "https://www.ndtvprofit.com/markets/swiggy-instamart-exits-10-cities-why-it-is-reworking-its-store-network-and-what-it-is-doing-instead-12437424",
-    "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-in-focus-as-instamart-looks-to-exit-10-smaller-cities-amid-cost-cutting-push/articleshow/136579151.cms",
-    "https://www.moneycontrol.com/news/business/markets/swiggy-shares-rise-over-2-as-instamart-prepares-to-exit-10-cities-amid-cost-cutting-push-14099332.html"
-   ],
-   "words": "instamart shut operations tier ii iii cities days trimming workforce"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "450"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Eternal shares gain 4% as Swiggy announces InstaMart scale back; Kotak sets \u20b9450 target",
-   "url": "https://www.cnbctv18.com/market/eternal-share-price-surges-kotak-sets-450-target-on-easing-quick-commerce-competition-20051117.htm",
-   "urls": [],
-   "words": "eternal announces instamart scale back kotak sets target"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "ETERNAL",
-   "title": "Blinkit Price War Eases? Kotak Raises Eternal Target Price, Sees Margin Upside",
-   "url": "https://www.ndtvprofit.com/markets/blinkit-price-war-eases-kotak-raises-eternal-target-price-sees-margin-upside-12437311",
-   "urls": [],
-   "words": "blinkit war eases kotak raises target sees margin upside"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "450"
-   ],
-   "symbol": "ETERNAL",
-   "title": "Eternal shares gain 4% as Swiggy announces InstaMart scale back; Kotak sets \u20b9450 target",
-   "url": "https://www.cnbctv18.com/market/eternal-share-price-surges-kotak-sets-450-target-on-easing-quick-commerce-competition-20051117.htm",
-   "urls": [],
-   "words": "swiggy announces instamart scale back kotak sets target"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "1000"
-   ],
-   "symbol": "GOKEX",
-   "title": "Buy Gokaldas Exports; target of Rs 1000: Prabhudas Lilladher",
-   "url": "https://www.moneycontrol.com/news/business/stocks/buy-gokaldas-exports-target-of-rs-1000-prabhudas-lilladher-14099513.html",
-   "urls": [],
-   "words": "buy target prabhudas lilladher"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "DIXON",
-   "title": "Dixon Tech shares get a 'double downgrade' from JM Financial on two major headwinds",
-   "url": "https://www.cnbctv18.com/market/dixon-tech-share-price-jm-financial-double-downgrade-target-downside-demand-smartphone-volume-guidance-20051180.htm",
-   "urls": [],
-   "words": "tech get double downgrade jm financial two major headwinds"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "DIXON",
-   "title": "Dixon, Amber, PGEL, Nifty Consumer Durables index eye breakout: Systematix",
-   "url": "https://www.business-standard.com/markets/news/nifty-consumer-durables-index-nears-breakout-dixon-amber-pg-electroplast-in-focus-126120900237_1.html",
-   "urls": [],
-   "words": "amber pgel consumer durables index eye breakout systematix"
-  }
- ],
+ "news_sent": [],
  "news_wait": {
-  "AZAD": "2026-12-09T10:50:50+05:30",
-  "DIXON": "2026-12-09T12:31:19+05:30",
-  "ETERNAL": "2026-12-09T10:10:44+05:30",
-  "GOKEX": "2026-12-09T10:10:46+05:30",
-  "HEXT": "2026-12-09T14:10:46+05:30",
-  "KPITTECH": "2026-12-09T12:40:45+05:30",
-  "MASTEK": "2026-12-09T13:01:03+05:30",
-  "NAUKRI": "2026-12-09T12:50:50+05:30",
-  "PARAS": "2026-12-09T11:01:09+05:30",
-  "RSYSTEMS": "2026-12-09T12:10:48+05:30",
-  "SONATSOFTW": "2026-12-09T15:10:46+05:30",
-  "SWIGGY": "2026-12-09T09:50:50+05:30",
-  "TATAELXSI": "2026-12-09T12:31:21+05:30",
-  "TCIEXP": "2026-12-09T09:40:41+05:30"
+  "KOLTEPATIL": "2026-12-10T09:20:55+05:30",
+  "SPAL": "2026-12-10T09:20:47+05:30"
  },
  "shared": [
-  "TCIEXP",
-  "SWIGGY",
-  "ETERNAL",
-  "GOKEX",
-  "AZAD",
-  "PARAS",
-  "RSYSTEMS",
-  "DIXON",
-  "TATAELXSI",
-  "KPITTECH",
-  "NAUKRI",
-  "MASTEK",
-  "HEXT",
-  "SONATSOFTW"
+  "SPAL",
+  "KOLTEPATIL"
  ],
  "warned_blind": false
 }
