@@ -49,9 +49,18 @@
    "level": 5.0,
    "symbol": "SWIGGY",
    "value": 5.08
+  },
+  {
+   "at": "12:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KEC",
+   "value": 6.73
   }
  ],
  "latched": {
+  "KEC|daily|up|5": 6.73,
   "KOLTEPATIL|daily|up|5": 9.85,
   "MEDPLUS|daily|up|5": 5.49,
   "SPAL|daily|down|5": 79.19,
@@ -114,6 +123,7 @@
   }
  ],
  "news_wait": {
+  "KEC": "2026-12-10T12:31:16+05:30",
   "KOLTEPATIL": "2026-12-10T09:20:55+05:30",
   "MEDPLUS": "2026-12-10T11:01:01+05:30",
   "SAIL": "2026-12-10T09:31:17+05:30",
@@ -127,7 +137,8 @@
   "SAIL",
   "ZETWERK",
   "MEDPLUS",
-  "SWIGGY"
+  "SWIGGY",
+  "KEC"
  ],
  "warned_blind": false
 }
