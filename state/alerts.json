@@ -89,6 +89,14 @@
    "level": 5.0,
    "symbol": "PIIND",
    "value": -6.24
+  },
+  {
+   "at": "13:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SAPPHIRE",
+   "value": 7.74
   }
  ],
  "latched": {
@@ -97,6 +105,7 @@
   "KARURVYSYA|daily|down|5": 5.55,
   "NEOGEN|daily|down|5": 6.51,
   "PIIND|daily|down|5": 6.24,
+  "SAPPHIRE|daily|up|5": 7.74,
   "SPAL|daily|down|5": 5.84,
   "SWIGGY|daily|up|5": 5.56,
   "SYMBIOTEC|daily|up|5": 5.95,
@@ -187,6 +196,7 @@
   "KARURVYSYA": "2026-12-11T10:20:37+05:30",
   "NEOGEN": "2026-12-11T11:50:50+05:30",
   "PIIND": "2026-12-11T12:00:58+05:30",
+  "SAPPHIRE": "2026-12-11T13:10:47+05:30",
   "SPAL": "2026-12-11T09:50:42+05:30",
   "SWIGGY": "2026-12-11T10:20:47+05:30",
   "SYMBIOTEC": "2026-12-11T10:50:48+05:30",
@@ -202,7 +212,8 @@
   "SYMBIOTEC",
   "ZETWERK",
   "NEOGEN",
-  "PIIND"
+  "PIIND",
+  "SAPPHIRE"
  ],
  "warned_blind": false
 }
