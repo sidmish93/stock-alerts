@@ -129,9 +129,18 @@
    "level": 5.0,
    "symbol": "SUNDRMFAST",
    "value": 5.03
+  },
+  {
+   "at": "15:00",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "APOLLOTYRE",
+   "value": 5.12
   }
  ],
  "latched": {
+  "APOLLOTYRE|daily|up|5": 5.12,
   "CRAFTSMAN|daily|up|5": 6.45,
   "NEOGEN|daily|down|5": 6.51,
   "PIIND|daily|down|5": 6.24,
@@ -235,9 +244,19 @@
    "url": "https://www.moneycontrol.com/news/business/markets/why-are-midcap-smallcap-stocks-falling-today-pi-industries-kalyan-jewellers-karur-vysya-bank-and-hfcl-among-major-losers-14101716.html",
    "urls": [],
    "words": "why midcap smallcap falling kalyan jewellers karur vysya bank hfcl among major"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "CROMPTON",
+   "title": "Crompton Greaves enters industrial motor segment under Energion brand, shares jump 4%",
+   "url": "https://www.cnbctv18.com/market/crompton-greaves-share-price-enters-industrial-motor-segment-under-energion-brand-20052936.htm",
+   "urls": [],
+   "words": "enters industrial motor segment under energion brand"
   }
  ],
  "news_wait": {
+  "APOLLOTYRE": "2026-12-11T15:00:59+05:30",
   "CARBORUNIV": "2026-12-11T09:20:53+05:30",
   "CDSL": "2026-12-11T10:20:52+05:30",
   "CRAFTSMAN": "2026-12-11T09:50:40+05:30",
@@ -265,7 +284,8 @@
   "PIIND",
   "SAPPHIRE",
   "CROMPTON",
-  "SUNDRMFAST"
+  "SUNDRMFAST",
+  "APOLLOTYRE"
  ],
  "warned_blind": false
 }
