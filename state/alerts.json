@@ -81,6 +81,14 @@
    "level": 5.0,
    "symbol": "NEOGEN",
    "value": -6.51
+  },
+  {
+   "at": "12:00",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PIIND",
+   "value": -6.24
   }
  ],
  "latched": {
@@ -88,6 +96,7 @@
   "CRAFTSMAN|daily|up|5": 6.45,
   "KARURVYSYA|daily|down|5": 5.55,
   "NEOGEN|daily|down|5": 6.51,
+  "PIIND|daily|down|5": 6.24,
   "SPAL|daily|down|5": 5.84,
   "SWIGGY|daily|up|5": 5.56,
   "SYMBIOTEC|daily|up|5": 5.95,
@@ -149,6 +158,17 @@
    "url": "https://www.livemint.com/news/india/2-in-3-trips-abroad-45-budget-on-stays-swiggy-s-crew-decodes-how-indians-are-spending-on-travel-in-2026-11796914848117.html",
    "urls": [],
    "words": "trips abroad budget stays crew decodes how indians spending travel"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "37"
+   ],
+   "symbol": "PIIND",
+   "title": "BofA downgrades PI Industries to \u2018Underperform\u2019, cuts target price by 37%. Here\u2019s why",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bofa-downgrades-pi-industries-to-underperform-cuts-target-price-by-37-heres-why/articleshow/136643099.cms",
+   "urls": [],
+   "words": "bofa downgrades underperform cuts target here why"
   }
  ],
  "news_wait": {
@@ -157,6 +177,7 @@
   "CRAFTSMAN": "2026-12-11T09:50:40+05:30",
   "KARURVYSYA": "2026-12-11T10:20:37+05:30",
   "NEOGEN": "2026-12-11T11:50:50+05:30",
+  "PIIND": "2026-12-11T12:00:58+05:30",
   "SPAL": "2026-12-11T09:50:42+05:30",
   "SWIGGY": "2026-12-11T10:20:47+05:30",
   "SYMBIOTEC": "2026-12-11T10:50:48+05:30",
@@ -171,7 +192,8 @@
   "CDSL",
   "SYMBIOTEC",
   "ZETWERK",
-  "NEOGEN"
+  "NEOGEN",
+  "PIIND"
  ],
  "warned_blind": false
 }
