@@ -110,7 +110,6 @@
  "latched": {
   "CARBORUNIV|daily|up|5": 11.96,
   "CRAFTSMAN|daily|up|5": 6.45,
-  "CROMPTON|daily|up|5": 5.22,
   "NEOGEN|daily|down|5": 6.51,
   "PIIND|daily|down|5": 6.24,
   "SPAL|daily|down|5": 5.84,
@@ -194,6 +193,24 @@
    "url": "https://www.cnbctv18.com/access/exclusive/vijaya-diagnostic-craftsman-automation-infosys-cg-power-top-stock-picks-buy-sell-20052853.htm",
    "urls": [],
    "words": "technical analysts recommend vijaya diagnostic infosys advise sell cg power"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "KARURVYSYA",
+   "title": "Why are midcap, smallcap stocks falling today? PI Industries, Kalyan Jewellers, Karur Vysya Bank and HFCL among major losers",
+   "url": "https://www.moneycontrol.com/news/business/markets/why-are-midcap-smallcap-stocks-falling-today-pi-industries-kalyan-jewellers-karur-vysya-bank-and-hfcl-among-major-losers-14101716.html",
+   "urls": [],
+   "words": "why midcap smallcap falling pi industries kalyan jewellers hfcl among major"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "PIIND",
+   "title": "Why are midcap, smallcap stocks falling today? PI Industries, Kalyan Jewellers, Karur Vysya Bank and HFCL among major losers",
+   "url": "https://www.moneycontrol.com/news/business/markets/why-are-midcap-smallcap-stocks-falling-today-pi-industries-kalyan-jewellers-karur-vysya-bank-and-hfcl-among-major-losers-14101716.html",
+   "urls": [],
+   "words": "why midcap smallcap falling kalyan jewellers karur vysya bank hfcl among major"
   }
  ],
  "news_wait": {
