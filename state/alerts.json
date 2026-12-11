@@ -1,224 +1,48 @@
 {
- "day": "2026-12-10",
- "digested": true,
+ "day": "2026-12-11",
+ "digested": false,
  "fired": [
   {
    "at": "09:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SPAL",
-   "value": -79.19
-  },
-  {
-   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "KOLTEPATIL",
-   "value": 9.85
-  },
-  {
-   "at": "09:31",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SAIL",
-   "value": -5.15
-  },
-  {
-   "at": "09:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ZETWERK",
-   "value": 5.2
-  },
-  {
-   "at": "11:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MEDPLUS",
-   "value": 5.49
-  },
-  {
-   "at": "12:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": 5.08
-  },
-  {
-   "at": "12:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KEC",
-   "value": 6.73
-  },
-  {
-   "at": "13:11",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "JSWINFRA",
-   "value": -5.31
-  },
-  {
-   "at": "13:11",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AAVAS",
-   "value": 5.05
-  },
-  {
-   "at": "13:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KOLTEPATIL",
-   "value": 5.02
-  },
-  {
-   "at": "14:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KOLTEPATIL",
-   "value": 5.03
-  },
-  {
-   "at": "15:10",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "IGIL",
-   "value": -5.47
-  },
-  {
-   "at": "15:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SUNDARMFIN",
-   "value": 5.38
+   "symbol": "CARBORUNIV",
+   "value": 11.96
   }
  ],
  "latched": {
-  "AAVAS|daily|up|5": 5.05,
-  "JSWINFRA|daily|down|5": 5.31,
-  "KEC|daily|up|5": 6.73,
-  "MEDPLUS|daily|up|5": 5.49,
-  "SPAL|daily|down|5": 79.19,
-  "SUNDARMFIN|daily|up|5": 5.38,
-  "SWIGGY|daily|up|5": 5.08
+  "CARBORUNIV|daily|up|5": 11.96
  },
  "news_sent": [
   {
    "copies": [],
    "numbers": [
-    "148",
-    "4279"
+    "141"
    ],
-   "symbol": "SAIL",
-   "title": "SAIL OFS launched at \u20b9148 per share; government eyes up to \u20b94,279 crore",
-   "url": "https://www.cnbctv18.com/market/sail-ofs-launched-at-rs-148-per-share-government-eyes-up-to-rs-4279-crore-20051537.htm",
+   "symbol": "CARBORUNIV",
+   "title": "Carborundum Universal to invest $141 million in silicon carbide wafer plant with Infineon",
+   "url": "https://www.cnbctv18.com/market/stocks/carborundum-universal-share-price-to-invest-141-million-in-silicon-carbide-wafer-plant-with-infineon-20052484.htm",
    "urls": [],
-   "words": "ofs launched per government eyes"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "SAIL",
-   "title": "SEPC loses two SAIL contracts for IISCO Steel plant expansion project",
-   "url": "https://www.cnbctv18.com/market/stocks/sepc-share-price-loses-two-sail-contracts-for-iisco-steel-plant-expansion-project-20051569.htm",
-   "urls": [],
-   "words": "sepc loses two contracts iisco steel plant expansion project"
+   "words": "invest million silicon carbide wafer plant infineon"
   },
   {
    "copies": [],
    "numbers": [
-    "1"
+    "141"
    ],
-   "symbol": "KOLTEPATIL",
-   "title": "Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy",
-   "url": "https://www.livemint.com/market/stock-market-news/koltepatil-shares-jump-11-today-on-high-volumes-gain-17-in-1-week-should-you-buy-expert-suggests-this-strategy-11796878752450.html",
+   "symbol": "CARBORUNIV",
+   "title": "Murugappa Group's Carborundum Universal enters semiconductor manufacturing with $141 mn plant",
+   "url": "https://www.moneycontrol.com/news/business/companies/murugappa-group-s-carborundum-universal-enters-semiconductor-manufacturing-with-141-mn-plant-14101121.html",
    "urls": [],
-   "words": "kolte patil high volumes week should you buy expert suggests strategy"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "10"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Swiggy, Eternal rally as Instamart exits 10 cities, easing competition",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-eternal-rally-as-instamart-exits-10-cities-easing-competition/articleshow/136607862.cms",
-   "urls": [],
-   "words": "eternal instamart exits cities easing competition"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "40"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Swiggy rallies on small-city exit, lifting rival Eternal past $40 billion in market cap",
-   "url": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/swiggy-rallies-on-small-city-exit-lifting-rival-eternal-past-40-billion-in-market-cap/136608048",
-   "urls": [],
-   "words": "small city exit lifting rival eternal past billion market cap"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "247"
-   ],
-   "symbol": "JSWINFRA",
-   "title": "JSW Infrastructure, Boskalis join hands to buy \u20b9247 crore dredger, set up India JV",
-   "url": "https://www.cnbctv18.com/business/companies/jsw-infrastructure-boskalis-join-hands-to-buy-rs247-crore-dredger-set-up-india-jv-20051616.htm",
-   "urls": [],
-   "words": "boskalis join hands buy dredger set india jv"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "1200"
-   ],
-   "symbol": "AAVAS",
-   "title": "Neutral AAVAS Financiers; target of Rs 1200: Motilal Oswal",
-   "url": "https://www.moneycontrol.com/news/business/earnings/neutral-aavas-financiers-target-of-rs-1200-motilal-oswal-14100619.html",
-   "urls": [],
-   "words": "neutral target motilal oswal"
+   "words": "murugappa group enters semiconductor manufacturing mn plant"
   }
  ],
  "news_wait": {
-  "AAVAS": "2026-12-10T13:11:13+05:30",
-  "IGIL": "2026-12-10T15:10:52+05:30",
-  "JSWINFRA": "2026-12-10T13:11:10+05:30",
-  "KEC": "2026-12-10T12:31:16+05:30",
-  "KOLTEPATIL": "2026-12-10T09:20:55+05:30",
-  "MEDPLUS": "2026-12-10T11:01:01+05:30",
-  "SAIL": "2026-12-10T09:31:17+05:30",
-  "SPAL": "2026-12-10T09:20:47+05:30",
-  "SUNDARMFIN": "2026-12-10T15:20:53+05:30",
-  "SWIGGY": "2026-12-10T12:10:44+05:30",
-  "ZETWERK": "2026-12-10T09:31:21+05:30"
+  "CARBORUNIV": "2026-12-11T09:20:53+05:30"
  },
  "shared": [
-  "SPAL",
-  "KOLTEPATIL",
-  "SAIL",
-  "ZETWERK",
-  "MEDPLUS",
-  "SWIGGY",
-  "KEC",
-  "JSWINFRA",
-  "AAVAS",
-  "IGIL",
-  "SUNDARMFIN"
+  "CARBORUNIV"
  ],
  "warned_blind": false
 }
