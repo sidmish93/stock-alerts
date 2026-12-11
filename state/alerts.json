@@ -57,6 +57,22 @@
    "level": 5.0,
    "symbol": "KARURVYSYA",
    "value": -5.55
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SYMBIOTEC",
+   "value": 5.95
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ZETWERK",
+   "value": 5.05
   }
  ],
  "latched": {
@@ -65,7 +81,9 @@
   "CRAFTSMAN|daily|up|5": 6.45,
   "KARURVYSYA|daily|down|5": 5.55,
   "SPAL|daily|down|5": 5.84,
-  "SWIGGY|daily|up|5": 5.56
+  "SWIGGY|daily|up|5": 5.56,
+  "SYMBIOTEC|daily|up|5": 5.95,
+  "ZETWERK|daily|up|5": 5.05
  },
  "news_sent": [
   {
@@ -131,7 +149,9 @@
   "CRAFTSMAN": "2026-12-11T09:50:40+05:30",
   "KARURVYSYA": "2026-12-11T10:20:37+05:30",
   "SPAL": "2026-12-11T09:50:42+05:30",
-  "SWIGGY": "2026-12-11T10:20:47+05:30"
+  "SWIGGY": "2026-12-11T10:20:47+05:30",
+  "SYMBIOTEC": "2026-12-11T10:50:48+05:30",
+  "ZETWERK": "2026-12-11T10:50:48+05:30"
  },
  "shared": [
   "CARBORUNIV",
@@ -139,7 +159,9 @@
   "SPAL",
   "KARURVYSYA",
   "SWIGGY",
-  "CDSL"
+  "CDSL",
+  "SYMBIOTEC",
+  "ZETWERK"
  ],
  "warned_blind": false
 }
