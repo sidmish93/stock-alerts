@@ -25,12 +25,39 @@
    "level": 5.0,
    "symbol": "SPAL",
    "value": -5.84
+  },
+  {
+   "at": "10:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KARURVYSYA",
+   "value": -5.1
+  },
+  {
+   "at": "10:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SWIGGY",
+   "value": 5.56
+  },
+  {
+   "at": "10:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "CDSL",
+   "value": -5.01
   }
  ],
  "latched": {
   "CARBORUNIV|daily|up|5": 11.96,
+  "CDSL|daily|down|5": 5.01,
   "CRAFTSMAN|daily|up|5": 6.45,
-  "SPAL|daily|down|5": 5.84
+  "KARURVYSYA|daily|down|5": 5.1,
+  "SPAL|daily|down|5": 5.84,
+  "SWIGGY|daily|up|5": 5.56
  },
  "news_sent": [
   {
@@ -54,17 +81,57 @@
    "url": "https://www.moneycontrol.com/news/business/companies/murugappa-group-s-carborundum-universal-enters-semiconductor-manufacturing-with-141-mn-plant-14101121.html",
    "urls": [],
    "words": "murugappa group enters semiconductor manufacturing mn plant"
+  },
+  {
+   "copies": [
+    {
+     "numbers": [
+      "10"
+     ],
+     "words": "extends second day amid instamart job cuts exit cities"
+    }
+   ],
+   "numbers": [
+    "10"
+   ],
+   "symbol": "SWIGGY",
+   "title": "Swiggy shares extend rally, gain 11% in two days as quick-commerce arm to exit 10 smaller cities",
+   "url": "https://www.moneycontrol.com/news/business/markets/swiggy-shares-extend-rally-gain-11-in-two-days-as-quick-commerce-arm-exits-10-smaller-cities-14100785.html",
+   "urls": [
+    "https://economictimes.indiatimes.com/tech/technology/swiggy-extends-gains-for-second-day-amid-instamarts-job-cuts-and-exit-from-10-cities/articleshow/136622077.cms"
+   ],
+   "words": "extend two days quick commerce arm exit smaller cities"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "2",
+    "3",
+    "45",
+    "2026"
+   ],
+   "symbol": "SWIGGY",
+   "title": "2 in 3 trips abroad, 45% budget on stays: Swiggy\u2019s CREW decodes how Indians are spending on travel in 2026",
+   "url": "https://www.livemint.com/news/india/2-in-3-trips-abroad-45-budget-on-stays-swiggy-s-crew-decodes-how-indians-are-spending-on-travel-in-2026-11796914848117.html",
+   "urls": [],
+   "words": "trips abroad budget stays crew decodes how indians spending travel"
   }
  ],
  "news_wait": {
   "CARBORUNIV": "2026-12-11T09:20:53+05:30",
+  "CDSL": "2026-12-11T10:20:52+05:30",
   "CRAFTSMAN": "2026-12-11T09:50:40+05:30",
-  "SPAL": "2026-12-11T09:50:42+05:30"
+  "KARURVYSYA": "2026-12-11T10:20:37+05:30",
+  "SPAL": "2026-12-11T09:50:42+05:30",
+  "SWIGGY": "2026-12-11T10:20:47+05:30"
  },
  "shared": [
   "CARBORUNIV",
   "CRAFTSMAN",
-  "SPAL"
+  "SPAL",
+  "KARURVYSYA",
+  "SWIGGY",
+  "CDSL"
  ],
  "warned_blind": false
 }
