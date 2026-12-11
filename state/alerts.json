@@ -73,12 +73,21 @@
    "level": 5.0,
    "symbol": "ZETWERK",
    "value": 5.05
+  },
+  {
+   "at": "11:50",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "NEOGEN",
+   "value": -6.51
   }
  ],
  "latched": {
   "CARBORUNIV|daily|up|5": 11.96,
   "CRAFTSMAN|daily|up|5": 6.45,
   "KARURVYSYA|daily|down|5": 5.55,
+  "NEOGEN|daily|down|5": 6.51,
   "SPAL|daily|down|5": 5.84,
   "SWIGGY|daily|up|5": 5.56,
   "SYMBIOTEC|daily|up|5": 5.95,
@@ -147,6 +156,7 @@
   "CDSL": "2026-12-11T10:20:52+05:30",
   "CRAFTSMAN": "2026-12-11T09:50:40+05:30",
   "KARURVYSYA": "2026-12-11T10:20:37+05:30",
+  "NEOGEN": "2026-12-11T11:50:50+05:30",
   "SPAL": "2026-12-11T09:50:42+05:30",
   "SWIGGY": "2026-12-11T10:20:47+05:30",
   "SYMBIOTEC": "2026-12-11T10:50:48+05:30",
@@ -160,7 +170,8 @@
   "SWIGGY",
   "CDSL",
   "SYMBIOTEC",
-  "ZETWERK"
+  "ZETWERK",
+  "NEOGEN"
  ],
  "warned_blind": false
 }
