@@ -1,308 +1,70 @@
 {
- "day": "2026-12-11",
- "digested": true,
+ "day": "2026-12-14",
+ "digested": false,
  "fired": [
+  {
+   "at": "09:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "HEROMOTOCO",
+   "value": -5.5
+  },
   {
    "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "CARBORUNIV",
-   "value": 11.96
+   "symbol": "ENDURANCE",
+   "value": 9.1
   },
   {
-   "at": "09:50",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "CRAFTSMAN",
-   "value": 6.45
+   "symbol": "TIPSMUSIC",
+   "value": 9.78
   },
   {
-   "at": "09:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SPAL",
-   "value": -5.84
-  },
-  {
-   "at": "10:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KARURVYSYA",
-   "value": -5.1
-  },
-  {
-   "at": "10:20",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": 5.56
-  },
-  {
-   "at": "10:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CDSL",
-   "value": -5.01
-  },
-  {
-   "at": "10:40",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "KARURVYSYA",
-   "value": -5.55
-  },
-  {
-   "at": "10:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SYMBIOTEC",
-   "value": 5.95
-  },
-  {
-   "at": "10:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ZETWERK",
-   "value": 5.05
-  },
-  {
-   "at": "11:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "NEOGEN",
-   "value": -6.51
-  },
-  {
-   "at": "12:00",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PIIND",
-   "value": -6.24
-  },
-  {
-   "at": "13:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SAPPHIRE",
-   "value": 7.74
-  },
-  {
-   "at": "13:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CROMPTON",
-   "value": 5.22
-  },
-  {
-   "at": "14:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CROMPTON",
-   "value": 5.37
-  },
-  {
-   "at": "14:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CROMPTON",
-   "value": 5.29
-  },
-  {
-   "at": "14:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SUNDRMFAST",
-   "value": 5.03
-  },
-  {
-   "at": "15:00",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "APOLLOTYRE",
-   "value": 5.12
-  },
-  {
-   "at": "15:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CARBORUNIV",
-   "value": 5.04
-  },
-  {
-   "at": "15:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SAPPHIRE",
-   "value": 5.37
+   "symbol": "GOKEX",
+   "value": 5.33
   }
  ],
  "latched": {
-  "CARBORUNIV|daily|up|5": 5.04,
-  "CRAFTSMAN|daily|up|5": 6.45,
-  "NEOGEN|daily|down|5": 6.51,
-  "PIIND|daily|down|5": 6.24,
-  "SAPPHIRE|daily|up|5": 5.37,
-  "SPAL|daily|down|5": 5.84,
-  "SUNDRMFAST|daily|up|5": 5.03,
-  "SWIGGY|daily|up|5": 5.56,
-  "SYMBIOTEC|daily|up|5": 5.95,
-  "ZETWERK|daily|up|5": 5.05
+  "ENDURANCE|daily|up|5": 9.1,
+  "GOKEX|daily|up|5": 5.33,
+  "HEROMOTOCO|daily|down|5": 5.5,
+  "TIPSMUSIC|daily|up|5": 9.78
  },
  "news_sent": [
   {
    "copies": [],
    "numbers": [
-    "141"
+    "11"
    ],
-   "symbol": "CARBORUNIV",
-   "title": "Carborundum Universal to invest $141 million in silicon carbide wafer plant with Infineon",
-   "url": "https://www.cnbctv18.com/market/stocks/carborundum-universal-share-price-to-invest-141-million-in-silicon-carbide-wafer-plant-with-infineon-20052484.htm",
+   "symbol": "HEROMOTOCO",
+   "title": "Is hero motocorp undervalued jpmorgan sees 11 earnings growth and attractive valuations",
+   "url": "https://www.ndtvprofit.com/markets/is-hero-motocorp-undervalued-jpmorgan-sees-11-earnings-growth-and-attractive-valuations-12457824",
    "urls": [],
-   "words": "invest million silicon carbide wafer plant infineon"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "141"
-   ],
-   "symbol": "CARBORUNIV",
-   "title": "Murugappa Group's Carborundum Universal enters semiconductor manufacturing with $141 mn plant",
-   "url": "https://www.moneycontrol.com/news/business/companies/murugappa-group-s-carborundum-universal-enters-semiconductor-manufacturing-with-141-mn-plant-14101121.html",
-   "urls": [],
-   "words": "murugappa group enters semiconductor manufacturing mn plant"
-  },
-  {
-   "copies": [
-    {
-     "numbers": [
-      "10"
-     ],
-     "words": "extends second day amid instamart job cuts exit cities"
-    }
-   ],
-   "numbers": [
-    "10"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Swiggy shares extend rally, gain 11% in two days as quick-commerce arm to exit 10 smaller cities",
-   "url": "https://www.moneycontrol.com/news/business/markets/swiggy-shares-extend-rally-gain-11-in-two-days-as-quick-commerce-arm-exits-10-smaller-cities-14100785.html",
-   "urls": [
-    "https://economictimes.indiatimes.com/tech/technology/swiggy-extends-gains-for-second-day-amid-instamarts-job-cuts-and-exit-from-10-cities/articleshow/136622077.cms"
-   ],
-   "words": "extend two days quick commerce arm exit smaller cities"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "2",
-    "3",
-    "45",
-    "2026"
-   ],
-   "symbol": "SWIGGY",
-   "title": "2 in 3 trips abroad, 45% budget on stays: Swiggy\u2019s CREW decodes how Indians are spending on travel in 2026",
-   "url": "https://www.livemint.com/news/india/2-in-3-trips-abroad-45-budget-on-stays-swiggy-s-crew-decodes-how-indians-are-spending-on-travel-in-2026-11796914848117.html",
-   "urls": [],
-   "words": "trips abroad budget stays crew decodes how indians spending travel"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "37"
-   ],
-   "symbol": "PIIND",
-   "title": "BofA downgrades PI Industries to \u2018Underperform\u2019, cuts target price by 37%. Here\u2019s why",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bofa-downgrades-pi-industries-to-underperform-cuts-target-price-by-37-heres-why/articleshow/136643099.cms",
-   "urls": [],
-   "words": "bofa downgrades underperform cuts target here why"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "CRAFTSMAN",
-   "title": "Technical analysts recommend Vijaya Diagnostic, Craftsman Automation and Infosys; advise sell on CG Power",
-   "url": "https://www.cnbctv18.com/access/exclusive/vijaya-diagnostic-craftsman-automation-infosys-cg-power-top-stock-picks-buy-sell-20052853.htm",
-   "urls": [],
-   "words": "technical analysts recommend vijaya diagnostic infosys advise sell cg power"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "KARURVYSYA",
-   "title": "Why are midcap, smallcap stocks falling today? PI Industries, Kalyan Jewellers, Karur Vysya Bank and HFCL among major losers",
-   "url": "https://www.moneycontrol.com/news/business/markets/why-are-midcap-smallcap-stocks-falling-today-pi-industries-kalyan-jewellers-karur-vysya-bank-and-hfcl-among-major-losers-14101716.html",
-   "urls": [],
-   "words": "why midcap smallcap falling pi industries kalyan jewellers hfcl among major"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "PIIND",
-   "title": "Why are midcap, smallcap stocks falling today? PI Industries, Kalyan Jewellers, Karur Vysya Bank and HFCL among major losers",
-   "url": "https://www.moneycontrol.com/news/business/markets/why-are-midcap-smallcap-stocks-falling-today-pi-industries-kalyan-jewellers-karur-vysya-bank-and-hfcl-among-major-losers-14101716.html",
-   "urls": [],
-   "words": "why midcap smallcap falling kalyan jewellers karur vysya bank hfcl among major"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "CROMPTON",
-   "title": "Crompton Greaves enters industrial motor segment under Energion brand, shares jump 4%",
-   "url": "https://www.cnbctv18.com/market/crompton-greaves-share-price-enters-industrial-motor-segment-under-energion-brand-20052936.htm",
-   "urls": [],
-   "words": "enters industrial motor segment under energion brand"
+   "words": "undervalued jpmorgan sees earnings growth attractive valuations"
   }
  ],
  "news_wait": {
-  "APOLLOTYRE": "2026-12-11T15:00:59+05:30",
-  "CARBORUNIV": "2026-12-11T09:20:53+05:30",
-  "CDSL": "2026-12-11T10:20:52+05:30",
-  "CRAFTSMAN": "2026-12-11T09:50:40+05:30",
-  "CROMPTON": "2026-12-11T13:31:14+05:30",
-  "KARURVYSYA": "2026-12-11T10:20:37+05:30",
-  "NEOGEN": "2026-12-11T11:50:50+05:30",
-  "PIIND": "2026-12-11T12:00:58+05:30",
-  "SAPPHIRE": "2026-12-11T13:10:47+05:30",
-  "SPAL": "2026-12-11T09:50:42+05:30",
-  "SUNDRMFAST": "2026-12-11T14:40:50+05:30",
-  "SWIGGY": "2026-12-11T10:20:47+05:30",
-  "SYMBIOTEC": "2026-12-11T10:50:48+05:30",
-  "ZETWERK": "2026-12-11T10:50:48+05:30"
+  "ENDURANCE": "2026-12-14T09:20:41+05:30",
+  "GOKEX": "2026-12-14T09:20:46+05:30",
+  "HEROMOTOCO": "2026-12-14T09:20:40+05:30",
+  "TIPSMUSIC": "2026-12-14T09:20:43+05:30"
  },
  "shared": [
-  "CARBORUNIV",
-  "CRAFTSMAN",
-  "SPAL",
-  "KARURVYSYA",
-  "SWIGGY",
-  "CDSL",
-  "SYMBIOTEC",
-  "ZETWERK",
-  "NEOGEN",
-  "PIIND",
-  "SAPPHIRE",
-  "CROMPTON",
-  "SUNDRMFAST",
-  "APOLLOTYRE"
+  "HEROMOTOCO",
+  "ENDURANCE",
+  "TIPSMUSIC",
+  "GOKEX"
  ],
  "warned_blind": false
 }
