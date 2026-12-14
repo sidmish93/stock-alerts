@@ -105,13 +105,30 @@
    "level": 5.0,
    "symbol": "SWIGGY",
    "value": -5.08
+  },
+  {
+   "at": "10:40",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PARADEEP",
+   "value": 5.36
+  },
+  {
+   "at": "10:40",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "RSYSTEMS",
+   "value": 5.12
   }
  ],
  "latched": {
   "AFFLE|daily|down|5": 5.01,
   "CAMS|daily|up|5": 6.3,
   "ENDURANCE|daily|up|5": 9.1,
-  "SWIGGY|daily|down|5": 5.08,
+  "PARADEEP|daily|up|5": 5.36,
+  "RSYSTEMS|daily|up|5": 5.12,
   "TIPSMUSIC|daily|up|5": 9.78
  },
  "news_sent": [
@@ -211,6 +228,7 @@
   "ENDURANCE": "2026-12-14T09:20:41+05:30",
   "GOKEX": "2026-12-14T09:20:46+05:30",
   "HEROMOTOCO": "2026-12-14T09:20:40+05:30",
+  "PARADEEP": "2026-12-14T10:40:41+05:30",
   "RSYSTEMS": "2026-12-14T09:50:42+05:30",
   "SPAL": "2026-12-14T09:40:43+05:30",
   "SWIGGY": "2026-12-14T09:50:42+05:30",
@@ -228,7 +246,8 @@
   "ANGELONE",
   "CAMS",
   "SYMBIOTEC",
-  "AFFLE"
+  "AFFLE",
+  "PARADEEP"
  ],
  "warned_blind": false
 }
