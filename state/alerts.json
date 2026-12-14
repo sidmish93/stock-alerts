@@ -121,15 +121,49 @@
    "level": 5.0,
    "symbol": "RSYSTEMS",
    "value": 5.12
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ANGELONE",
+   "value": 5.42
+  },
+  {
+   "at": "10:50",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SWIGGY",
+   "value": -5.77
+  },
+  {
+   "at": "10:50",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "COHANCE",
+   "value": -5.44
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "GOKEX",
+   "value": 6.2
   }
  ],
  "latched": {
   "AFFLE|daily|down|5": 5.01,
+  "ANGELONE|daily|up|5": 5.42,
   "CAMS|daily|up|5": 6.3,
+  "COHANCE|daily|down|5": 5.44,
   "ENDURANCE|daily|up|5": 9.1,
+  "GOKEX|daily|up|5": 6.2,
   "PARADEEP|daily|up|5": 5.36,
-  "RSYSTEMS|daily|up|5": 5.12,
-  "TIPSMUSIC|daily|up|5": 9.78
+  "SWIGGY|daily|down|5": 5.77
  },
  "news_sent": [
   {
@@ -225,6 +259,7 @@
   "AFFLE": "2026-12-14T10:20:48+05:30",
   "ANGELONE": "2026-12-14T10:01:09+05:30",
   "CAMS": "2026-12-14T10:01:10+05:30",
+  "COHANCE": "2026-12-14T10:50:50+05:30",
   "ENDURANCE": "2026-12-14T09:20:41+05:30",
   "GOKEX": "2026-12-14T09:20:46+05:30",
   "HEROMOTOCO": "2026-12-14T09:20:40+05:30",
@@ -247,7 +282,8 @@
   "CAMS",
   "SYMBIOTEC",
   "AFFLE",
-  "PARADEEP"
+  "PARADEEP",
+  "COHANCE"
  ],
  "warned_blind": false
 }
