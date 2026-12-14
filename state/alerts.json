@@ -89,13 +89,20 @@
    "level": 5.0,
    "symbol": "SYMBIOTEC",
    "value": 5.55
+  },
+  {
+   "at": "10:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AFFLE",
+   "value": -5.01
   }
  ],
  "latched": {
+  "AFFLE|daily|down|5": 5.01,
   "CAMS|daily|up|5": 6.3,
   "ENDURANCE|daily|up|5": 9.1,
-  "HEROMOTOCO|daily|down|5": 5.38,
-  "SWIGGY|daily|down|5": 5.03,
   "SYMBIOTEC|daily|up|5": 5.55,
   "TIPSMUSIC|daily|up|5": 9.78
  },
@@ -166,9 +173,31 @@
    "url": "https://www.cnbctv18.com/videos/market/textile-stocks-swiggy-eternal-it-sector-outlook-chola-securities-20053856.htm",
    "urls": [],
    "words": "why dharmesh kant remains cautious eternal"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "ENDURANCE",
+   "title": "Endurance Technologies Shares Jump 11% After Promoter Family Proposes Share Transfer",
+   "url": "https://www.ndtvprofit.com/markets/endurance-technologies-shares-jump-11-after-promoter-family-proposes-share-transfer-12460120",
+   "urls": [],
+   "words": "promoter family proposes transfer"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "723",
+    "7.9"
+   ],
+   "symbol": "TIPSMUSIC",
+   "title": "Tips Music shares surge 8% after Rs 723-crore block deal, 7.9% stake changes hands",
+   "url": "https://www.moneycontrol.com/news/business/markets/tips-music-shares-surge-8-after-rs-723-crore-block-deal-7-9-stake-changes-hands-14103020.html",
+   "urls": [],
+   "words": "block deal stake changes hands"
   }
  ],
  "news_wait": {
+  "AFFLE": "2026-12-14T10:20:48+05:30",
   "ANGELONE": "2026-12-14T10:01:09+05:30",
   "CAMS": "2026-12-14T10:01:10+05:30",
   "ENDURANCE": "2026-12-14T09:20:41+05:30",
@@ -190,7 +219,8 @@
   "RSYSTEMS",
   "ANGELONE",
   "CAMS",
-  "SYMBIOTEC"
+  "SYMBIOTEC",
+  "AFFLE"
  ],
  "warned_blind": false
 }
