@@ -35,9 +35,7 @@
    "value": 5.88
   }
  ],
- "latched": {
-  "BLUESTONE|daily|up|5": 5.88
- },
+ "latched": {},
  "news_sent": [
   {
    "copies": [],
