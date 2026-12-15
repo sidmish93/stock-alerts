@@ -1,343 +1,55 @@
 {
- "day": "2026-12-14",
- "digested": true,
+ "day": "2026-12-15",
+ "digested": false,
  "fired": [
   {
    "at": "09:20",
    "direction": "down",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "HEROMOTOCO",
-   "value": -5.5
+   "symbol": "GAIL",
+   "value": -5.63
   },
   {
    "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "ENDURANCE",
-   "value": 9.1
-  },
-  {
-   "at": "09:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TIPSMUSIC",
-   "value": 9.78
-  },
-  {
-   "at": "09:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GOKEX",
-   "value": 5.33
-  },
-  {
-   "at": "09:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SPAL",
-   "value": 5.36
-  },
-  {
-   "at": "09:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "HEROMOTOCO",
-   "value": -5.38
-  },
-  {
-   "at": "09:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": -5.03
-  },
-  {
-   "at": "09:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RSYSTEMS",
-   "value": 5.17
-  },
-  {
-   "at": "10:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ANGELONE",
-   "value": 5.13
-  },
-  {
-   "at": "10:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CAMS",
-   "value": 6.3
-  },
-  {
-   "at": "10:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SYMBIOTEC",
-   "value": 5.55
-  },
-  {
-   "at": "10:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AFFLE",
-   "value": -5.01
-  },
-  {
-   "at": "10:31",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": -5.08
-  },
-  {
-   "at": "10:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARADEEP",
-   "value": 5.36
-  },
-  {
-   "at": "10:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RSYSTEMS",
-   "value": 5.12
-  },
-  {
-   "at": "10:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ANGELONE",
-   "value": 5.42
-  },
-  {
-   "at": "10:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": -5.77
-  },
-  {
-   "at": "10:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "COHANCE",
-   "value": -5.44
-  },
-  {
-   "at": "10:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GOKEX",
-   "value": 6.2
-  },
-  {
-   "at": "11:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RSYSTEMS",
-   "value": 5.15
-  },
-  {
-   "at": "11:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GOKEX",
-   "value": 5.11
-  },
-  {
-   "at": "12:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GOKEX",
+   "symbol": "SMT",
    "value": 5.37
-  },
-  {
-   "at": "12:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "HEROMOTOCO",
-   "value": -5.02
-  },
-  {
-   "at": "13:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SPAL",
-   "value": 7.3
-  },
-  {
-   "at": "14:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ANGELONE",
-   "value": 5.08
-  },
-  {
-   "at": "14:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SPAL",
-   "value": 5.36
   }
  ],
  "latched": {
-  "COHANCE|daily|down|5": 5.44,
-  "ENDURANCE|daily|up|5": 9.1,
-  "HEROMOTOCO|daily|down|5": 5.02,
-  "PARADEEP|daily|up|5": 5.36,
-  "SPAL|daily|up|5": 5.36,
-  "SWIGGY|daily|down|5": 5.77
+  "GAIL|daily|down|5": 5.63,
+  "SMT|daily|up|5": 5.37
  },
  "news_sent": [
   {
    "copies": [],
-   "numbers": [
-    "11"
-   ],
-   "symbol": "HEROMOTOCO",
-   "title": "Is hero motocorp undervalued jpmorgan sees 11 earnings growth and attractive valuations",
-   "url": "https://www.ndtvprofit.com/markets/is-hero-motocorp-undervalued-jpmorgan-sees-11-earnings-growth-and-attractive-valuations-12457824",
+   "numbers": [],
+   "symbol": "GAIL",
+   "title": "New pipeline networks, easing gas prices offer positive triggers for GAIL",
+   "url": "https://www.business-standard.com/markets/news/new-pipeline-networks-easing-gas-prices-offer-positive-triggers-for-gail-126121401198_1.html",
    "urls": [],
-   "words": "undervalued jpmorgan sees earnings growth attractive valuations"
+   "words": "new pipeline networks easing gas offer positive triggers"
   },
   {
    "copies": [],
    "numbers": [],
-   "symbol": "ENDURANCE",
-   "title": "Explained - How the new road safety draft norms benefit Endurance Technologies",
-   "url": "https://www.cnbctv18.com/market/endurance-technologies-share-price-new-draft-norms-road-safety-abs-capacity-benefits-regulation-20053827.htm",
+   "symbol": "GAIL",
+   "title": "GAIL gets a downgrade from JPMorgan who explains why it is not 'underweight' yet",
+   "url": "https://www.cnbctv18.com/market/gail-share-price-jpmorgan-downgrades-to-neutral-explains-why-not-underweight-valuation-crude-margins-20054578.htm",
    "urls": [],
-   "words": "explained how new road safety draft norms benefit"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "20"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Broader indices extend winning streak but underperform benchmarks; Swiggy surges over 20%",
-   "url": "https://www.moneycontrol.com/news/business/stocks/broader-indices-extend-winning-streak-but-underperform-benchmarks-swiggy-surges-over-20-14102544.html",
-   "urls": [],
-   "words": "broader indices extend winning streak but underperform benchmarks"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "HEROMOTOCO",
-   "title": "Hero MotoCorp Shares Fall 6% As MoRTH Proposes Mandatory ABS For Two-Wheelers",
-   "url": "https://www.ndtvprofit.com/markets/hero-motocorp-shares-slump-6-as-ubss-festive-market-share-warning-comes-into-focus-12460092",
-   "urls": [],
-   "words": "morth proposes mandatory abs two wheelers"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "TIPSMUSIC",
-   "title": "Price Action: Rubicon Research gains 2% after receiving US FDA EIR; Tips Music jumps 8% post block deal",
-   "url": "https://www.moneycontrol.com/news/business/price-action-rubicon-research-gains-2-after-receiving-us-fda-eir-tips-music-jumps-8-post-block-deal-14102891.html",
-   "urls": [],
-   "words": "action rubicon research receiving us fda eir post block deal"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "ANGELONE",
-   "title": "Nifty remains range bound, as tug-of-war for control persists: Angel One",
-   "url": "https://www.business-standard.com/markets/news/stock-market-outlook-nifty-remains-range-bound-as-tug-of-war-for-control-persists-angel-one-126121400091_1.html",
-   "urls": [],
-   "words": "remains range bound tug war control persists"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "SWIGGY",
-   "title": "Why Dharmesh Kant remains cautious on Swiggy and Eternal",
-   "url": "https://www.cnbctv18.com/videos/market/textile-stocks-swiggy-eternal-it-sector-outlook-chola-securities-20053856.htm",
-   "urls": [],
-   "words": "why dharmesh kant remains cautious eternal"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "ENDURANCE",
-   "title": "Endurance Technologies Shares Jump 11% After Promoter Family Proposes Share Transfer",
-   "url": "https://www.ndtvprofit.com/markets/endurance-technologies-shares-jump-11-after-promoter-family-proposes-share-transfer-12460120",
-   "urls": [],
-   "words": "promoter family proposes transfer"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "723",
-    "7.9"
-   ],
-   "symbol": "TIPSMUSIC",
-   "title": "Tips Music shares surge 8% after Rs 723-crore block deal, 7.9% stake changes hands",
-   "url": "https://www.moneycontrol.com/news/business/markets/tips-music-shares-surge-8-after-rs-723-crore-block-deal-7-9-stake-changes-hands-14103020.html",
-   "urls": [],
-   "words": "block deal stake changes hands"
+   "words": "gets downgrade jpmorgan who explains why not underweight yet"
   }
  ],
  "news_wait": {
-  "AFFLE": "2026-12-14T10:20:48+05:30",
-  "ANGELONE": "2026-12-14T10:01:09+05:30",
-  "CAMS": "2026-12-14T10:01:10+05:30",
-  "COHANCE": "2026-12-14T10:50:50+05:30",
-  "ENDURANCE": "2026-12-14T09:20:41+05:30",
-  "GOKEX": "2026-12-14T09:20:46+05:30",
-  "HEROMOTOCO": "2026-12-14T09:20:40+05:30",
-  "PARADEEP": "2026-12-14T10:40:41+05:30",
-  "RSYSTEMS": "2026-12-14T09:50:42+05:30",
-  "SPAL": "2026-12-14T09:40:43+05:30",
-  "SWIGGY": "2026-12-14T09:50:42+05:30",
-  "SYMBIOTEC": "2026-12-14T10:10:45+05:30",
-  "TIPSMUSIC": "2026-12-14T09:20:43+05:30"
+  "GAIL": "2026-12-15T09:20:44+05:30",
+  "SMT": "2026-12-15T09:20:42+05:30"
  },
  "shared": [
-  "HEROMOTOCO",
-  "ENDURANCE",
-  "TIPSMUSIC",
-  "GOKEX",
-  "SPAL",
-  "SWIGGY",
-  "RSYSTEMS",
-  "ANGELONE",
-  "CAMS",
-  "SYMBIOTEC",
-  "AFFLE",
-  "PARADEEP",
-  "COHANCE"
+  "GAIL",
+  "SMT"
  ],
  "warned_blind": false
 }
