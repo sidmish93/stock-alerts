@@ -17,9 +17,18 @@
    "level": 5.0,
    "symbol": "SMT",
    "value": 5.37
+  },
+  {
+   "at": "09:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "CANHLIFE",
+   "value": 6.54
   }
  ],
  "latched": {
+  "CANHLIFE|daily|up|5": 6.54,
   "GAIL|daily|down|5": 5.63
  },
  "news_sent": [
@@ -43,12 +52,14 @@
   }
  ],
  "news_wait": {
+  "CANHLIFE": "2026-12-15T09:50:41+05:30",
   "GAIL": "2026-12-15T09:20:44+05:30",
   "SMT": "2026-12-15T09:20:42+05:30"
  },
  "shared": [
   "GAIL",
-  "SMT"
+  "SMT",
+  "CANHLIFE"
  ],
  "warned_blind": false
 }
