@@ -1,213 +1,25 @@
 {
- "day": "2026-12-15",
- "digested": true,
+ "day": "2026-12-16",
+ "digested": false,
  "fired": [
   {
    "at": "09:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GAIL",
-   "value": -5.63
-  },
-  {
-   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "SMT",
-   "value": 5.37
-  },
-  {
-   "at": "09:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CANHLIFE",
-   "value": 6.54
-  },
-  {
-   "at": "10:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "BLUESTONE",
-   "value": 5.88
-  },
-  {
-   "at": "11:10",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "RADICO",
-   "value": -5.16
-  },
-  {
-   "at": "11:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "BLUESTONE",
-   "value": 5.02
-  },
-  {
-   "at": "11:31",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AWFIS",
-   "value": -5.16
-  },
-  {
-   "at": "11:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": 5.05
-  },
-  {
-   "at": "12:01",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "GAIL",
-   "value": -5.22
-  },
-  {
-   "at": "12:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "BLUESTONE",
-   "value": 5.05
-  },
-  {
-   "at": "13:30",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MEDPLUS",
-   "value": -5.44
-  },
-  {
-   "at": "13:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "JUBLFOOD",
-   "value": 5.38
-  },
-  {
-   "at": "14:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SWIGGY",
-   "value": 5.5
-  },
-  {
-   "at": "15:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "JUBLFOOD",
-   "value": 5.02
-  },
-  {
-   "at": "15:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MOLBIO",
-   "value": -5.21
+   "symbol": "KOLTEPATIL",
+   "value": 7.41
   }
  ],
  "latched": {
-  "BLUESTONE|daily|up|5": 5.05,
-  "GAIL|daily|down|5": 5.22,
-  "JUBLFOOD|daily|up|5": 5.02,
-  "MEDPLUS|daily|down|5": 5.44,
-  "MOLBIO|daily|down|5": 5.21,
-  "SWIGGY|daily|up|5": 5.5
+  "KOLTEPATIL|daily|up|5": 7.41
  },
- "news_sent": [
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "GAIL",
-   "title": "New pipeline networks, easing gas prices offer positive triggers for GAIL",
-   "url": "https://www.business-standard.com/markets/news/new-pipeline-networks-easing-gas-prices-offer-positive-triggers-for-gail-126121401198_1.html",
-   "urls": [],
-   "words": "new pipeline networks easing gas offer positive triggers"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "GAIL",
-   "title": "GAIL gets a downgrade from JPMorgan who explains why it is not 'underweight' yet",
-   "url": "https://www.cnbctv18.com/market/gail-share-price-jpmorgan-downgrades-to-neutral-explains-why-not-underweight-valuation-crude-margins-20054578.htm",
-   "urls": [],
-   "words": "gets downgrade jpmorgan who explains why not underweight yet"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "25950"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Sensex Today | Stock Market Live: Nifty above 25,950, Sensex recovers, trades flat; Swiggy, HDFC Bank, Cupid most active",
-   "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-15-12-2026-alpha-liveblog-14103900.html",
-   "urls": [],
-   "words": "market live above recovers trades flat hdfc bank cupid most active"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "5"
-   ],
-   "symbol": "SWIGGY",
-   "title": "Swiggy share price jumps 22% in 5 sessions; will this rally continue? Expert view, target price, stop-loss",
-   "url": "https://www.livemint.com/market/stock-market-news/swiggy-share-price-jumps-22-in-5-sessions-will-this-rally-continue-expert-view-target-price-stoploss-11797319859373.html",
-   "urls": [],
-   "words": "sessions continue expert view target stop loss"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "80",
-    "10"
-   ],
-   "symbol": "AWFIS",
-   "title": "WeWork India to invest \u20b980 crore in Bengaluru expansion; Awfis plans \u20b910 crore investment in Visakhapatnam",
-   "url": "https://realty.economictimes.indiatimes.com/news/commercial/wework-india-to-invest-80-crore-in-bengaluru-expansion-awfis-plans-10-crore-investment-in-visakhapatnam/136753541",
-   "urls": [],
-   "words": "wework india invest bengaluru expansion plans investment visakhapatnam"
-  }
- ],
+ "news_sent": [],
  "news_wait": {
-  "AWFIS": "2026-12-15T11:31:22+05:30",
-  "BLUESTONE": "2026-12-15T10:40:44+05:30",
-  "CANHLIFE": "2026-12-15T09:50:41+05:30",
-  "GAIL": "2026-12-15T09:20:44+05:30",
-  "JUBLFOOD": "2026-12-15T13:40:53+05:30",
-  "MEDPLUS": "2026-12-15T13:30:49+05:30",
-  "MOLBIO": "2026-12-15T15:20:45+05:30",
-  "RADICO": "2026-12-15T11:10:38+05:30",
-  "SMT": "2026-12-15T09:20:42+05:30",
-  "SWIGGY": "2026-12-15T11:50:45+05:30"
+  "KOLTEPATIL": "2026-12-16T09:20:50+05:30"
  },
  "shared": [
-  "GAIL",
-  "SMT",
-  "CANHLIFE",
-  "BLUESTONE",
-  "RADICO",
-  "AWFIS",
-  "SWIGGY",
-  "MEDPLUS",
-  "JUBLFOOD",
-  "MOLBIO"
+  "KOLTEPATIL"
  ],
  "warned_blind": false
 }
