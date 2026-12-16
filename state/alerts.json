@@ -65,14 +65,33 @@
    "level": 5.0,
    "symbol": "PARAS",
    "value": 5.63
+  },
+  {
+   "at": "12:09",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ARMANFIN",
+   "value": -5.4
+  },
+  {
+   "at": "12:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PARAS",
+   "value": 5.17
   }
  ],
  "latched": {
+  "ARMANFIN|daily|down|5": 5.4,
   "KOLTEPATIL|daily|up|5": 7.41,
+  "PARAS|daily|up|5": 5.17,
   "WAKEFIT|daily|up|5": 7.02
  },
  "news_sent": [],
  "news_wait": {
+  "ARMANFIN": "2026-12-16T12:09:54+05:30",
   "CRAFTSMAN": "2026-12-16T10:31:10+05:30",
   "KOLTEPATIL": "2026-12-16T09:20:50+05:30",
   "PARADEEP": "2026-12-16T10:00:54+05:30",
@@ -86,7 +105,8 @@
   "PARADEEP",
   "CRAFTSMAN",
   "WAKEFIT",
-  "PARAS"
+  "PARAS",
+  "ARMANFIN"
  ],
  "warned_blind": false
 }
