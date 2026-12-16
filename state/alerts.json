@@ -57,10 +57,19 @@
    "level": 5.0,
    "symbol": "PARAS",
    "value": 6.87
+  },
+  {
+   "at": "11:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PARAS",
+   "value": 5.63
   }
  ],
  "latched": {
   "KOLTEPATIL|daily|up|5": 7.41,
+  "PARAS|daily|up|5": 5.63,
   "WAKEFIT|daily|up|5": 7.02
  },
  "news_sent": [],
