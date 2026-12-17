@@ -121,12 +121,30 @@
    "level": 5.0,
    "symbol": "ZYDUSLIFE",
    "value": 5.25
+  },
+  {
+   "at": "13:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ATHERENERG",
+   "value": 5.44
+  },
+  {
+   "at": "13:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SYNGENE",
+   "value": 5.23
   }
  ],
  "latched": {
+  "ATHERENERG|daily|up|5": 5.44,
   "ORIENTELEC|daily|up|5": 11.21,
   "SPAL|daily|up|5": 6.63,
   "SWIGGY|daily|down|5": 5.72,
+  "SYNGENE|daily|up|5": 5.23,
   "TCIEXP|daily|down|5": 5.27,
   "ZETWERK|daily|up|5": 5.37,
   "ZYDUSLIFE|daily|up|5": 5.25
@@ -211,13 +229,36 @@
    "url": "https://www.cnbctv18.com/market/explained-why-kpit-tech-and-tata-elxsi-shares-are-outperforming-their-fellow-it-peers-20056325.htm",
    "urls": [],
    "words": "explained why kpit tech outperforming their fellow peers"
+  },
+  {
+   "copies": [
+    {
+     "numbers": [
+      "22"
+     ],
+     "words": "hit fresh record high jpmorgan sees upside"
+    }
+   ],
+   "numbers": [
+    "200",
+    "22"
+   ],
+   "symbol": "ATHERENERG",
+   "title": "'Consensus Buy': Ather Energy shares are up 200% in a year but JPMorgan sees another 22% upside; Here's why",
+   "url": "https://www.cnbctv18.com/market/ather-energy-share-price-jpmorgan-gives-highest-target-upside-constructive-view-rationale-returns-upside-20056168.htm",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/markets/ather-energy-shares-hit-fresh-record-high-as-jpmorgan-sees-22pc-upside-14105984.html"
+   ],
+   "words": "consensus buy year but jpmorgan sees another upside here why"
   }
  ],
  "news_wait": {
+  "ATHERENERG": "2026-12-17T13:50:45+05:30",
   "ORIENTELEC": "2026-12-17T11:00:57+05:30",
   "SIEMENS": "2026-12-17T09:40:39+05:30",
   "SPAL": "2026-12-17T10:50:45+05:30",
   "SWIGGY": "2026-12-17T10:31:19+05:30",
+  "SYNGENE": "2026-12-17T13:50:49+05:30",
   "TATAELXSI": "2026-12-17T11:40:44+05:30",
   "TCIEXP": "2026-12-17T10:50:40+05:30",
   "WAKEFIT": "2026-12-17T09:20:48+05:30",
@@ -233,7 +274,9 @@
   "ZETWERK",
   "ORIENTELEC",
   "TATAELXSI",
-  "ZYDUSLIFE"
+  "ZYDUSLIFE",
+  "ATHERENERG",
+  "SYNGENE"
  ],
  "warned_blind": false
 }
