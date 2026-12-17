@@ -81,13 +81,22 @@
    "level": 5.0,
    "symbol": "TATAELXSI",
    "value": 5.15
+  },
+  {
+   "at": "12:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ZYDUSLIFE",
+   "value": 5.08
   }
  ],
  "latched": {
   "ORIENTELEC|daily|up|5": 11.21,
   "SPAL|daily|up|5": 6.63,
   "TCIEXP|daily|down|5": 5.27,
-  "ZETWERK|daily|up|5": 5.37
+  "ZETWERK|daily|up|5": 5.37,
+  "ZYDUSLIFE|daily|up|5": 5.08
  },
  "news_sent": [
   {
@@ -133,6 +142,15 @@
    "url": "https://www.ndtvprofit.com/markets/84-upside-left-hdfc-sec-upbeat-on-orient-electric-stock-remains-its-top-pick-check-target-price-12476421",
    "urls": [],
    "words": "upside left hdfc sec upbeat remains top pick check target"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "SIEMENS",
+   "title": "Siemens share price extends rally for fourth session, gains 12%; what's driving the stock? Key levels to watch, targets",
+   "url": "https://www.livemint.com/market/stock-market-news/siemens-share-price-extends-rally-for-fourth-session-gains-12-whats-driving-the-stock-key-levels-to-watch-targets-11797487261690.html",
+   "urls": [],
+   "words": "extends fourth session what driving key levels watch targets"
   }
  ],
  "news_wait": {
@@ -143,7 +161,8 @@
   "TATAELXSI": "2026-12-17T11:40:44+05:30",
   "TCIEXP": "2026-12-17T10:50:40+05:30",
   "WAKEFIT": "2026-12-17T09:20:48+05:30",
-  "ZETWERK": "2026-12-17T10:50:45+05:30"
+  "ZETWERK": "2026-12-17T10:50:45+05:30",
+  "ZYDUSLIFE": "2026-12-17T12:01:24+05:30"
  },
  "shared": [
   "WAKEFIT",
@@ -153,7 +172,8 @@
   "SPAL",
   "ZETWERK",
   "ORIENTELEC",
-  "TATAELXSI"
+  "TATAELXSI",
+  "ZYDUSLIFE"
  ],
  "warned_blind": false
 }
