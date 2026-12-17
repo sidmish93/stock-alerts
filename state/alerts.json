@@ -177,12 +177,21 @@
    "level": 5.0,
    "symbol": "SYRMA",
    "value": 5.1
+  },
+  {
+   "at": "15:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "RATEGAIN",
+   "value": -5.47
   }
  ],
  "latched": {
   "ATHERENERG|daily|up|5": 5.44,
   "INDOMIM|daily|up|5": 5.3,
   "ORIENTELEC|daily|up|5": 11.21,
+  "RATEGAIN|daily|down|5": 5.47,
   "SPAL|daily|up|5": 6.63,
   "SYRMA|daily|up|5": 5.1,
   "TCIEXP|daily|down|5": 5.27,
@@ -316,6 +325,7 @@
   "ATHERENERG": "2026-12-17T13:50:45+05:30",
   "INDOMIM": "2026-12-17T14:40:43+05:30",
   "ORIENTELEC": "2026-12-17T11:00:57+05:30",
+  "RATEGAIN": "2026-12-17T15:20:38+05:30",
   "SIEMENS": "2026-12-17T09:40:39+05:30",
   "SPAL": "2026-12-17T10:50:45+05:30",
   "SWIGGY": "2026-12-17T10:31:19+05:30",
@@ -340,7 +350,8 @@
   "ATHERENERG",
   "SYNGENE",
   "SYRMA",
-  "INDOMIM"
+  "INDOMIM",
+  "RATEGAIN"
  ],
  "warned_blind": false
 }
