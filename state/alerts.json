@@ -11,9 +11,7 @@
    "value": 5.15
   }
  ],
- "latched": {
-  "WAKEFIT|daily|up|5": 5.15
- },
+ "latched": {},
  "news_sent": [],
  "news_wait": {
   "WAKEFIT": "2026-12-17T09:20:48+05:30"
