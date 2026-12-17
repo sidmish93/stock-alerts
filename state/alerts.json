@@ -86,7 +86,6 @@
  "latched": {
   "ORIENTELEC|daily|up|5": 11.21,
   "SPAL|daily|up|5": 6.63,
-  "TATAELXSI|daily|up|5": 5.15,
   "TCIEXP|daily|down|5": 5.27,
   "ZETWERK|daily|up|5": 5.37
  },
@@ -123,6 +122,17 @@
     "https://www.cnbctv18.com/economy/instamart-user-spends-%25e2%2582%25b93-59-lakh-on-cat-food-protein-orders-rise-50-in-january-and-november-swiggy-20055898.htm"
    ],
    "words": "instamart user spends cat food protein orders january november"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "84"
+   ],
+   "symbol": "ORIENTELEC",
+   "title": "84% Upside Left? HDFC Sec Upbeat On Orient Electric Stock; Remains Its Top Pick; Check Target Price",
+   "url": "https://www.ndtvprofit.com/markets/84-upside-left-hdfc-sec-upbeat-on-orient-electric-stock-remains-its-top-pick-check-target-price-12476421",
+   "urls": [],
+   "words": "upside left hdfc sec upbeat remains top pick check target"
   }
  ],
  "news_wait": {
