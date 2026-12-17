@@ -102,7 +102,6 @@
  "latched": {
   "ORIENTELEC|daily|up|5": 11.21,
   "SPAL|daily|up|5": 6.63,
-  "TATAELXSI|daily|up|5": 5.14,
   "TCIEXP|daily|down|5": 5.27,
   "ZETWERK|daily|up|5": 5.37
  },
@@ -159,6 +158,15 @@
    "url": "https://www.livemint.com/market/stock-market-news/siemens-share-price-extends-rally-for-fourth-session-gains-12-whats-driving-the-stock-key-levels-to-watch-targets-11797487261690.html",
    "urls": [],
    "words": "extends fourth session what driving key levels watch targets"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "ZETWERK",
+   "title": "Primebook inks laptop manufacturing partnership with Zetwerk",
+   "url": "https://electronics.economictimes.indiatimes.com/news/components-hardware/primebook-inks-laptop-manufacturing-partnership-with-zetwerk/136812480",
+   "urls": [],
+   "words": "primebook inks laptop manufacturing partnership"
   }
  ],
  "news_wait": {
