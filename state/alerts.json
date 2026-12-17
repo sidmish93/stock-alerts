@@ -137,6 +137,14 @@
    "level": 5.0,
    "symbol": "SYNGENE",
    "value": 5.23
+  },
+  {
+   "at": "14:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SYNGENE",
+   "value": 5.19
   }
  ],
  "latched": {
@@ -144,6 +152,7 @@
   "ORIENTELEC|daily|up|5": 11.21,
   "SPAL|daily|up|5": 6.63,
   "SWIGGY|daily|down|5": 5.72,
+  "SYNGENE|daily|up|5": 5.19,
   "TCIEXP|daily|down|5": 5.27,
   "ZETWERK|daily|up|5": 5.37,
   "ZYDUSLIFE|daily|up|5": 5.25
@@ -249,6 +258,18 @@
     "https://www.moneycontrol.com/news/business/markets/ather-energy-shares-hit-fresh-record-high-as-jpmorgan-sees-22pc-upside-14105984.html"
    ],
    "words": "consensus buy year but jpmorgan sees another upside here why"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "200",
+    "16"
+   ],
+   "symbol": "ORIENTELEC",
+   "title": "Stock under \u20b9200: Orient Electric share price zooms 16% as HDFC Securities tags 'Buy'; target price, rating rationale",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-under-rs-200-orient-electric-share-price-zooms-16-as-hdfc-securities-tags-buy-target-price-rating-rationale-11797496095107.html",
+   "urls": [],
+   "words": "under zooms hdfc securities tags buy target rating rationale"
   }
  ],
  "news_wait": {
