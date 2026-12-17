@@ -1,137 +1,25 @@
 {
- "day": "2026-12-16",
- "digested": true,
+ "day": "2026-12-17",
+ "digested": false,
  "fired": [
   {
    "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "KOLTEPATIL",
-   "value": 7.41
-  },
-  {
-   "at": "09:31",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SYNGENE",
-   "value": -5.26
-  },
-  {
-   "at": "10:00",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARADEEP",
-   "value": 5.48
-  },
-  {
-   "at": "10:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CRAFTSMAN",
-   "value": 5.12
-  },
-  {
-   "at": "10:40",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SYNGENE",
-   "value": -5.04
-  },
-  {
-   "at": "10:40",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
    "symbol": "WAKEFIT",
-   "value": 7.02
-  },
-  {
-   "at": "10:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARAS",
-   "value": 6.87
-  },
-  {
-   "at": "11:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARAS",
-   "value": 5.63
-  },
-  {
-   "at": "12:09",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ARMANFIN",
-   "value": -5.4
-  },
-  {
-   "at": "12:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARAS",
-   "value": 5.17
-  },
-  {
-   "at": "12:31",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SYNGENE",
-   "value": -5.92
-  },
-  {
-   "at": "13:30",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ARMANFIN",
-   "value": -5.13
-  },
-  {
-   "at": "15:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PARAS",
-   "value": 5.05
+   "value": 5.15
   }
  ],
  "latched": {
-  "ARMANFIN|daily|down|5": 5.13,
-  "KOLTEPATIL|daily|up|5": 7.41,
-  "PARAS|daily|up|5": 5.05,
-  "SYNGENE|daily|down|5": 5.92,
-  "WAKEFIT|daily|up|5": 7.02
+  "WAKEFIT|daily|up|5": 5.15
  },
  "news_sent": [],
  "news_wait": {
-  "ARMANFIN": "2026-12-16T12:09:54+05:30",
-  "CRAFTSMAN": "2026-12-16T10:31:10+05:30",
-  "KOLTEPATIL": "2026-12-16T09:20:50+05:30",
-  "PARADEEP": "2026-12-16T10:00:54+05:30",
-  "PARAS": "2026-12-16T10:50:51+05:30",
-  "SYNGENE": "2026-12-16T09:31:19+05:30",
-  "WAKEFIT": "2026-12-16T10:40:52+05:30"
+  "WAKEFIT": "2026-12-17T09:20:48+05:30"
  },
  "shared": [
-  "KOLTEPATIL",
-  "SYNGENE",
-  "PARADEEP",
-  "CRAFTSMAN",
-  "WAKEFIT",
-  "PARAS",
-  "ARMANFIN"
+  "WAKEFIT"
  ],
  "warned_blind": false
 }
