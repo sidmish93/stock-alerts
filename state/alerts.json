@@ -27,9 +27,7 @@
    "value": 5.91
   }
  ],
- "latched": {
-  "SIEMENS|daily|up|5": 5.56
- },
+ "latched": {},
  "news_sent": [],
  "news_wait": {
   "SIEMENS": "2026-12-17T09:40:39+05:30",
