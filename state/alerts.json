@@ -73,9 +73,18 @@
    "level": 5.0,
    "symbol": "ORIENTELEC",
    "value": -5.28
+  },
+  {
+   "at": "12:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "INDOMIM",
+   "value": 5.01
   }
  ],
  "latched": {
+  "INDOMIM|daily|up|5": 5.01,
   "ORIENTELEC|daily|down|5": 5.28,
   "PREMIERENE|daily|down|5": 5.58,
   "URBANCO|daily|up|5": 5.45
@@ -110,6 +119,7 @@
   }
  ],
  "news_wait": {
+  "INDOMIM": "2026-12-18T12:10:48+05:30",
   "METROBRAND": "2026-12-18T10:31:03+05:30",
   "ORIENTELEC": "2026-12-18T11:10:47+05:30",
   "PARADEEP": "2026-12-18T09:31:08+05:30",
@@ -123,7 +133,8 @@
   "URBANCO",
   "METROBRAND",
   "PSPPROJECT",
-  "ORIENTELEC"
+  "ORIENTELEC",
+  "INDOMIM"
  ],
  "warned_blind": false
 }
