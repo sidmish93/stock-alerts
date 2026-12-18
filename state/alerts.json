@@ -9,15 +9,27 @@
    "level": 5.0,
    "symbol": "PARADEEP",
    "value": 6.25
+  },
+  {
+   "at": "10:10",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PREMIERENE",
+   "value": -5.58
   }
  ],
- "latched": {},
+ "latched": {
+  "PREMIERENE|daily|down|5": 5.58
+ },
  "news_sent": [],
  "news_wait": {
-  "PARADEEP": "2026-12-18T09:31:08+05:30"
+  "PARADEEP": "2026-12-18T09:31:08+05:30",
+  "PREMIERENE": "2026-12-18T10:10:50+05:30"
  },
  "shared": [
-  "PARADEEP"
+  "PARADEEP",
+  "PREMIERENE"
  ],
  "warned_blind": false
 }
