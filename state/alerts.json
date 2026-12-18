@@ -121,11 +121,20 @@
    "level": 5.0,
    "symbol": "CUB",
    "value": 5.56
+  },
+  {
+   "at": "14:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MEDANTA",
+   "value": 5.3
   }
  ],
  "latched": {
   "BETA|daily|up|5": 5.52,
   "CUB|daily|up|5": 5.56,
+  "MEDANTA|daily|up|5": 5.3,
   "ORIENTELEC|daily|down|5": 5.28,
   "PREMIERENE|daily|down|5": 5.58,
   "RATEGAIN|daily|down|5": 5.06,
@@ -165,6 +174,7 @@
   "CUB": "2026-12-18T14:31:12+05:30",
   "GRANULES": "2026-12-18T14:10:53+05:30",
   "INDOMIM": "2026-12-18T12:10:48+05:30",
+  "MEDANTA": "2026-12-18T14:50:51+05:30",
   "METROBRAND": "2026-12-18T10:31:03+05:30",
   "MOLDTKPAC": "2026-12-18T14:01:07+05:30",
   "ORIENTELEC": "2026-12-18T11:10:47+05:30",
@@ -186,7 +196,8 @@
   "MOLDTKPAC",
   "GRANULES",
   "RATEGAIN",
-  "CUB"
+  "CUB",
+  "MEDANTA"
  ],
  "warned_blind": false
 }
