@@ -17,19 +17,30 @@
    "level": 5.0,
    "symbol": "PREMIERENE",
    "value": -5.58
+  },
+  {
+   "at": "10:21",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "URBANCO",
+   "value": 5.57
   }
  ],
  "latched": {
-  "PREMIERENE|daily|down|5": 5.58
+  "PREMIERENE|daily|down|5": 5.58,
+  "URBANCO|daily|up|5": 5.57
  },
  "news_sent": [],
  "news_wait": {
   "PARADEEP": "2026-12-18T09:31:08+05:30",
-  "PREMIERENE": "2026-12-18T10:10:50+05:30"
+  "PREMIERENE": "2026-12-18T10:10:50+05:30",
+  "URBANCO": "2026-12-18T10:21:07+05:30"
  },
  "shared": [
   "PARADEEP",
-  "PREMIERENE"
+  "PREMIERENE",
+  "URBANCO"
  ],
  "warned_blind": false
 }
