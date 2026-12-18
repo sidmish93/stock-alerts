@@ -1,10 +1,25 @@
 {
  "day": "2026-12-18",
  "digested": false,
- "fired": [],
- "latched": {},
+ "fired": [
+  {
+   "at": "09:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PARADEEP",
+   "value": 6.25
+  }
+ ],
+ "latched": {
+  "PARADEEP|daily|up|5": 6.25
+ },
  "news_sent": [],
- "news_wait": {},
- "shared": [],
+ "news_wait": {
+  "PARADEEP": "2026-12-18T09:31:08+05:30"
+ },
+ "shared": [
+  "PARADEEP"
+ ],
  "warned_blind": false
 }
