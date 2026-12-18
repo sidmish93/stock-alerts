@@ -44,9 +44,7 @@
   }
  ],
  "latched": {
-  "METROBRAND|daily|up|5": 5.03,
   "PREMIERENE|daily|down|5": 5.58,
-  "PSPPROJECT|daily|up|5": 5.2,
   "URBANCO|daily|up|5": 5.57
  },
  "news_sent": [
@@ -58,6 +56,15 @@
    "url": "https://www.ndtvprofit.com/markets/waaree-premier-energies-shares-fall-as-solar-module-prices-sink-12481249",
    "urls": [],
    "words": "solar under pressure waaree module sink"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "PREMIERENE",
+   "title": "Stock Market LIVE: Sensex trades volatile; Premier Energies, Waaree Energies tops MidCap losers",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
+   "urls": [],
+   "words": "market live trades volatile waaree energies tops midcap"
   }
  ],
  "news_wait": {
