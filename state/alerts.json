@@ -73,6 +73,14 @@
    "level": 5.0,
    "symbol": "LGEINDIA",
    "value": -5.07
+  },
+  {
+   "at": "10:10",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WAKEFIT",
+   "value": -5.07
   }
  ],
  "latched": {
@@ -81,7 +89,8 @@
   "CUB|daily|down|5": 5.52,
   "LGEINDIA|daily|down|5": 5.07,
   "NH|daily|down|5": 10.66,
-  "PARAS|daily|up|5": 5.93
+  "PARAS|daily|up|5": 5.93,
+  "WAKEFIT|daily|down|5": 5.07
  },
  "news_sent": [
   {
@@ -101,6 +110,15 @@
    "url": "https://www.ndtvprofit.com/markets/azad-engineering-set-for-a-take-off-mofsl-initiates-coverage-with-buy-check-target-price-potential-upside-12492167",
    "urls": [],
    "words": "set take off mofsl initiates coverage buy check target"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "WAKEFIT",
+   "title": "Wakefit initiates insurance claim after fire at Dadri warehouse",
+   "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/wakefit-initiates-insurance-claim-after-fire-at-dadri-warehouse/136867316",
+   "urls": [],
+   "words": "initiates insurance claim fire dadri warehouse"
   }
  ],
  "news_wait": {
@@ -110,7 +128,8 @@
   "LGEINDIA": "2026-12-21T09:40:47+05:30",
   "NH": "2026-12-21T09:17:13+05:30",
   "PARAS": "2026-12-21T09:50:53+05:30",
-  "SPAL": "2026-12-21T09:31:30+05:30"
+  "SPAL": "2026-12-21T09:31:30+05:30",
+  "WAKEFIT": "2026-12-21T10:10:52+05:30"
  },
  "shared": [
   "CUB",
@@ -119,7 +138,8 @@
   "AZAD",
   "SPAL",
   "LGEINDIA",
-  "PARAS"
+  "PARAS",
+  "WAKEFIT"
  ],
  "warned_blind": false
 }
