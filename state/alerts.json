@@ -57,14 +57,22 @@
    "level": 5.0,
    "symbol": "LGEINDIA",
    "value": -5.09
+  },
+  {
+   "at": "09:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PARAS",
+   "value": 5.93
   }
  ],
  "latched": {
   "AFFLE|daily|up|5": 5.9,
   "AZAD|daily|up|5": 5.43,
   "CUB|daily|down|5": 5.52,
-  "LGEINDIA|daily|down|5": 5.09,
   "NH|daily|down|5": 10.66,
+  "PARAS|daily|up|5": 5.93,
   "SPAL|daily|down|5": 5.41
  },
  "news_sent": [
@@ -93,6 +101,7 @@
   "CUB": "2026-12-21T09:17:10+05:30",
   "LGEINDIA": "2026-12-21T09:40:47+05:30",
   "NH": "2026-12-21T09:17:13+05:30",
+  "PARAS": "2026-12-21T09:50:53+05:30",
   "SPAL": "2026-12-21T09:31:30+05:30"
  },
  "shared": [
@@ -101,7 +110,8 @@
   "AFFLE",
   "AZAD",
   "SPAL",
-  "LGEINDIA"
+  "LGEINDIA",
+  "PARAS"
  ],
  "warned_blind": false
 }
