@@ -153,6 +153,14 @@
    "level": 5.0,
    "symbol": "BLUESTARCO",
    "value": -5.01
+  },
+  {
+   "at": "12:40",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SPAL",
+   "value": -5.15
   }
  ],
  "latched": {
@@ -165,7 +173,7 @@
   "NH|daily|down|5": 10.66,
   "PARAS|daily|up|5": 5.93,
   "SMT|daily|up|5": 5.21,
-  "WELSPUNLIV|daily|down|5": 5.62
+  "SPAL|daily|down|5": 5.15
  },
  "news_sent": [
   {
