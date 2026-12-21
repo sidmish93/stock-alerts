@@ -81,6 +81,14 @@
    "level": 5.0,
    "symbol": "WAKEFIT",
    "value": -5.07
+  },
+  {
+   "at": "10:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SPAL",
+   "value": -5.11
   }
  ],
  "latched": {
@@ -90,7 +98,7 @@
   "LGEINDIA|daily|down|5": 5.07,
   "NH|daily|down|5": 10.66,
   "PARAS|daily|up|5": 5.93,
-  "WAKEFIT|daily|down|5": 5.07
+  "SPAL|daily|down|5": 5.11
  },
  "news_sent": [
   {
@@ -119,6 +127,17 @@
    "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/wakefit-initiates-insurance-claim-after-fire-at-dadri-warehouse/136867316",
    "urls": [],
    "words": "initiates insurance claim fire dadri warehouse"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "400"
+   ],
+   "symbol": "LGEINDIA",
+   "title": "Stock Market LIVE: Sensex drops 400 pts; Kalyan Jewellers, LG Electronics top MidCap losers",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "urls": [],
+   "words": "market live pts kalyan jewellers top midcap"
   }
  ],
  "news_wait": {
