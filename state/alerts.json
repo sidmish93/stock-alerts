@@ -145,12 +145,21 @@
    "level": 5.0,
    "symbol": "AYE",
    "value": -5.54
+  },
+  {
+   "at": "12:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "BLUESTARCO",
+   "value": -5.01
   }
  ],
  "latched": {
   "AFFLE|daily|up|5": 5.9,
   "AYE|daily|down|5": 5.54,
   "AZAD|daily|up|5": 5.43,
+  "BLUESTARCO|daily|down|5": 5.01,
   "CUB|daily|down|5": 5.52,
   "LGEINDIA|daily|down|5": 5.07,
   "NH|daily|down|5": 10.66,
@@ -236,12 +245,22 @@
    "url": "https://www.cnbctv18.com/market/narayana-hrudayalaya-share-price-why-the-stock-is-down-viren-shetty-resignation-investor-call-takeaways-20057970.htm",
    "urls": [],
    "words": "explained why monday what lies ahead"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "LGEINDIA",
+   "title": "LG Electronics India share price falls 8% to mark biggest fall on record; Here's why",
+   "url": "https://www.cnbctv18.com/market/lg-electronics-india-share-price-fall-monday-key-reason-copper-rebound-input-cost-demand-impact-20058013.htm",
+   "urls": [],
+   "words": "india mark biggest record here why"
   }
  ],
  "news_wait": {
   "AFFLE": "2026-12-21T09:17:17+05:30",
   "AYE": "2026-12-21T12:10:21+05:30",
   "AZAD": "2026-12-21T09:17:19+05:30",
+  "BLUESTARCO": "2026-12-21T12:31:08+05:30",
   "CUB": "2026-12-21T09:17:10+05:30",
   "LGEINDIA": "2026-12-21T09:40:47+05:30",
   "METROPOLIS": "2026-12-21T11:50:47+05:30",
@@ -264,7 +283,8 @@
   "WELSPUNLIV",
   "SMT",
   "METROPOLIS",
-  "AYE"
+  "AYE",
+  "BLUESTARCO"
  ],
  "warned_blind": false
 }
