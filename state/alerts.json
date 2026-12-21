@@ -177,6 +177,30 @@
    "level": 5.0,
    "symbol": "LUPIN",
    "value": -5.02
+  },
+  {
+   "at": "13:01",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KARURVYSYA",
+   "value": -5.19
+  },
+  {
+   "at": "13:00",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SPAL",
+   "value": -5.15
+  },
+  {
+   "at": "13:01",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WAKEFIT",
+   "value": -5.12
   }
  ],
  "latched": {
@@ -185,12 +209,14 @@
   "AZAD|daily|up|5": 5.43,
   "BLUESTARCO|daily|down|5": 5.01,
   "CUB|daily|down|5": 5.52,
+  "KARURVYSYA|daily|down|5": 5.19,
   "LGEINDIA|daily|down|5": 5.07,
   "LUPIN|daily|down|5": 5.02,
-  "METROPOLIS|daily|up|5": 5.13,
   "NH|daily|down|5": 10.66,
   "PARAS|daily|up|5": 5.93,
-  "SMT|daily|up|5": 5.21
+  "SMT|daily|up|5": 5.21,
+  "SPAL|daily|down|5": 5.15,
+  "WAKEFIT|daily|down|5": 5.12
  },
  "news_sent": [
   {
@@ -330,6 +356,28 @@
     "https://pharma.economictimes.indiatimes.com/news/pharma-industry/theres-nothing-lupin-wont-do-india-best-is-yet-to-come-nilesh-gupta-md/136904706"
    ],
    "words": "there nothing won do india best yet come nilesh gupta md"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "160"
+   ],
+   "symbol": "KARURVYSYA",
+   "title": "Karur Vysya Bank wins appeal against Rs 160 crore income tax demand",
+   "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/karur-vysya-bank-wins-appeal-against-rs-160-crore-income-tax-demand/136867423",
+   "urls": [],
+   "words": "wins appeal against income tax demand"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "420"
+   ],
+   "symbol": "KARURVYSYA",
+   "title": "Buy Karur Vysya Bank; target of Rs 420: Emkay Global Financial",
+   "url": "https://www.moneycontrol.com/news/business/stocks/buy-karur-vysya-bank-target-of-rs-420-emkay-global-financial-14108179.html",
+   "urls": [],
+   "words": "buy target emkay global financial"
   }
  ],
  "news_wait": {
@@ -338,6 +386,7 @@
   "AZAD": "2026-12-21T09:17:19+05:30",
   "BLUESTARCO": "2026-12-21T12:31:08+05:30",
   "CUB": "2026-12-21T09:17:10+05:30",
+  "KARURVYSYA": "2026-12-21T13:01:20+05:30",
   "LGEINDIA": "2026-12-21T09:40:47+05:30",
   "LUPIN": "2026-12-21T12:50:47+05:30",
   "METROPOLIS": "2026-12-21T11:50:47+05:30",
@@ -362,7 +411,8 @@
   "METROPOLIS",
   "AYE",
   "BLUESTARCO",
-  "LUPIN"
+  "LUPIN",
+  "KARURVYSYA"
  ],
  "warned_blind": false
 }
