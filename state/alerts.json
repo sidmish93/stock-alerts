@@ -161,6 +161,22 @@
    "level": 5.0,
    "symbol": "SPAL",
    "value": -5.15
+  },
+  {
+   "at": "12:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "METROPOLIS",
+   "value": 5.13
+  },
+  {
+   "at": "12:50",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "LUPIN",
+   "value": -5.02
   }
  ],
  "latched": {
@@ -170,10 +186,11 @@
   "BLUESTARCO|daily|down|5": 5.01,
   "CUB|daily|down|5": 5.52,
   "LGEINDIA|daily|down|5": 5.07,
+  "LUPIN|daily|down|5": 5.02,
+  "METROPOLIS|daily|up|5": 5.13,
   "NH|daily|down|5": 10.66,
   "PARAS|daily|up|5": 5.93,
-  "SMT|daily|up|5": 5.21,
-  "SPAL|daily|down|5": 5.15
+  "SMT|daily|up|5": 5.21
  },
  "news_sent": [
   {
@@ -262,6 +279,57 @@
    "url": "https://www.cnbctv18.com/market/lg-electronics-india-share-price-fall-monday-key-reason-copper-rebound-input-cost-demand-impact-20058013.htm",
    "urls": [],
    "words": "india mark biggest record here why"
+  },
+  {
+   "copies": [
+    {
+     "numbers": [
+      "40"
+     ],
+     "words": "divest brazilian subsidiary medquimica biolab co mn"
+    },
+    {
+     "numbers": [
+      "40"
+     ],
+     "words": "sells brazilian arm medquimica million here what changes"
+    },
+    {
+     "numbers": [
+      "2",
+      "40"
+     ],
+     "words": "pharma major set exit brazilian subsidiary million"
+    }
+   ],
+   "numbers": [
+    "40"
+   ],
+   "symbol": "LUPIN",
+   "title": "Lupin to divest loss making Brazilian subsidiary MedQu\u00edmica for $40 million",
+   "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/lupin-to-divest-loss-making-brazilian-subsidiary-medqumica-for-40-million/136853018",
+   "urls": [
+    "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/lupin-to-divest-brazilian-subsidiary-medquimica-to-biolab-co-for-40-mn/136871350",
+    "https://www.livemint.com/news/india/lupin-sells-brazilian-arm-medquimica-for-40-million-heres-what-changes-11797745950491.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/lupin-shares-in-focus-as-pharma-major-to-exit-brazilian-subsidiary-for-40-million/articleshow/136909833.cms"
+   ],
+   "words": "divest loss making brazilian subsidiary medqu mica million"
+  },
+  {
+   "copies": [
+    {
+     "numbers": [],
+     "words": "there nothing won do india best yet come nilesh gupta md"
+    }
+   ],
+   "numbers": [],
+   "symbol": "LUPIN",
+   "title": "There's nothing Lupin won't do..India best is yet to come: Nilesh Gupta, MD",
+   "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/theres-nothing-lupin-wont-do-india-best-is-yet-to-come-nilesh-gupta-md/articleshow/136903517.cms",
+   "urls": [
+    "https://pharma.economictimes.indiatimes.com/news/pharma-industry/theres-nothing-lupin-wont-do-india-best-is-yet-to-come-nilesh-gupta-md/136904706"
+   ],
+   "words": "there nothing won do india best yet come nilesh gupta md"
   }
  ],
  "news_wait": {
@@ -271,6 +339,7 @@
   "BLUESTARCO": "2026-12-21T12:31:08+05:30",
   "CUB": "2026-12-21T09:17:10+05:30",
   "LGEINDIA": "2026-12-21T09:40:47+05:30",
+  "LUPIN": "2026-12-21T12:50:47+05:30",
   "METROPOLIS": "2026-12-21T11:50:47+05:30",
   "NH": "2026-12-21T09:17:13+05:30",
   "PARAS": "2026-12-21T09:50:53+05:30",
@@ -292,7 +361,8 @@
   "SMT",
   "METROPOLIS",
   "AYE",
-  "BLUESTARCO"
+  "BLUESTARCO",
+  "LUPIN"
  ],
  "warned_blind": false
 }
