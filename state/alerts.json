@@ -89,6 +89,14 @@
    "level": 5.0,
    "symbol": "SPAL",
    "value": -5.11
+  },
+  {
+   "at": "10:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WELSPUNLIV",
+   "value": -5.62
   }
  ],
  "latched": {
@@ -98,7 +106,7 @@
   "LGEINDIA|daily|down|5": 5.07,
   "NH|daily|down|5": 10.66,
   "PARAS|daily|up|5": 5.93,
-  "SPAL|daily|down|5": 5.11
+  "WELSPUNLIV|daily|down|5": 5.62
  },
  "news_sent": [
   {
@@ -138,6 +146,15 @@
    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
    "urls": [],
    "words": "market live pts kalyan jewellers top midcap"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "WELSPUNLIV",
+   "title": "Welspun Living: Is there more upside beyond tariff relief?",
+   "url": "https://www.moneycontrol.com/news/business/moneycontrol-research/welspun-living-is-there-more-upside-beyond-tariff-relief-14108126.html",
+   "urls": [],
+   "words": "there more upside beyond tariff relief"
   }
  ],
  "news_wait": {
@@ -148,7 +165,8 @@
   "NH": "2026-12-21T09:17:13+05:30",
   "PARAS": "2026-12-21T09:50:53+05:30",
   "SPAL": "2026-12-21T09:31:30+05:30",
-  "WAKEFIT": "2026-12-21T10:10:52+05:30"
+  "WAKEFIT": "2026-12-21T10:10:52+05:30",
+  "WELSPUNLIV": "2026-12-21T10:31:24+05:30"
  },
  "shared": [
   "CUB",
@@ -158,7 +176,8 @@
   "SPAL",
   "LGEINDIA",
   "PARAS",
-  "WAKEFIT"
+  "WAKEFIT",
+  "WELSPUNLIV"
  ],
  "warned_blind": false
 }
