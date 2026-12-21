@@ -217,13 +217,49 @@
    "level": 5.0,
    "symbol": "WELSPUNLIV",
    "value": -5.09
+  },
+  {
+   "at": "15:10",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KARURVYSYA",
+   "value": -5.02
+  },
+  {
+   "at": "15:10",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "BLUESTARCO",
+   "value": -5.35
+  },
+  {
+   "at": "15:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "METROPOLIS",
+   "value": 5.08
+  },
+  {
+   "at": "15:10",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AYE",
+   "value": -5.1
   }
  ],
  "latched": {
   "AFFLE|daily|up|5": 5.9,
+  "AYE|daily|down|5": 5.1,
   "AZAD|daily|up|5": 5.43,
+  "BLUESTARCO|daily|down|5": 5.35,
   "CUB|daily|down|5": 5.52,
+  "KARURVYSYA|daily|down|5": 5.02,
   "LGEINDIA|daily|down|5": 5.07,
+  "METROPOLIS|daily|up|5": 5.08,
   "NH|daily|down|5": 10.66,
   "PARAS|daily|up|5": 5.93,
   "SMT|daily|up|5": 5.21,
