@@ -9,9 +9,28 @@
    "level": 5.0,
    "symbol": "WELSPUNLIV",
    "value": -5.05
+  },
+  {
+   "at": "09:50",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SHADOWFAX",
+   "value": -5.09
+  },
+  {
+   "at": "09:50",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WELSPUNLIV",
+   "value": -5.18
   }
  ],
- "latched": {},
+ "latched": {
+  "SHADOWFAX|daily|down|5": 5.09,
+  "WELSPUNLIV|daily|down|5": 5.18
+ },
  "news_sent": [
   {
    "copies": [],
@@ -24,10 +43,12 @@
   }
  ],
  "news_wait": {
+  "SHADOWFAX": "2026-12-22T09:50:50+05:30",
   "WELSPUNLIV": "2026-12-22T09:31:21+05:30"
  },
  "shared": [
-  "WELSPUNLIV"
+  "WELSPUNLIV",
+  "SHADOWFAX"
  ],
  "warned_blind": false
 }
