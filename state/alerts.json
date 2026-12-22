@@ -27,10 +27,7 @@
    "value": -5.18
   }
  ],
- "latched": {
-  "SHADOWFAX|daily|down|5": 5.09,
-  "WELSPUNLIV|daily|down|5": 5.18
- },
+ "latched": {},
  "news_sent": [
   {
    "copies": [],
