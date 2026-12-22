@@ -193,13 +193,22 @@
    "level": 5.0,
    "symbol": "AARTIIND",
    "value": -5.05
+  },
+  {
+   "at": "14:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WAKEFIT",
+   "value": 5.68
   }
  ],
  "latched": {
   "AARTIIND|daily|down|5": 5.05,
   "GODREJAGRO|daily|up|5": 5.15,
   "LAURUSLABS|daily|up|5": 5.15,
-  "SMT|daily|up|5": 5.01
+  "SMT|daily|up|5": 5.01,
+  "WAKEFIT|daily|up|5": 5.68
  },
  "news_sent": [
   {
@@ -275,6 +284,19 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/nuvama-initiates-coverage-on-amagi-media-labs-with-buy-rating-and-30-upside-potential-heres-why/articleshow/136944214.cms",
    "urls": [],
    "words": "nuvama initiates coverage buy rating upside potential here why"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "99",
+    "2026",
+    "5"
+   ],
+   "symbol": "WELSPUNLIV",
+   "title": "99% returns in 2026! Why experts remain bullish on Welspun Living shares despite 5% fall today? Here's target, stop-loss",
+   "url": "https://www.livemint.com/market/stock-market-news/99-returns-in-2026-why-experts-remain-bullish-on-welspun-living-shares-despite-5-fall-today-heres-target-stoploss-11797928948827.html",
+   "urls": [],
+   "words": "returns why experts remain bullish despite here target stop loss"
   }
  ],
  "news_wait": {
