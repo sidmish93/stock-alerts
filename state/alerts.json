@@ -41,11 +41,20 @@
    "level": 5.0,
    "symbol": "SMT",
    "value": 5.26
+  },
+  {
+   "at": "10:41",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WEWORK",
+   "value": -5.25
   }
  ],
  "latched": {
   "SMT|daily|up|5": 5.26,
-  "SRF|daily|down|5": 5.46
+  "SRF|daily|down|5": 5.46,
+  "WEWORK|daily|down|5": 5.25
  },
  "news_sent": [
   {
@@ -56,19 +65,33 @@
    "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/welspun-living-flags-cybersecurity-incident-at-group-service-provider/articleshow/136936633.cms",
    "urls": [],
    "words": "flags cybersecurity incident group service provider"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "18200",
+    "15"
+   ],
+   "symbol": "WEWORK",
+   "title": "Mindspace REIT approves fundraising of up to \u20b918,200 crore; WeWork India to invest \u20b915 crore in Bengaluru",
+   "url": "https://realty.economictimes.indiatimes.com/news/commercial/mindspace-reit-approves-fundraising-of-up-to-18200-crore-wework-india-to-invest-15-crore-in-bengaluru/136919504",
+   "urls": [],
+   "words": "mindspace reit approves fundraising india invest bengaluru"
   }
  ],
  "news_wait": {
   "SHADOWFAX": "2026-12-22T09:50:50+05:30",
   "SMT": "2026-12-22T10:31:27+05:30",
   "SRF": "2026-12-22T10:31:23+05:30",
-  "WELSPUNLIV": "2026-12-22T09:31:21+05:30"
+  "WELSPUNLIV": "2026-12-22T09:31:21+05:30",
+  "WEWORK": "2026-12-22T10:41:10+05:30"
  },
  "shared": [
   "WELSPUNLIV",
   "SHADOWFAX",
   "SRF",
-  "SMT"
+  "SMT",
+  "WEWORK"
  ],
  "warned_blind": false
 }
