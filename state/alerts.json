@@ -57,11 +57,29 @@
    "level": 5.0,
    "symbol": "WELSPUNLIV",
    "value": -5.16
+  },
+  {
+   "at": "11:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "GODREJAGRO",
+   "value": 5.28
+  },
+  {
+   "at": "11:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WAKEFIT",
+   "value": 6.16
   }
  ],
  "latched": {
+  "GODREJAGRO|daily|up|5": 5.28,
   "SMT|daily|up|5": 5.26,
   "SRF|daily|down|5": 5.46,
+  "WAKEFIT|daily|up|5": 6.16,
   "WELSPUNLIV|daily|down|5": 5.16,
   "WEWORK|daily|down|5": 5.25
  },
@@ -89,9 +107,11 @@
   }
  ],
  "news_wait": {
+  "GODREJAGRO": "2026-12-22T11:20:45+05:30",
   "SHADOWFAX": "2026-12-22T09:50:50+05:30",
   "SMT": "2026-12-22T10:31:27+05:30",
   "SRF": "2026-12-22T10:31:23+05:30",
+  "WAKEFIT": "2026-12-22T11:20:51+05:30",
   "WELSPUNLIV": "2026-12-22T09:31:21+05:30",
   "WEWORK": "2026-12-22T10:41:10+05:30"
  },
@@ -100,7 +120,9 @@
   "SHADOWFAX",
   "SRF",
   "SMT",
-  "WEWORK"
+  "WEWORK",
+  "GODREJAGRO",
+  "WAKEFIT"
  ],
  "warned_blind": false
 }
