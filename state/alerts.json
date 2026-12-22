@@ -157,12 +157,10 @@
  ],
  "latched": {
   "AMAGI|daily|up|5": 5.49,
-  "AVALON|daily|up|5": 5.18,
   "ICIL|daily|down|5": 5.29,
   "INTELLECT|daily|down|5": 5.03,
   "SMT|daily|up|5": 5.31,
-  "SRF|daily|down|5": 5.44,
-  "WELSPUNLIV|daily|down|5": 5.16
+  "SRF|daily|down|5": 5.44
  },
  "news_sent": [
   {
