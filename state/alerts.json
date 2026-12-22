@@ -77,11 +77,8 @@
  ],
  "latched": {
   "GODREJAGRO|daily|up|5": 5.28,
-  "SMT|daily|up|5": 5.26,
-  "SRF|daily|down|5": 5.46,
   "WAKEFIT|daily|up|5": 6.16,
-  "WELSPUNLIV|daily|down|5": 5.16,
-  "WEWORK|daily|down|5": 5.25
+  "WELSPUNLIV|daily|down|5": 5.16
  },
  "news_sent": [
   {
