@@ -49,11 +49,20 @@
    "level": 5.0,
    "symbol": "WEWORK",
    "value": -5.25
+  },
+  {
+   "at": "11:10",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WELSPUNLIV",
+   "value": -5.16
   }
  ],
  "latched": {
   "SMT|daily|up|5": 5.26,
   "SRF|daily|down|5": 5.46,
+  "WELSPUNLIV|daily|down|5": 5.16,
   "WEWORK|daily|down|5": 5.25
  },
  "news_sent": [
