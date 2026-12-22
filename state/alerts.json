@@ -177,12 +177,21 @@
    "level": 5.0,
    "symbol": "AVALON",
    "value": 5.04
+  },
+  {
+   "at": "14:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SMT",
+   "value": 5.01
   }
  ],
  "latched": {
   "AVALON|daily|up|5": 5.04,
   "GODREJAGRO|daily|up|5": 5.15,
-  "LAURUSLABS|daily|up|5": 5.15
+  "LAURUSLABS|daily|up|5": 5.15,
+  "SMT|daily|up|5": 5.01
  },
  "news_sent": [
   {
@@ -247,6 +256,17 @@
     "https://www.moneycontrol.com/news/business/markets/laurus-labs-shares-rally-5-after-jefferies-upgrades-drugmaker-to-buy-raises-target-price-by-50-14108959.html"
    ],
    "words": "return one year jefferies upgrades buy check target"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "30"
+   ],
+   "symbol": "AMAGI",
+   "title": "Nuvama initiates coverage on Amagi Media Labs with Buy rating and 30% upside potential. Here\u2019s why",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/nuvama-initiates-coverage-on-amagi-media-labs-with-buy-rating-and-30-upside-potential-heres-why/articleshow/136944214.cms",
+   "urls": [],
+   "words": "nuvama initiates coverage buy rating upside potential here why"
   }
  ],
  "news_wait": {
