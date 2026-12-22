@@ -1,10 +1,35 @@
 {
  "day": "2026-12-22",
  "digested": false,
- "fired": [],
- "latched": {},
- "news_sent": [],
- "news_wait": {},
- "shared": [],
+ "fired": [
+  {
+   "at": "09:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WELSPUNLIV",
+   "value": -5.05
+  }
+ ],
+ "latched": {
+  "WELSPUNLIV|daily|down|5": 5.05
+ },
+ "news_sent": [
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "WELSPUNLIV",
+   "title": "Welspun Living flags cybersecurity incident at group service provider",
+   "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/welspun-living-flags-cybersecurity-incident-at-group-service-provider/articleshow/136936633.cms",
+   "urls": [],
+   "words": "flags cybersecurity incident group service provider"
+  }
+ ],
+ "news_wait": {
+  "WELSPUNLIV": "2026-12-22T09:31:21+05:30"
+ },
+ "shared": [
+  "WELSPUNLIV"
+ ],
  "warned_blind": false
 }
