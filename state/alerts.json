@@ -11,9 +11,7 @@
    "value": -5.05
   }
  ],
- "latched": {
-  "WELSPUNLIV|daily|down|5": 5.05
- },
+ "latched": {},
  "news_sent": [
   {
    "copies": [],
