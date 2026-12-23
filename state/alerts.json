@@ -1,10 +1,37 @@
 {
  "day": "2026-12-23",
  "digested": false,
- "fired": [],
- "latched": {},
- "news_sent": [],
- "news_wait": {},
- "shared": [],
+ "fired": [
+  {
+   "at": "09:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "KAYNES",
+   "value": 5.78
+  }
+ ],
+ "latched": {
+  "KAYNES|daily|up|5": 5.78
+ },
+ "news_sent": [
+  {
+   "copies": [],
+   "numbers": [
+    "35"
+   ],
+   "symbol": "KAYNES",
+   "title": "Kaynes, Dixon, Amber: Motilal Oswal Sees Up To 35% Upside In Six EMS Stocks; Check Target Prices",
+   "url": "https://www.ndtvprofit.com/markets/six-ems-stocks-to-buy-kaynes-dixon-and-more-in-motilal-oswal-list-check-target-price-upside-potential-12501735",
+   "urls": [],
+   "words": "dixon amber motilal oswal sees upside six ems check target"
+  }
+ ],
+ "news_wait": {
+  "KAYNES": "2026-12-23T09:31:14+05:30"
+ },
+ "shared": [
+  "KAYNES"
+ ],
  "warned_blind": false
 }
