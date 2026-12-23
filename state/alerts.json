@@ -67,10 +67,7 @@
    "value": 5.17
   }
  ],
- "latched": {
-  "ECLERX|daily|up|5": 5.17,
-  "VIYASH|daily|up|5": 5.28
- },
+ "latched": {},
  "news_sent": [
   {
    "copies": [],
