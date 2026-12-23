@@ -35,9 +35,7 @@
    "value": 5.33
   }
  ],
- "latched": {
-  "COHANCE|daily|up|5": 5.33
- },
+ "latched": {},
  "news_sent": [
   {
    "copies": [],
@@ -49,6 +47,18 @@
    "url": "https://www.ndtvprofit.com/markets/six-ems-stocks-to-buy-kaynes-dixon-and-more-in-motilal-oswal-list-check-target-price-upside-potential-12501735",
    "urls": [],
    "words": "dixon amber motilal oswal sees upside six ems check target"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "20",
+    "6"
+   ],
+   "symbol": "COHANCE",
+   "title": "Cohance Lifescience shares up 20% this month after 6-month consolidation | Will this rally continue?",
+   "url": "https://www.livemint.com/market/stock-market-news/cohance-lifescience-shares-up-20-this-month-after-6-month-consolidation-will-this-rally-continue-11798002196956.html",
+   "urls": [],
+   "words": "lifescience month month consolidation continue"
   }
  ],
  "news_wait": {
