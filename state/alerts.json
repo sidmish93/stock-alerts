@@ -25,9 +25,19 @@
    "level": 5.0,
    "symbol": "TIPSMUSIC",
    "value": 6.23
+  },
+  {
+   "at": "11:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "COHANCE",
+   "value": 5.33
   }
  ],
- "latched": {},
+ "latched": {
+  "COHANCE|daily|up|5": 5.33
+ },
  "news_sent": [
   {
    "copies": [],
@@ -42,6 +52,7 @@
   }
  ],
  "news_wait": {
+  "COHANCE": "2026-12-23T11:20:45+05:30",
   "ESCORTS": "2026-12-23T10:01:00+05:30",
   "KAYNES": "2026-12-23T09:31:14+05:30",
   "TIPSMUSIC": "2026-12-23T10:20:43+05:30"
@@ -49,7 +60,8 @@
  "shared": [
   "KAYNES",
   "ESCORTS",
-  "TIPSMUSIC"
+  "TIPSMUSIC",
+  "COHANCE"
  ],
  "warned_blind": false
 }
