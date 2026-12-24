@@ -11,9 +11,7 @@
    "value": -5.01
   }
  ],
- "latched": {
-  "PAYTM|daily|down|5": 5.01
- },
+ "latched": {},
  "news_sent": [
   {
    "copies": [],
