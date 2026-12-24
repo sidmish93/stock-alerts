@@ -9,9 +9,19 @@
    "level": 5.0,
    "symbol": "PAYTM",
    "value": -5.01
+  },
+  {
+   "at": "09:40",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "UNITDSPR",
+   "value": -5.01
   }
  ],
- "latched": {},
+ "latched": {
+  "UNITDSPR|daily|down|5": 5.01
+ },
  "news_sent": [
   {
    "copies": [],
@@ -24,10 +34,12 @@
   }
  ],
  "news_wait": {
-  "PAYTM": "2026-12-24T09:20:52+05:30"
+  "PAYTM": "2026-12-24T09:20:52+05:30",
+  "UNITDSPR": "2026-12-24T09:40:35+05:30"
  },
  "shared": [
-  "PAYTM"
+  "PAYTM",
+  "UNITDSPR"
  ],
  "warned_blind": false
 }
