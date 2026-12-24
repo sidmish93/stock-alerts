@@ -27,9 +27,7 @@
    "value": 7.16
   }
  ],
- "latched": {
-  "CLEAN|daily|up|5": 7.16
- },
+ "latched": {},
  "news_sent": [
   {
    "copies": [],
