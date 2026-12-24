@@ -1,163 +1,35 @@
 {
- "day": "2026-12-23",
- "digested": true,
+ "day": "2026-12-24",
+ "digested": false,
  "fired": [
   {
-   "at": "09:31",
-   "direction": "up",
+   "at": "09:20",
+   "direction": "down",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "KAYNES",
-   "value": 5.78
-  },
-  {
-   "at": "10:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ESCORTS",
-   "value": 5.32
-  },
-  {
-   "at": "10:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TIPSMUSIC",
-   "value": 6.23
-  },
-  {
-   "at": "11:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "COHANCE",
-   "value": 5.33
-  },
-  {
-   "at": "11:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TIPSMUSIC",
-   "value": 5.08
-  },
-  {
-   "at": "12:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ESCORTS",
-   "value": 5.03
-  },
-  {
-   "at": "13:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "VIYASH",
-   "value": 5.28
-  },
-  {
-   "at": "13:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ECLERX",
-   "value": 5.17
-  },
-  {
-   "at": "14:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TIPSMUSIC",
-   "value": 5.03
-  },
-  {
-   "at": "14:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MANAPPURAM",
-   "value": 5.86
-  },
-  {
-   "at": "15:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "VIYASH",
-   "value": 5.22
-  },
-  {
-   "at": "15:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ESCORTS",
-   "value": 5.07
+   "symbol": "PAYTM",
+   "value": -5.01
   }
  ],
  "latched": {
-  "MANAPPURAM|daily|up|5": 5.86,
-  "VIYASH|daily|up|5": 5.22
+  "PAYTM|daily|down|5": 5.01
  },
  "news_sent": [
   {
    "copies": [],
-   "numbers": [
-    "35"
-   ],
-   "symbol": "KAYNES",
-   "title": "Kaynes, Dixon, Amber: Motilal Oswal Sees Up To 35% Upside In Six EMS Stocks; Check Target Prices",
-   "url": "https://www.ndtvprofit.com/markets/six-ems-stocks-to-buy-kaynes-dixon-and-more-in-motilal-oswal-list-check-target-price-upside-potential-12501735",
+   "numbers": [],
+   "symbol": "PAYTM",
+   "title": "Paytm, MobiKwik, Pine Labs In Focus As UPI MDR Rollout Deferred, No Timeline For Implementation",
+   "url": "https://www.ndtvprofit.com/markets/paytm-mobikwik-pine-labs-in-focus-as-upi-mdr-rollout-deferred-no-timeline-for-implementation-stocks-to-watch-today-bse-nse-sensex-today-parliament-pan-12506515",
    "urls": [],
-   "words": "dixon amber motilal oswal sees upside six ems check target"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "20",
-    "6"
-   ],
-   "symbol": "COHANCE",
-   "title": "Cohance Lifescience shares up 20% this month after 6-month consolidation | Will this rally continue?",
-   "url": "https://www.livemint.com/market/stock-market-news/cohance-lifescience-shares-up-20-this-month-after-6-month-consolidation-will-this-rally-continue-11798002196956.html",
-   "urls": [],
-   "words": "lifescience month month consolidation continue"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "13",
-    "15",
-    "27"
-   ],
-   "symbol": "MANAPPURAM",
-   "title": "Gold price fall may slow Muthoot, Manappuram, IIFL Finance loan growth to 13-15% in FY27: Jefferies",
-   "url": "https://www.livemint.com/money/personal-finance/gold-price-fall-may-slow-muthoot-manappuram-iifl-finance-loan-growth-to-13-15-in-fy27-jefferies-11797959926558.html",
-   "urls": [],
-   "words": "gold may slow muthoot iifl finance loan growth fy27 jefferies"
+   "words": "mobikwik pine labs focus upi mdr rollout deferred no timeline implementation"
   }
  ],
  "news_wait": {
-  "COHANCE": "2026-12-23T11:20:45+05:30",
-  "ECLERX": "2026-12-23T13:50:43+05:30",
-  "ESCORTS": "2026-12-23T10:01:00+05:30",
-  "KAYNES": "2026-12-23T09:31:14+05:30",
-  "MANAPPURAM": "2026-12-23T14:20:56+05:30",
-  "TIPSMUSIC": "2026-12-23T10:20:43+05:30",
-  "VIYASH": "2026-12-23T13:01:04+05:30"
+  "PAYTM": "2026-12-24T09:20:52+05:30"
  },
  "shared": [
-  "KAYNES",
-  "ESCORTS",
-  "TIPSMUSIC",
-  "COHANCE",
-  "VIYASH",
-  "ECLERX",
-  "MANAPPURAM"
+  "PAYTM"
  ],
  "warned_blind": false
 }
