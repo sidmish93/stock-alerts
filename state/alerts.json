@@ -1,10 +1,25 @@
 {
  "day": "2026-12-28",
  "digested": false,
- "fired": [],
- "latched": {},
+ "fired": [
+  {
+   "at": "09:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "CYIENT",
+   "value": -5.75
+  }
+ ],
+ "latched": {
+  "CYIENT|daily|down|5": 5.75
+ },
  "news_sent": [],
- "news_wait": {},
- "shared": [],
+ "news_wait": {
+  "CYIENT": "2026-12-28T09:31:16+05:30"
+ },
+ "shared": [
+  "CYIENT"
+ ],
  "warned_blind": false
 }
