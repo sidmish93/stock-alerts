@@ -105,12 +105,19 @@
    "level": 5.0,
    "symbol": "METROPOLIS",
    "value": 5.03
+  },
+  {
+   "at": "15:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ENDURANCE",
+   "value": 5.14
   }
  ],
  "latched": {
   "AVALON|daily|down|5": 5.38,
-  "METROPOLIS|daily|up|5": 5.03,
-  "SYRMA|daily|down|5": 5.15
+  "ENDURANCE|daily|up|5": 5.14
  },
  "news_sent": [
   {
@@ -130,11 +137,21 @@
    "url": "https://www.ndtvprofit.com/business/syrma-sgs-avalon-technologies-ride-strong-demand-wave-jpmorgan-flags-supply-bottlenecks-12520019",
    "urls": [],
    "words": "avalon technologies ride strong demand wave jpmorgan flags supply bottlenecks"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "ENDURANCE",
+   "title": "Weekly CFO churn: Hyundai Motor India, Scimplify, Bharat Biotech name new finance chiefs; Endurance Technologies CFO to step down",
+   "url": "https://cfo.economictimes.indiatimes.com/news/leadership/weekly-cfo-churn-hyundai-motor-india-scimplify-bharat-biotech-name-new-finance-chiefs-endurance-technologies-cfo-to-step-down/137090215",
+   "urls": [],
+   "words": "weekly cfo churn hyundai motor india scimplify bharat biotech name new finance chiefs cfo step"
   }
  ],
  "news_wait": {
   "AVALON": "2026-12-28T10:20:45+05:30",
   "CYIENT": "2026-12-28T09:31:16+05:30",
+  "ENDURANCE": "2026-12-28T15:10:44+05:30",
   "FINEORG": "2026-12-28T11:20:49+05:30",
   "METROPOLIS": "2026-12-28T15:01:02+05:30",
   "SEDEMAC": "2026-12-28T10:01:00+05:30",
@@ -152,7 +169,8 @@
   "TCIEXP",
   "FINEORG",
   "VGUARD",
-  "METROPOLIS"
+  "METROPOLIS",
+  "ENDURANCE"
  ],
  "warned_blind": false
 }
