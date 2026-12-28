@@ -49,11 +49,20 @@
    "level": 5.0,
    "symbol": "TCIEXP",
    "value": 5.02
+  },
+  {
+   "at": "11:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "FINEORG",
+   "value": 5.54
   }
  ],
  "latched": {
   "AVALON|daily|down|5": 5.38,
   "CYIENT|daily|down|5": 5.75,
+  "FINEORG|daily|up|5": 5.54,
   "SPAL|daily|down|5": 5.28,
   "SYRMA|daily|down|5": 5.15
  },
@@ -80,6 +89,7 @@
  "news_wait": {
   "AVALON": "2026-12-28T10:20:45+05:30",
   "CYIENT": "2026-12-28T09:31:16+05:30",
+  "FINEORG": "2026-12-28T11:20:49+05:30",
   "SEDEMAC": "2026-12-28T10:01:00+05:30",
   "SPAL": "2026-12-28T09:50:54+05:30",
   "SYRMA": "2026-12-28T09:40:44+05:30",
@@ -91,7 +101,8 @@
   "SPAL",
   "SEDEMAC",
   "AVALON",
-  "TCIEXP"
+  "TCIEXP",
+  "FINEORG"
  ],
  "warned_blind": false
 }
