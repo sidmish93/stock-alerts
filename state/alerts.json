@@ -58,7 +58,26 @@
   "SPAL|daily|down|5": 5.28,
   "SYRMA|daily|down|5": 5.15
  },
- "news_sent": [],
+ "news_sent": [
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "AVALON",
+   "title": "Syrma SGS, Avalon Technologies Ride Strong Demand Wave; JPMorgan Flags Supply Bottlenecks",
+   "url": "https://www.ndtvprofit.com/business/syrma-sgs-avalon-technologies-ride-strong-demand-wave-jpmorgan-flags-supply-bottlenecks-12520019",
+   "urls": [],
+   "words": "syrma sgs ride strong demand wave jpmorgan flags supply bottlenecks"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "SYRMA",
+   "title": "Syrma SGS, Avalon Technologies Ride Strong Demand Wave; JPMorgan Flags Supply Bottlenecks",
+   "url": "https://www.ndtvprofit.com/business/syrma-sgs-avalon-technologies-ride-strong-demand-wave-jpmorgan-flags-supply-bottlenecks-12520019",
+   "urls": [],
+   "words": "avalon technologies ride strong demand wave jpmorgan flags supply bottlenecks"
+  }
+ ],
  "news_wait": {
   "AVALON": "2026-12-28T10:20:45+05:30",
   "CYIENT": "2026-12-28T09:31:16+05:30",
