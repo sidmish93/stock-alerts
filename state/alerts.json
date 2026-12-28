@@ -56,8 +56,7 @@
   "CYIENT|daily|down|5": 5.75,
   "SEDEMAC|daily|down|5": 5.48,
   "SPAL|daily|down|5": 5.28,
-  "SYRMA|daily|down|5": 5.15,
-  "TCIEXP|daily|up|5": 5.02
+  "SYRMA|daily|down|5": 5.15
  },
  "news_sent": [],
  "news_wait": {
