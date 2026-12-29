@@ -17,17 +17,29 @@
    "level": 5.0,
    "symbol": "PGIL",
    "value": 5.82
+  },
+  {
+   "at": "09:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SEDEMAC",
+   "value": 5.28
   }
  ],
- "latched": {},
+ "latched": {
+  "SEDEMAC|daily|up|5": 5.28
+ },
  "news_sent": [],
  "news_wait": {
   "IKS": "2026-12-29T09:20:56+05:30",
-  "PGIL": "2026-12-29T09:20:59+05:30"
+  "PGIL": "2026-12-29T09:20:59+05:30",
+  "SEDEMAC": "2026-12-29T09:50:44+05:30"
  },
  "shared": [
   "IKS",
-  "PGIL"
+  "PGIL",
+  "SEDEMAC"
  ],
  "warned_blind": false
 }
