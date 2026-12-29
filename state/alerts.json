@@ -19,9 +19,7 @@
    "value": 5.82
   }
  ],
- "latched": {
-  "PGIL|daily|up|5": 5.82
- },
+ "latched": {},
  "news_sent": [],
  "news_wait": {
   "IKS": "2026-12-29T09:20:56+05:30",
