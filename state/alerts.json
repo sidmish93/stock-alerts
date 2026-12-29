@@ -1,185 +1,36 @@
 {
- "day": "2026-12-28",
- "digested": true,
+ "day": "2026-12-29",
+ "digested": false,
  "fired": [
   {
-   "at": "09:31",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CYIENT",
-   "value": -5.75
-  },
-  {
-   "at": "09:40",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SYRMA",
-   "value": -5.15
-  },
-  {
-   "at": "09:50",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SPAL",
-   "value": -5.28
-  },
-  {
-   "at": "10:01",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SEDEMAC",
-   "value": -5.48
-  },
-  {
-   "at": "10:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "AVALON",
-   "value": -5.38
-  },
-  {
-   "at": "10:31",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "TCIEXP",
-   "value": 5.02
+   "symbol": "IKS",
+   "value": 6.52
   },
   {
-   "at": "11:20",
+   "at": "09:20",
    "direction": "up",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "FINEORG",
-   "value": 5.54
-  },
-  {
-   "at": "12:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CYIENT",
-   "value": -7.97
-  },
-  {
-   "at": "12:20",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SPAL",
-   "value": -5.28
-  },
-  {
-   "at": "13:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "FINEORG",
-   "value": 5.03
-  },
-  {
-   "at": "13:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "VGUARD",
-   "value": 5.27
-  },
-  {
-   "at": "14:00",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "FINEORG",
-   "value": 5.05
-  },
-  {
-   "at": "15:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "METROPOLIS",
-   "value": 5.03
-  },
-  {
-   "at": "15:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ENDURANCE",
-   "value": 5.14
-  },
-  {
-   "at": "15:21",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "CYIENT",
-   "value": -5.03
+   "symbol": "PGIL",
+   "value": 5.82
   }
  ],
  "latched": {
-  "AVALON|daily|down|5": 5.38,
-  "CYIENT|daily|down|5": 5.03,
-  "ENDURANCE|daily|up|5": 5.14
+  "IKS|daily|up|5": 6.52,
+  "PGIL|daily|up|5": 5.82
  },
- "news_sent": [
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "AVALON",
-   "title": "Syrma SGS, Avalon Technologies Ride Strong Demand Wave; JPMorgan Flags Supply Bottlenecks",
-   "url": "https://www.ndtvprofit.com/business/syrma-sgs-avalon-technologies-ride-strong-demand-wave-jpmorgan-flags-supply-bottlenecks-12520019",
-   "urls": [],
-   "words": "syrma sgs ride strong demand wave jpmorgan flags supply bottlenecks"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "SYRMA",
-   "title": "Syrma SGS, Avalon Technologies Ride Strong Demand Wave; JPMorgan Flags Supply Bottlenecks",
-   "url": "https://www.ndtvprofit.com/business/syrma-sgs-avalon-technologies-ride-strong-demand-wave-jpmorgan-flags-supply-bottlenecks-12520019",
-   "urls": [],
-   "words": "avalon technologies ride strong demand wave jpmorgan flags supply bottlenecks"
-  },
-  {
-   "copies": [],
-   "numbers": [],
-   "symbol": "ENDURANCE",
-   "title": "Weekly CFO churn: Hyundai Motor India, Scimplify, Bharat Biotech name new finance chiefs; Endurance Technologies CFO to step down",
-   "url": "https://cfo.economictimes.indiatimes.com/news/leadership/weekly-cfo-churn-hyundai-motor-india-scimplify-bharat-biotech-name-new-finance-chiefs-endurance-technologies-cfo-to-step-down/137090215",
-   "urls": [],
-   "words": "weekly cfo churn hyundai motor india scimplify bharat biotech name new finance chiefs cfo step"
-  }
- ],
+ "news_sent": [],
  "news_wait": {
-  "AVALON": "2026-12-28T10:20:45+05:30",
-  "CYIENT": "2026-12-28T09:31:16+05:30",
-  "ENDURANCE": "2026-12-28T15:10:44+05:30",
-  "FINEORG": "2026-12-28T11:20:49+05:30",
-  "METROPOLIS": "2026-12-28T15:01:02+05:30",
-  "SEDEMAC": "2026-12-28T10:01:00+05:30",
-  "SPAL": "2026-12-28T09:50:54+05:30",
-  "SYRMA": "2026-12-28T09:40:44+05:30",
-  "TCIEXP": "2026-12-28T10:31:11+05:30",
-  "VGUARD": "2026-12-28T13:20:42+05:30"
+  "IKS": "2026-12-29T09:20:56+05:30",
+  "PGIL": "2026-12-29T09:20:59+05:30"
  },
  "shared": [
-  "CYIENT",
-  "SYRMA",
-  "SPAL",
-  "SEDEMAC",
-  "AVALON",
-  "TCIEXP",
-  "FINEORG",
-  "VGUARD",
-  "METROPOLIS",
-  "ENDURANCE"
+  "IKS",
+  "PGIL"
  ],
  "warned_blind": false
 }
