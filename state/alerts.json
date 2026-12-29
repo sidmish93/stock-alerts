@@ -25,13 +25,23 @@
    "level": 5.0,
    "symbol": "SEDEMAC",
    "value": 5.28
+  },
+  {
+   "at": "10:01",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "EMAMILTD",
+   "value": 7.64
   }
  ],
  "latched": {
+  "EMAMILTD|daily|up|5": 7.64,
   "SEDEMAC|daily|up|5": 5.28
  },
  "news_sent": [],
  "news_wait": {
+  "EMAMILTD": "2026-12-29T10:01:01+05:30",
   "IKS": "2026-12-29T09:20:56+05:30",
   "PGIL": "2026-12-29T09:20:59+05:30",
   "SEDEMAC": "2026-12-29T09:50:44+05:30"
@@ -39,7 +49,8 @@
  "shared": [
   "IKS",
   "PGIL",
-  "SEDEMAC"
+  "SEDEMAC",
+  "EMAMILTD"
  ],
  "warned_blind": false
 }
