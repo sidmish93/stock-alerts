@@ -54,8 +54,7 @@
  "latched": {
   "EMAMILTD|daily|up|5": 7.64,
   "PGIL|daily|up|5": 5.08,
-  "SEDEMAC|daily|up|5": 5.28,
-  "TATACONSUM|daily|down|5": 5.03
+  "SEDEMAC|daily|up|5": 5.28
  },
  "news_sent": [],
  "news_wait": {
