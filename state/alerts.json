@@ -105,9 +105,18 @@
    "level": 5.0,
    "symbol": "PGIL",
    "value": 5.2
+  },
+  {
+   "at": "14:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ECLERX",
+   "value": -5.16
   }
  ],
  "latched": {
+  "ECLERX|daily|down|5": 5.16,
   "EMAMILTD|daily|up|5": 7.64,
   "FINEORG|daily|down|5": 5.1,
   "FRACTAL|daily|up|5": 5.97,
@@ -125,9 +134,22 @@
    "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-29-12-2026-liveblog-liveblog-14112747.html",
    "urls": [],
    "words": "market live erases trade near psu banks fmcg drag bel"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "600",
+    "25200"
+   ],
+   "symbol": "TATACONSUM",
+   "title": "Stock Market LIVE: Sensex drops 600 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+   "urls": [],
+   "words": "market live pts breaks bel lead losses"
   }
  ],
  "news_wait": {
+  "ECLERX": "2026-12-29T14:31:12+05:30",
   "EMAMILTD": "2026-12-29T10:01:01+05:30",
   "FINEORG": "2026-12-29T13:40:44+05:30",
   "FRACTAL": "2026-12-29T13:01:03+05:30",
@@ -149,7 +171,8 @@
   "MOLBIO",
   "SMT",
   "FRACTAL",
-  "FINEORG"
+  "FINEORG",
+  "ECLERX"
  ],
  "warned_blind": false
 }
