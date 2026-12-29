@@ -89,10 +89,19 @@
    "level": 5.0,
    "symbol": "FRACTAL",
    "value": 5.97
+  },
+  {
+   "at": "13:40",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "FINEORG",
+   "value": -5.1
   }
  ],
  "latched": {
   "EMAMILTD|daily|up|5": 7.64,
+  "FINEORG|daily|down|5": 5.1,
   "FRACTAL|daily|up|5": 5.97,
   "SEDEMAC|daily|up|5": 5.28
  },
@@ -112,6 +121,7 @@
  ],
  "news_wait": {
   "EMAMILTD": "2026-12-29T10:01:01+05:30",
+  "FINEORG": "2026-12-29T13:40:44+05:30",
   "FRACTAL": "2026-12-29T13:01:03+05:30",
   "IKS": "2026-12-29T09:20:56+05:30",
   "MOLBIO": "2026-12-29T10:31:15+05:30",
@@ -130,7 +140,8 @@
   "NIVABUPA",
   "MOLBIO",
   "SMT",
-  "FRACTAL"
+  "FRACTAL",
+  "FINEORG"
  ],
  "warned_blind": false
 }
