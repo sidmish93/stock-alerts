@@ -33,24 +33,44 @@
    "level": 5.0,
    "symbol": "EMAMILTD",
    "value": 7.64
+  },
+  {
+   "at": "10:10",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "TATACONSUM",
+   "value": -5.03
+  },
+  {
+   "at": "10:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "PGIL",
+   "value": 5.08
   }
  ],
  "latched": {
   "EMAMILTD|daily|up|5": 7.64,
-  "SEDEMAC|daily|up|5": 5.28
+  "PGIL|daily|up|5": 5.08,
+  "SEDEMAC|daily|up|5": 5.28,
+  "TATACONSUM|daily|down|5": 5.03
  },
  "news_sent": [],
  "news_wait": {
   "EMAMILTD": "2026-12-29T10:01:01+05:30",
   "IKS": "2026-12-29T09:20:56+05:30",
   "PGIL": "2026-12-29T09:20:59+05:30",
-  "SEDEMAC": "2026-12-29T09:50:44+05:30"
+  "SEDEMAC": "2026-12-29T09:50:44+05:30",
+  "TATACONSUM": "2026-12-29T10:10:47+05:30"
  },
  "shared": [
   "IKS",
   "PGIL",
   "SEDEMAC",
-  "EMAMILTD"
+  "EMAMILTD",
+  "TATACONSUM"
  ],
  "warned_blind": false
 }
