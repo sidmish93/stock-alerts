@@ -1,208 +1,83 @@
 {
- "day": "2026-12-29",
- "digested": true,
+ "day": "2026-12-30",
+ "digested": false,
  "fired": [
   {
    "at": "09:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "IKS",
-   "value": 6.52
-  },
-  {
-   "at": "09:20",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PGIL",
-   "value": 5.82
-  },
-  {
-   "at": "09:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SEDEMAC",
-   "value": 5.28
-  },
-  {
-   "at": "10:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "EMAMILTD",
-   "value": 7.64
-  },
-  {
-   "at": "10:10",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "TATACONSUM",
-   "value": -5.03
-  },
-  {
-   "at": "10:10",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PGIL",
-   "value": 5.08
-  },
-  {
-   "at": "10:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "NIVABUPA",
-   "value": 5.59
-  },
-  {
-   "at": "10:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "MOLBIO",
-   "value": 5.02
-  },
-  {
-   "at": "10:31",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SMT",
-   "value": 5.22
-  },
-  {
-   "at": "11:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "SMT",
-   "value": 5.91
-  },
-  {
-   "at": "13:01",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "FRACTAL",
-   "value": 5.97
-  },
-  {
-   "at": "13:40",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "FINEORG",
-   "value": -5.1
-  },
-  {
-   "at": "13:50",
-   "direction": "up",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "PGIL",
-   "value": 5.2
-  },
-  {
-   "at": "14:31",
-   "direction": "down",
-   "kind": "daily",
-   "level": 5.0,
-   "symbol": "ECLERX",
-   "value": -5.16
-  },
-  {
-   "at": "15:20",
    "direction": "down",
    "kind": "daily",
    "level": 5.0,
    "symbol": "KAYNES",
-   "value": -5.14
+   "value": -5.41
   },
   {
-   "at": "15:20",
+   "at": "09:20",
    "direction": "down",
    "kind": "daily",
    "level": 5.0,
-   "symbol": "EUREKAFORB",
-   "value": -5.3
+   "symbol": "DIXON",
+   "value": -10.0
+  },
+  {
+   "at": "09:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SUNTV",
+   "value": 6.76
   }
  ],
  "latched": {
-  "EMAMILTD|daily|up|5": 7.64,
-  "EUREKAFORB|daily|down|5": 5.3,
-  "FINEORG|daily|down|5": 5.1,
-  "FRACTAL|daily|up|5": 5.97,
-  "KAYNES|daily|down|5": 5.14,
-  "SEDEMAC|daily|up|5": 5.28
+  "DIXON|daily|down|5": 10.0,
+  "KAYNES|daily|down|5": 5.41,
+  "SUNTV|daily|up|5": 6.76
  },
  "news_sent": [
   {
-   "copies": [],
-   "numbers": [
-    "25350",
-    "3"
+   "copies": [
+    {
+     "numbers": [],
+     "words": "scraps proposed joint venture china hkc pursue display manufacturing independently"
+    },
+    {
+     "numbers": [],
+     "words": "calls off hkc jv go solo displays"
+    },
+    {
+     "numbers": [],
+     "words": "focus hkc joint venture deal through"
+    }
    ],
-   "symbol": "TATACONSUM",
-   "title": "Sensex Today | Stock Market Live: Sensex erases gains to trade lower, Nifty near 25,350; PSU banks, FMCG drag; Tata Consumer falls 5%, BEL 3%",
-   "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-29-12-2026-liveblog-liveblog-14112747.html",
-   "urls": [],
-   "words": "market live erases trade near psu banks fmcg drag bel"
-  },
-  {
-   "copies": [],
-   "numbers": [
-    "600",
-    "25200"
+   "numbers": [],
+   "symbol": "DIXON",
+   "title": "Dixon Technologies calls off proposed joint venture with HKC Overseas",
+   "url": "https://www.cnbctv18.com/business/companies/dixon-technologies-calls-off-proposed-joint-venture-with-hkc-overseas-20062345.htm",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/companies/dixon-scraps-proposed-joint-venture-with-china-s-hkc-to-pursue-display-manufacturing-independently-14113331.html",
+    "https://economictimes.indiatimes.com/industry/cons-products/electronics/dixon-calls-off-hkc-jv-to-go-solo-on-displays/articleshow/137149194.cms",
+    "https://www.ndtvprofit.com/markets/dixon-technologies-shares-in-focus-after-hkc-joint-venture-deal-falls-through-12528476"
    ],
-   "symbol": "TATACONSUM",
-   "title": "Stock Market LIVE: Sensex drops 600 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
-   "urls": [],
-   "words": "market live pts breaks bel lead losses"
+   "words": "calls off proposed joint venture hkc overseas"
   },
   {
    "copies": [],
    "numbers": [],
-   "symbol": "EMAMILTD",
-   "title": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
-   "url": "https://www.livemint.com/market/emami-shares-rally-9-on-heavy-volumes-hit-a-four-week-high-whats-driving-the-fmcg-stock-higher-11798532632419.html",
+   "symbol": "DIXON",
+   "title": "How China\u2019s machinery export curbs threaten India\u2019s smartphone manufacturing ambitions: What it means for Dixon, Lava",
+   "url": "https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html",
    "urls": [],
-   "words": "heavy volumes hit four week high what driving fmcg"
+   "words": "how china machinery export curbs threaten india smartphone manufacturing ambitions what means lava"
   }
  ],
  "news_wait": {
-  "ECLERX": "2026-12-29T14:31:12+05:30",
-  "EMAMILTD": "2026-12-29T10:01:01+05:30",
-  "EUREKAFORB": "2026-12-29T15:20:43+05:30",
-  "FINEORG": "2026-12-29T13:40:44+05:30",
-  "FRACTAL": "2026-12-29T13:01:03+05:30",
-  "IKS": "2026-12-29T09:20:56+05:30",
-  "KAYNES": "2026-12-29T15:20:46+05:30",
-  "MOLBIO": "2026-12-29T10:31:15+05:30",
-  "NIVABUPA": "2026-12-29T10:31:09+05:30",
-  "PGIL": "2026-12-29T09:20:59+05:30",
-  "SEDEMAC": "2026-12-29T09:50:44+05:30",
-  "SMT": "2026-12-29T10:31:15+05:30",
-  "TATACONSUM": "2026-12-29T10:10:47+05:30"
+  "DIXON": "2026-12-30T09:20:50+05:30",
+  "KAYNES": "2026-12-30T09:20:50+05:30",
+  "SUNTV": "2026-12-30T09:20:53+05:30"
  },
  "shared": [
-  "IKS",
-  "PGIL",
-  "SEDEMAC",
-  "EMAMILTD",
-  "TATACONSUM",
-  "NIVABUPA",
-  "MOLBIO",
-  "SMT",
-  "FRACTAL",
-  "FINEORG",
-  "ECLERX",
   "KAYNES",
-  "EUREKAFORB"
+  "DIXON",
+  "SUNTV"
  ],
  "warned_blind": false
 }
