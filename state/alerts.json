@@ -33,11 +33,20 @@
    "level": 5.0,
    "symbol": "LAURUSLABS",
    "value": -5.7
+  },
+  {
+   "at": "11:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "THERMAX",
+   "value": -5.33
   }
  ],
  "latched": {
   "KAYNES|daily|down|5": 5.41,
-  "LAURUSLABS|daily|down|5": 5.7
+  "LAURUSLABS|daily|down|5": 5.7,
+  "THERMAX|daily|down|5": 5.33
  },
  "news_sent": [
   {
@@ -86,19 +95,32 @@
    "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-30-12-2026-live-liveblog-14113401.html",
    "urls": [],
    "words": "market live pts above energy banks advance dixon tech tech plunge"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "2026"
+   ],
+   "symbol": "LAURUSLABS",
+   "title": "Explained - Why shares of Laurus Labs fell 8% on Wednesday after a stellar 2026",
+   "url": "https://www.cnbctv18.com/market/laurus-labs-share-price-why-stock-fell-sharply-long-term-asm-stage-1-margin-criteria-2026-returns-20062576.htm",
+   "urls": [],
+   "words": "explained why wednesday stellar"
   }
  ],
  "news_wait": {
   "DIXON": "2026-12-30T09:20:50+05:30",
   "KAYNES": "2026-12-30T09:20:50+05:30",
   "LAURUSLABS": "2026-12-30T09:50:50+05:30",
-  "SUNTV": "2026-12-30T09:20:53+05:30"
+  "SUNTV": "2026-12-30T09:20:53+05:30",
+  "THERMAX": "2026-12-30T11:31:34+05:30"
  },
  "shared": [
   "KAYNES",
   "DIXON",
   "SUNTV",
-  "LAURUSLABS"
+  "LAURUSLABS",
+  "THERMAX"
  ],
  "warned_blind": false
 }
