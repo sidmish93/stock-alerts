@@ -185,12 +185,37 @@
    "level": 5.0,
    "symbol": "STARHEALTH",
    "value": -5.29
+  },
+  {
+   "at": "15:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "THERMAX",
+   "value": -5.31
+  },
+  {
+   "at": "15:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "IGL",
+   "value": -5.04
+  },
+  {
+   "at": "15:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "TBOTEK",
+   "value": 10.85
   }
  ],
  "latched": {
   "DIXON|daily|down|5": 5.35,
   "FLUOROCHEM|daily|up|5": 5.8,
   "GRANULES|daily|down|5": 5.16,
+  "IGL|daily|down|5": 5.04,
   "KAYNES|daily|down|5": 5.41,
   "LATENTVIEW|daily|down|5": 5.92,
   "LAURUSLABS|daily|down|5": 5.7,
@@ -199,6 +224,8 @@
   "SAIL|daily|down|5": 5.05,
   "SONATSOFTW|daily|down|5": 5.12,
   "STARHEALTH|daily|down|5": 5.29,
+  "TBOTEK|daily|up|5": 10.85,
+  "THERMAX|daily|down|5": 5.31,
   "ZEEL|daily|down|5": 5.58
  },
  "news_sent": [
@@ -303,6 +330,7 @@
   "DIXON": "2026-12-30T09:20:50+05:30",
   "FLUOROCHEM": "2026-12-30T11:50:54+05:30",
   "GRANULES": "2026-12-30T11:50:53+05:30",
+  "IGL": "2026-12-30T15:20:45+05:30",
   "KAYNES": "2026-12-30T09:20:50+05:30",
   "LATENTVIEW": "2026-12-30T11:50:48+05:30",
   "LAURUSLABS": "2026-12-30T09:50:50+05:30",
@@ -315,6 +343,7 @@
   "SONATSOFTW": "2026-12-30T12:01:03+05:30",
   "STARHEALTH": "2026-12-30T15:10:45+05:30",
   "SUNTV": "2026-12-30T09:20:53+05:30",
+  "TBOTEK": "2026-12-30T15:20:50+05:30",
   "THERMAX": "2026-12-30T11:31:34+05:30",
   "ZEEL": "2026-12-30T12:01:03+05:30"
  },
@@ -335,7 +364,9 @@
   "NATIONALUM",
   "RATEGAIN",
   "MANAPPURAM",
-  "STARHEALTH"
+  "STARHEALTH",
+  "IGL",
+  "TBOTEK"
  ],
  "warned_blind": false
 }
