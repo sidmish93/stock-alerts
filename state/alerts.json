@@ -145,6 +145,14 @@
    "level": 5.0,
    "symbol": "SAIL",
    "value": -5.05
+  },
+  {
+   "at": "13:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "NATIONALUM",
+   "value": -5.32
   }
  ],
  "latched": {
@@ -154,6 +162,7 @@
   "KAYNES|daily|down|5": 5.41,
   "LATENTVIEW|daily|down|5": 5.92,
   "LAURUSLABS|daily|down|5": 5.7,
+  "NATIONALUM|daily|down|5": 5.32,
   "PNCINFRA|daily|down|5": 5.4,
   "SAIL|daily|down|5": 5.05,
   "SANSERA|daily|up|5": 5.16,
@@ -255,6 +264,7 @@
   "KAYNES": "2026-12-30T09:20:50+05:30",
   "LATENTVIEW": "2026-12-30T11:50:48+05:30",
   "LAURUSLABS": "2026-12-30T09:50:50+05:30",
+  "NATIONALUM": "2026-12-30T13:31:19+05:30",
   "PNCINFRA": "2026-12-30T13:01:07+05:30",
   "SAIL": "2026-12-30T11:50:48+05:30",
   "SANSERA": "2026-12-30T12:01:02+05:30",
@@ -276,7 +286,8 @@
   "SANSERA",
   "SONATSOFTW",
   "ZEEL",
-  "PNCINFRA"
+  "PNCINFRA",
+  "NATIONALUM"
  ],
  "warned_blind": false
 }
