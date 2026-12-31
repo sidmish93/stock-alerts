@@ -76,7 +76,6 @@
   }
  ],
  "latched": {
-  "BIOCON|daily|down|5": 5.1,
   "KOLTEPATIL|daily|down|5": 5.2,
   "NATIONALUM|daily|up|5": 5.84,
   "NAVINFLUOR|daily|down|5": 5.34,
@@ -142,6 +141,15 @@
    "url": "https://www.cnbctv18.com/videos/business/wakefit-ankit-garg-volume-growth-retail-expansion-fy27-outlook-20063340.htm",
    "urls": [],
    "words": "targets growth beyond mattresses furniture furnishings categories traction"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "VOLTAS",
+   "title": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
+   "url": "https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html",
+   "urls": [],
+   "words": "blue star surging copper spark margin concerns"
   }
  ],
  "news_wait": {
