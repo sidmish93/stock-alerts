@@ -129,11 +129,20 @@
    "level": 5.0,
    "symbol": "SYRMA",
    "value": -5.01
+  },
+  {
+   "at": "13:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SHIPROCKET",
+   "value": 5.38
   }
  ],
  "latched": {
   "KOLTEPATIL|daily|down|5": 5.2,
   "POLYCAB|daily|up|5": 8.19,
+  "SHIPROCKET|daily|up|5": 5.38,
   "SYRMA|daily|down|5": 5.01,
   "WAKEFIT|daily|up|5": 5.36
  },
@@ -204,6 +213,19 @@
    "url": "https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html",
    "urls": [],
    "words": "blue star surging copper spark margin concerns"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "149",
+    "100",
+    "2027"
+   ],
+   "symbol": "SHIPROCKET",
+   "title": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list",
+   "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html",
+   "urls": [],
+   "words": "ipo lock expiry sbi funds oravel among cos set unlock bn firms mar full list"
   }
  ],
  "news_wait": {
@@ -215,6 +237,7 @@
   "NAVINFLUOR": "2026-12-31T11:01:07+05:30",
   "NH": "2026-12-31T13:10:44+05:30",
   "POLYCAB": "2026-12-31T09:20:42+05:30",
+  "SHIPROCKET": "2026-12-31T13:31:44+05:30",
   "SYRMA": "2026-12-31T11:51:03+05:30",
   "VOLTAS": "2026-12-31T09:31:10+05:30",
   "WAKEFIT": "2026-12-31T10:50:52+05:30"
@@ -230,7 +253,8 @@
   "SYRMA",
   "KOLTEPATIL",
   "NH",
-  "AYE"
+  "AYE",
+  "SHIPROCKET"
  ],
  "warned_blind": false
 }
