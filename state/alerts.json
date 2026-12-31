@@ -33,11 +33,20 @@
    "level": 5.0,
    "symbol": "HINDALCO",
    "value": 5.14
+  },
+  {
+   "at": "10:50",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "WAKEFIT",
+   "value": 5.74
   }
  ],
  "latched": {
   "NATIONALUM|daily|up|5": 5.84,
-  "POLYCAB|daily|up|5": 8.19
+  "POLYCAB|daily|up|5": 8.19,
+  "WAKEFIT|daily|up|5": 5.74
  },
  "news_sent": [
   {
@@ -68,19 +77,30 @@
    "url": "https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html",
    "urls": [],
    "words": "kei industries copper soar earnings outlook focus"
+  },
+  {
+   "copies": [],
+   "numbers": [],
+   "symbol": "HINDALCO",
+   "title": "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns",
+   "url": "https://www.livemint.com/market/stock-market-news/hindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns-11798689734682.html",
+   "urls": [],
+   "words": "amid experts remain bullish check target stop loss returns"
   }
  ],
  "news_wait": {
   "HINDALCO": "2026-12-31T10:01:08+05:30",
   "NATIONALUM": "2026-12-31T09:31:12+05:30",
   "POLYCAB": "2026-12-31T09:20:42+05:30",
-  "VOLTAS": "2026-12-31T09:31:10+05:30"
+  "VOLTAS": "2026-12-31T09:31:10+05:30",
+  "WAKEFIT": "2026-12-31T10:50:52+05:30"
  },
  "shared": [
   "POLYCAB",
   "VOLTAS",
   "NATIONALUM",
-  "HINDALCO"
+  "HINDALCO",
+  "WAKEFIT"
  ],
  "warned_blind": false
 }
