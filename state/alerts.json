@@ -49,9 +49,18 @@
    "level": 5.0,
    "symbol": "NAVINFLUOR",
    "value": -5.34
+  },
+  {
+   "at": "11:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "BIOCON",
+   "value": -5.1
   }
  ],
  "latched": {
+  "BIOCON|daily|down|5": 5.1,
   "NATIONALUM|daily|up|5": 5.84,
   "NAVINFLUOR|daily|down|5": 5.34,
   "POLYCAB|daily|up|5": 8.19,
@@ -109,6 +118,7 @@
   }
  ],
  "news_wait": {
+  "BIOCON": "2026-12-31T11:31:39+05:30",
   "HINDALCO": "2026-12-31T10:01:08+05:30",
   "NATIONALUM": "2026-12-31T09:31:12+05:30",
   "NAVINFLUOR": "2026-12-31T11:01:07+05:30",
@@ -122,7 +132,8 @@
   "NATIONALUM",
   "HINDALCO",
   "WAKEFIT",
-  "NAVINFLUOR"
+  "NAVINFLUOR",
+  "BIOCON"
  ],
  "warned_blind": false
 }
