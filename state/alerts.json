@@ -153,13 +153,31 @@
    "level": 5.0,
    "symbol": "NAVINFLUOR",
    "value": -5.02
+  },
+  {
+   "at": "15:11",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "TBOTEK",
+   "value": 5.34
+  },
+  {
+   "at": "15:11",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ZETWERK",
+   "value": 5.69
   }
  ],
  "latched": {
   "KOLTEPATIL|daily|down|5": 5.2,
   "NAVINFLUOR|daily|down|5": 5.02,
   "POLYCAB|daily|up|5": 8.19,
-  "SHIPROCKET|daily|up|5": 5.38
+  "SHIPROCKET|daily|up|5": 5.38,
+  "TBOTEK|daily|up|5": 5.34,
+  "ZETWERK|daily|up|5": 5.69
  },
  "news_sent": [
   {
@@ -266,8 +284,10 @@
   "POLYCAB": "2026-12-31T09:20:42+05:30",
   "SHIPROCKET": "2026-12-31T13:31:44+05:30",
   "SYRMA": "2026-12-31T11:51:03+05:30",
+  "TBOTEK": "2026-12-31T15:11:05+05:30",
   "VOLTAS": "2026-12-31T09:31:10+05:30",
-  "WAKEFIT": "2026-12-31T10:50:52+05:30"
+  "WAKEFIT": "2026-12-31T10:50:52+05:30",
+  "ZETWERK": "2026-12-31T15:11:06+05:30"
  },
  "shared": [
   "POLYCAB",
@@ -281,7 +301,9 @@
   "KOLTEPATIL",
   "NH",
   "AYE",
-  "SHIPROCKET"
+  "SHIPROCKET",
+  "TBOTEK",
+  "ZETWERK"
  ],
  "warned_blind": false
 }
