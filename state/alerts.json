@@ -73,12 +73,21 @@
    "level": 5.0,
    "symbol": "KOLTEPATIL",
    "value": -5.2
+  },
+  {
+   "at": "12:20",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SYRMA",
+   "value": -5.14
   }
  ],
  "latched": {
   "KOLTEPATIL|daily|down|5": 5.2,
   "NATIONALUM|daily|up|5": 5.84,
-  "POLYCAB|daily|up|5": 8.19
+  "POLYCAB|daily|up|5": 8.19,
+  "SYRMA|daily|down|5": 5.14
  },
  "news_sent": [
   {
