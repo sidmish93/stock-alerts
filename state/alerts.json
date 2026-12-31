@@ -169,15 +169,21 @@
    "level": 5.0,
    "symbol": "ZETWERK",
    "value": 5.69
+  },
+  {
+   "at": "15:20",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AYE",
+   "value": 5.31
   }
  ],
  "latched": {
-  "KOLTEPATIL|daily|down|5": 5.2,
-  "NAVINFLUOR|daily|down|5": 5.02,
+  "AYE|daily|up|5": 5.31,
   "POLYCAB|daily|up|5": 8.19,
   "SHIPROCKET|daily|up|5": 5.38,
-  "TBOTEK|daily|up|5": 5.34,
-  "ZETWERK|daily|up|5": 5.69
+  "TBOTEK|daily|up|5": 5.34
  },
  "news_sent": [
   {
