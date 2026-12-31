@@ -143,8 +143,7 @@
   "KOLTEPATIL|daily|down|5": 5.2,
   "POLYCAB|daily|up|5": 8.19,
   "SHIPROCKET|daily|up|5": 5.38,
-  "SYRMA|daily|down|5": 5.01,
-  "WAKEFIT|daily|up|5": 5.36
+  "SYRMA|daily|down|5": 5.01
  },
  "news_sent": [
   {
@@ -226,6 +225,18 @@
    "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html",
    "urls": [],
    "words": "ipo lock expiry sbi funds oravel among cos set unlock bn firms mar full list"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "200",
+    "25100"
+   ],
+   "symbol": "BIOCON",
+   "title": "Stock Market LIVE: Sensex gains 200 pts, Nifty tops 25,100; Biocon, YES Bank top MidCap losers",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html",
+   "urls": [],
+   "words": "market live pts tops yes bank top midcap"
   }
  ],
  "news_wait": {
