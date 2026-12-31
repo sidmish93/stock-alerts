@@ -9,10 +9,28 @@
    "level": 5.0,
    "symbol": "POLYCAB",
    "value": 8.19
+  },
+  {
+   "at": "09:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "VOLTAS",
+   "value": -5.15
+  },
+  {
+   "at": "09:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "NATIONALUM",
+   "value": 5.84
   }
  ],
  "latched": {
-  "POLYCAB|daily|up|5": 8.19
+  "NATIONALUM|daily|up|5": 5.84,
+  "POLYCAB|daily|up|5": 8.19,
+  "VOLTAS|daily|down|5": 5.15
  },
  "news_sent": [
   {
@@ -28,10 +46,14 @@
   }
  ],
  "news_wait": {
-  "POLYCAB": "2026-12-31T09:20:42+05:30"
+  "NATIONALUM": "2026-12-31T09:31:12+05:30",
+  "POLYCAB": "2026-12-31T09:20:42+05:30",
+  "VOLTAS": "2026-12-31T09:31:10+05:30"
  },
  "shared": [
-  "POLYCAB"
+  "POLYCAB",
+  "VOLTAS",
+  "NATIONALUM"
  ],
  "warned_blind": false
 }
