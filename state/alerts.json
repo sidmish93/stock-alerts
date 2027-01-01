@@ -57,13 +57,22 @@
    "level": 5.0,
    "symbol": "MEESHO",
    "value": 5.2
+  },
+  {
+   "at": "13:10",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "URBANCO",
+   "value": 5.09
   }
  ],
  "latched": {
   "AFFLE|daily|up|5": 5.78,
   "DELHIVERY|daily|down|5": 5.5,
   "SHADOWFAX|daily|down|5": 8.73,
-  "SWIGGY|daily|down|5": 5.95
+  "SWIGGY|daily|down|5": 5.95,
+  "URBANCO|daily|up|5": 5.09
  },
  "news_sent": [
   {
@@ -136,7 +145,8 @@
   "MEESHO": "2027-01-01T10:21:07+05:30",
   "NEOGEN": "2027-01-01T09:31:12+05:30",
   "SHADOWFAX": "2027-01-01T11:10:44+05:30",
-  "SWIGGY": "2027-01-01T11:31:30+05:30"
+  "SWIGGY": "2027-01-01T11:31:30+05:30",
+  "URBANCO": "2027-01-01T13:10:50+05:30"
  },
  "shared": [
   "NEOGEN",
@@ -144,7 +154,8 @@
   "DELHIVERY",
   "SHADOWFAX",
   "SWIGGY",
-  "AFFLE"
+  "AFFLE",
+  "URBANCO"
  ],
  "warned_blind": false
 }
