@@ -33,11 +33,38 @@
    "level": 5.0,
    "symbol": "SHADOWFAX",
    "value": -8.73
+  },
+  {
+   "at": "11:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "SWIGGY",
+   "value": -5.95
+  },
+  {
+   "at": "11:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "AFFLE",
+   "value": 5.78
+  },
+  {
+   "at": "11:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "MEESHO",
+   "value": 5.2
   }
  ],
  "latched": {
+  "AFFLE|daily|up|5": 5.78,
   "DELHIVERY|daily|down|5": 5.5,
-  "SHADOWFAX|daily|down|5": 8.73
+  "MEESHO|daily|up|5": 5.2,
+  "SHADOWFAX|daily|down|5": 8.73,
+  "SWIGGY|daily|down|5": 5.95
  },
  "news_sent": [
   {
@@ -59,19 +86,48 @@
    "url": "https://www.business-standard.com/markets/news/meesho-stock-rallies-5-hits-record-high-on-huge-volume-here-s-why-127010100221_1.html",
    "urls": [],
    "words": "hits record high huge volume here why"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "140",
+    "48",
+    "2026"
+   ],
+   "symbol": "SWIGGY",
+   "title": "From Laurus Labs\u2019 140% Rally To Swiggy\u2019s 48% Crash: The Midcap Winners And Losers Of 2026",
+   "url": "https://www.ndtvprofit.com/markets/from-laurus-labs-140-rally-to-swiggy-s-48-crash-the-midcap-winners-and-losers-of-2026-12534696",
+   "urls": [],
+   "words": "laurus labs crash midcap winners"
+  },
+  {
+   "copies": [],
+   "numbers": [
+    "1.65",
+    "2026"
+   ],
+   "symbol": "SWIGGY",
+   "title": "1.65 Lakh Lose Jobs In Mass Layoffs In 2026: Amazon, Oracle Led Global Cuts; Flipkart, Swiggy Among Indian Names",
+   "url": "https://www.ndtvprofit.com/business/1-65-000-lose-jobs-in-mass-layoffs-tech-giants-to-startups-check-list-of-companies-that-announced-job-cuts-in-2026-12534414",
+   "urls": [],
+   "words": "lose jobs mass layoffs amazon oracle led global cuts flipkart among indian names"
   }
  ],
  "news_wait": {
+  "AFFLE": "2027-01-01T11:31:29+05:30",
   "DELHIVERY": "2027-01-01T11:10:42+05:30",
   "MEESHO": "2027-01-01T10:21:07+05:30",
   "NEOGEN": "2027-01-01T09:31:12+05:30",
-  "SHADOWFAX": "2027-01-01T11:10:44+05:30"
+  "SHADOWFAX": "2027-01-01T11:10:44+05:30",
+  "SWIGGY": "2027-01-01T11:31:30+05:30"
  },
  "shared": [
   "NEOGEN",
   "MEESHO",
   "DELHIVERY",
-  "SHADOWFAX"
+  "SHADOWFAX",
+  "SWIGGY",
+  "AFFLE"
  ],
  "warned_blind": false
 }
