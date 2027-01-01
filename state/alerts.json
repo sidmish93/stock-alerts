@@ -73,12 +73,20 @@
    "level": 5.0,
    "symbol": "ICIL",
    "value": 5.4
+  },
+  {
+   "at": "13:40",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "INDOMIM",
+   "value": 5.41
   }
  ],
  "latched": {
   "AFFLE|daily|up|5": 5.78,
   "DELHIVERY|daily|down|5": 5.5,
-  "ICIL|daily|up|5": 5.4,
+  "INDOMIM|daily|up|5": 5.41,
   "SHADOWFAX|daily|down|5": 8.73,
   "SWIGGY|daily|down|5": 5.95
  },
@@ -151,6 +159,7 @@
   "AFFLE": "2027-01-01T11:31:29+05:30",
   "DELHIVERY": "2027-01-01T11:10:42+05:30",
   "ICIL": "2027-01-01T13:31:13+05:30",
+  "INDOMIM": "2027-01-01T13:40:48+05:30",
   "MEESHO": "2027-01-01T10:21:07+05:30",
   "NEOGEN": "2027-01-01T09:31:12+05:30",
   "SHADOWFAX": "2027-01-01T11:10:44+05:30",
@@ -165,7 +174,8 @@
   "SWIGGY",
   "AFFLE",
   "URBANCO",
-  "ICIL"
+  "ICIL",
+  "INDOMIM"
  ],
  "warned_blind": false
 }
