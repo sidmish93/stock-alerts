@@ -65,14 +65,22 @@
    "level": 5.0,
    "symbol": "URBANCO",
    "value": 5.09
+  },
+  {
+   "at": "13:31",
+   "direction": "up",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "ICIL",
+   "value": 5.4
   }
  ],
  "latched": {
   "AFFLE|daily|up|5": 5.78,
   "DELHIVERY|daily|down|5": 5.5,
+  "ICIL|daily|up|5": 5.4,
   "SHADOWFAX|daily|down|5": 8.73,
-  "SWIGGY|daily|down|5": 5.95,
-  "URBANCO|daily|up|5": 5.09
+  "SWIGGY|daily|down|5": 5.95
  },
  "news_sent": [
   {
@@ -142,6 +150,7 @@
  "news_wait": {
   "AFFLE": "2027-01-01T11:31:29+05:30",
   "DELHIVERY": "2027-01-01T11:10:42+05:30",
+  "ICIL": "2027-01-01T13:31:13+05:30",
   "MEESHO": "2027-01-01T10:21:07+05:30",
   "NEOGEN": "2027-01-01T09:31:12+05:30",
   "SHADOWFAX": "2027-01-01T11:10:44+05:30",
@@ -155,7 +164,8 @@
   "SHADOWFAX",
   "SWIGGY",
   "AFFLE",
-  "URBANCO"
+  "URBANCO",
+  "ICIL"
  ],
  "warned_blind": false
 }
