@@ -1,10 +1,25 @@
 {
  "day": "2027-01-01",
  "digested": false,
- "fired": [],
- "latched": {},
+ "fired": [
+  {
+   "at": "09:31",
+   "direction": "down",
+   "kind": "daily",
+   "level": 5.0,
+   "symbol": "NEOGEN",
+   "value": -7.58
+  }
+ ],
+ "latched": {
+  "NEOGEN|daily|down|5": 7.58
+ },
  "news_sent": [],
- "news_wait": {},
- "shared": [],
+ "news_wait": {
+  "NEOGEN": "2027-01-01T09:31:12+05:30"
+ },
+ "shared": [
+  "NEOGEN"
+ ],
  "warned_blind": false
 }
